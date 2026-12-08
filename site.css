@@ -3,15 +3,16 @@ body { font-family: "Google Sans", Helvetica; font-size: 13px; }
 #menu { float: right; margin-top: 30px; margin-right: 20px; text-align: right; width: 150px; font-family: "Google Sans", "Helvetica Neue", Helvetica; }
 #menu ul { list-style-type: none; margin: 0px; padding: 0px; }
 #menu li a { display: inline-block; }
-#menu li a[aria-current] { text-decoration: underline; text-underline-offset: 2px; }
+#menu li a[aria-current] { text-decoration: underline dotted; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
 
-/* Links: no blue, no underline, bold only. A subtle underline appears on hover. */
+/* Links: no blue, no underline, bold only. A dotted underline appears on hover and marks the current page. */
 a, a:visited { color: inherit; font-weight: 700; text-decoration: none; }
-a:hover { text-decoration: underline; text-underline-offset: 2px; }
+a:hover { text-decoration: underline dotted; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
 
 #left { height: 1px; float: left; display: block; min-width: 0px; overflow: hidden; width: 200px; margin: 0px; padding: 0px; }
 #content { margin-top: 15px; float: left; width: 500px; }
-#content h1, #content h2, #content h3 { font-family: "Google Sans", "Helvetica Neue", Helvetica; margin: 0px; }
+/* One font size across the whole site: headings are the same size as the text, just bold */
+#content h1, #content h2, #content h3 { font-family: "Google Sans", "Helvetica Neue", Helvetica; font-size: 13px; margin: 0px; }
 #content h2 { margin-top: 2em; }
 #content p, #content ul { color: rgb(51, 51, 51); line-height: 18px; }
 #content li { margin-bottom: 1em; }
@@ -23,15 +24,15 @@ a:hover { text-decoration: underline; text-underline-offset: 2px; }
 /* Lists: no dots. Story lists have no marker; short lists use [1], [2]... */
 #content ul.plain { list-style: none; padding-left: 0; }
 #content ol.brackets { list-style: none; padding-left: 0; counter-reset: n; color: rgb(51, 51, 51); line-height: 18px; }
-#content ol.brackets li::before { counter-increment: n; content: "[" counter(n) "] "; }
+/* No numbers or markers on any list */
 
 /* Photo strip (canvassing) */
 #content .thumbs { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
 #content .thumbs img { height: 100px; width: auto; display: block; }
-#content .thumbs .ph { height: 100px; width: 133px; background: rgb(238, 238, 238); color: rgb(119, 119, 119); font-size: 11px; display: flex; align-items: center; justify-content: center; }
+#content .thumbs .ph { height: 100px; width: 133px; background: rgb(238, 238, 238); color: rgb(119, 119, 119); font-size: 13px; display: flex; align-items: center; justify-content: center; }
 
 /* Signature footer */
-#content .thanks { margin-top: 1em; padding-top: 0.6em; border-top: 1px solid rgb(238, 238, 238); margin-bottom: 4em; font-size: smaller; line-height: 14px; color: rgb(119, 119, 119); text-align: left; }
+#content .thanks { margin-top: 1em; padding-top: 0.6em; border-top: 1px solid rgb(238, 238, 238); margin-bottom: 4em; font-size: 13px; line-height: 17px; color: rgb(119, 119, 119); text-align: left; }
 #content .thanks a { color: rgb(119, 119, 119); }
 
 /* Phones only: desktop is untouched */
