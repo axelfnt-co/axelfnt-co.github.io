@@ -1,0 +1,44 @@
+/* Layout copied 1:1 from patrickcollison.com, Helvetica swapped for Google Sans. */
+body { font-family: "Google Sans", Helvetica; font-size: 13px; }
+#menu { float: right; margin-top: 30px; margin-right: 20px; text-align: right; width: 150px; font-family: "Google Sans", "Helvetica Neue", Helvetica; }
+#menu ul { list-style-type: none; margin: 0px; padding: 0px; }
+#menu li a { display: inline-block; }
+#menu li a[aria-current] { text-decoration: underline; text-underline-offset: 2px; }
+
+/* Links: no blue, no underline, bold only. A subtle underline appears on hover. */
+a, a:visited { color: inherit; font-weight: 700; text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 2px; }
+
+#left { height: 1px; float: left; display: block; min-width: 0px; overflow: hidden; width: 200px; margin: 0px; padding: 0px; }
+#content { margin-top: 15px; float: left; width: 500px; }
+#content h1, #content h2, #content h3 { font-family: "Google Sans", "Helvetica Neue", Helvetica; margin: 0px; }
+#content h2 { margin-top: 2em; }
+#content p, #content ul { color: rgb(51, 51, 51); line-height: 18px; }
+#content li { margin-bottom: 1em; }
+
+/* Justified text, with hyphenation so there are no wide gaps between words */
+#content p, #content li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+#content h2 + p { margin-top: 0.5em; }
+
+/* Lists: no dots. Story lists have no marker; short lists use [1], [2]... */
+#content ul.plain { list-style: none; padding-left: 0; }
+#content ol.brackets { list-style: none; padding-left: 0; counter-reset: n; color: rgb(51, 51, 51); line-height: 18px; }
+#content ol.brackets li::before { counter-increment: n; content: "[" counter(n) "] "; }
+
+/* Photo strip (canvassing) */
+#content .thumbs { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+#content .thumbs img { height: 100px; width: auto; display: block; }
+#content .thumbs .ph { height: 100px; width: 133px; background: rgb(238, 238, 238); color: rgb(119, 119, 119); font-size: 11px; display: flex; align-items: center; justify-content: center; }
+
+/* Signature footer */
+#content .thanks { margin-top: 1em; padding-top: 0.6em; border-top: 1px solid rgb(238, 238, 238); margin-bottom: 4em; font-size: smaller; line-height: 14px; color: rgb(119, 119, 119); text-align: left; }
+#content .thanks a { color: rgb(119, 119, 119); }
+
+/* Phones only: desktop is untouched */
+@media (max-width: 720px) {
+  #left { display: none; }
+  #menu { float: none; width: auto; margin: 20px 0 0; text-align: left; }
+  #menu li { display: inline; margin-right: 8px; }
+  #content { float: none; width: auto; }
+  body { margin: 0 16px; }
+}
