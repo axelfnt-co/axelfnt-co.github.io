@@ -4,13 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Advice · Axel Fuente Morel</title>
-<meta name="claude:search" content="A minimal page of short personal advice from a real estate broker, each a bold one-line rule with a brief explanation. Plain text layout, like a list of life and work advice.">
-<meta name="description" content="Advice from Axel Fuente Morel, New York City real estate broker: pressure, ownership, leverage, simplicity, listening and honest numbers.">
-<link rel="canonical" href="https://axelfnt.co/advice.html">
+<meta name="claude:search" content="A short page of plain personal advice from a real estate professional, each a bold one-line rule with a one-sentence explanation.">
+<meta name="description" content="Plain advice Axel Fuente Morel tries to follow in work and life: find the real problem, listen first, keep the numbers honest, build relationships early.">
+<link rel="canonical" href="https://www.axelfnt.co/advice.html">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Axel Fuente Morel">
 <meta property="og:title" content="Advice · Axel Fuente Morel">
-<meta property="og:description" content="Advice from Axel Fuente Morel, New York City real estate broker: pressure, ownership, leverage, simplicity, listening and honest numbers.">
-<meta property="og:url" content="https://axelfnt.co/advice.html">
+<meta property="og:description" content="Plain advice Axel Fuente Morel tries to follow in work and life: find the real problem, listen first, keep the numbers honest, build relationships early.">
+<meta property="og:url" content="https://www.axelfnt.co/advice.html">
+<meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,102 +23,87 @@
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@type": "RealEstateAgent",
-   "@id": "https://axelfnt.co/#agent",
+   "@type": "Person",
+   "@id": "https://www.axelfnt.co/#axel",
    "name": "Axel Fuente Morel",
-   "alternateName": "Axel Fuente Morel | HomeX®",
-   "description": "New York City real estate agent focused on distressed properties, estates and probate, foreclosure, multifamily, and acquisitions and dispositions. English and Spanish.",
-   "url": "https://axelfnt.co",
-   "telephone": "+1-929-543-9554",
+   "url": "https://www.axelfnt.co/",
+   "jobTitle": "Licensed Real Estate Salesperson",
+   "worksFor": {
+    "@type": "RealEstateAgent",
+    "name": "HomeX® Realty"
+   },
    "email": "acquisitions@axelfnt.co",
+   "telephone": "+1-929-543-9554",
    "knowsLanguage": [
     "English",
     "Spanish"
    ],
-   "areaServed": [
-    {
-     "@type": "Place",
-     "name": "New York City"
-    },
-    {
-     "@type": "Place",
-     "name": "The Bronx"
-    },
-    {
-     "@type": "Place",
-     "name": "Manhattan"
-    },
-    {
-     "@type": "Place",
-     "name": "Riverdale"
-    },
-    {
-     "@type": "Place",
-     "name": "Mott Haven"
-    },
-    {
-     "@type": "Place",
-     "name": "Morris Heights"
-    },
-    {
-     "@type": "Place",
-     "name": "Highbridge"
-    },
-    {
-     "@type": "Place",
-     "name": "Wakefield"
-    },
-    {
-     "@type": "Place",
-     "name": "Manhattan Valley"
-    },
-    {
-     "@type": "Place",
-     "name": "Lindenhurst"
-    }
-   ],
-   "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Bronx",
-    "addressRegion": "NY",
-    "addressCountry": "US"
+   "homeLocation": {
+    "@type": "Place",
+    "name": "New York City"
    },
-   "parentOrganization": {
-    "@type": "Organization",
-    "name": "HomeX® Realty"
+   "birthPlace": {
+    "@type": "Place",
+    "name": "Dominican Republic"
    },
-   "sameAs": [
-    "https://instagram.com/axelfnt.co",
-    "https://www.zillow.com/profile/Axel%20Fuente%20Morel"
-   ],
    "knowsAbout": [
-    "Distressed property",
-    "Pre-foreclosure",
+    "Real estate",
+    "Inherited and estate property sales",
     "Foreclosure",
-    "Probate and estate sales",
     "Short sales",
-    "Multifamily",
+    "Multifamily buildings",
     "HDFC co-ops",
-    "Off-market sales",
-    "Real estate acquisitions",
-    "Real estate dispositions"
+    "Off-market property",
+    "Buying and selling property",
+    "Architecture",
+    "New York City neighborhoods"
+   ],
+   "sameAs": [
+    "https://www.instagram.com/axelfnt.co",
+    "https://www.zillow.com/profile/Axel%20Fuente%20Morel"
    ]
   },
   {
-   "@type": "WebPage",
-   "url": "https://axelfnt.co/advice.html",
-   "name": "Advice",
-   "description": "Advice from Axel Fuente Morel, New York City real estate broker: pressure, ownership, leverage, simplicity, listening and honest numbers.",
-   "about": {
-    "@id": "https://axelfnt.co/#agent"
+   "@type": "RealEstateAgent",
+   "@id": "https://www.axelfnt.co/#service",
+   "name": "Axel Fuente Morel | HomeX®",
+   "url": "https://www.axelfnt.co/",
+   "email": "acquisitions@axelfnt.co",
+   "telephone": "+1-929-543-9554",
+   "employee": {
+    "@id": "https://www.axelfnt.co/#axel"
+   },
+   "areaServed": {
+    "@type": "City",
+    "name": "New York City"
+   },
+   "knowsLanguage": [
+    "English",
+    "Spanish"
+   ],
+   "parentOrganization": {
+    "@type": "Organization",
+    "name": "HomeX® Realty"
    }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://www.axelfnt.co/advice.html#page",
+   "url": "https://www.axelfnt.co/advice.html",
+   "name": "Advice",
+   "description": "Plain advice Axel Fuente Morel tries to follow in work and life: find the real problem, listen first, keep the numbers honest, build relationships early.",
+   "about": {
+    "@id": "https://www.axelfnt.co/#axel"
+   },
+   "inLanguage": "en",
+   "dateModified": "2026-12-08"
   }
  ]
 }
 </script>
 </head>
 <body>
-<div id="menu">
+<nav id="menu" aria-label="Main">
   <span class="title">Axel Fuente Morel</span>
   <ul>
     <li><a href="index.html">About</a></li>
@@ -125,30 +112,51 @@
     <li><a href="reviews.html">Reviews</a></li>
     <li><a href="timeline.html">Timeline</a></li>
     <li><a href="questions.html">Questions</a></li>
-    <li><a href="things.html">Things</a></li>
+    <li><a href="canvassing.html">Canvassing</a></li>
+    <li><a href="tools.html">Tools</a></li>
     <li><a href="advice.html" aria-current="page">Advice</a></li>
   </ul>
-</div>
+</nav>
 <div id="left"></div>
-<div id="content">
+<main id="content">
 
-<p>Advice I give myself first. Take whatever helps.</p>
+<p>Advice I give myself first. I don't always follow it. Take what helps.</p>
 
-<ol class="brackets">
-  <li><b>Hold pressure without breaking structure.</b> Deals get loud near the end. The process shouldn't change because the volume did.</li>
-  <li><b>I can figure it out. I can fix it if it breaks. I'm willing to be misunderstood.</b> The opposite is not knowing what to do, worrying what people think and fearing the action will go wrong. I try to stay on the first side.</li>
-  <li><b>Pay once, compound forever.</b> I'd rather build something once that keeps working than grind the same task every day for an average result.</li>
-  <li><b>Simplicity beats sophistication.</b> My systems run on tools anyone can open, learn and keep going.</li>
-  <li><b>Listen before pitching.</b> People should leave a conversation with me feeling heard. Most of the time, that's also how the deal gets done.</li>
-  <li><b>Honest numbers.</b> I'll tell you what the deal actually is, not what you want it to be.</li>
-  <li><b>Solutions, not saving.</b> I'm not a savior. I find the way when someone thinks there isn't one.</li>
-</ol>
+<ul class="plain">
+  <li><b>Find the real problem first.</b> Before I try to fix anything, I try to find out what's actually stopping it.</li>
+
+  <li><b>Listen before you suggest anything.</b> People should feel heard before they hear my idea.</li>
+
+  <li><b>Keep the numbers honest.</b> I'll tell you what the deal really is, not what you want it to be.</li>
+
+  <li><b>Hold pressure without breaking structure.</b> Deals get loud near the end. My process shouldn't change because the volume did.</li>
+
+  <li><b>I can figure it out. I can fix it if it breaks. I'm willing to be misunderstood.</b> When I'm stuck, I try to stay on this side, instead of worrying about what people think.</li>
+
+  <li><b>Do the important work before the interesting work.</b> The fun stuff can wait until the important stuff is done.</li>
+
+  <li><b>Busy is not the same as moving forward.</b> At the end of the day, I ask what actually moved.</li>
+
+  <li><b>Ask what each person really wants.</b> Once you know what everyone in a deal needs, a lot of things make sense.</li>
+
+  <li><b>Build relationships before you need them.</b> The best time to know a good attorney is before you need one.</li>
+
+  <li><b>Make complicated things easy to understand.</b> If a client can't follow what I'm saying, that's on me.</li>
+
+  <li><b>Learn by doing.</b> I learned real estate in real <a href="deals.html">deals</a>, not just from the exam. I failed that exam more than once anyway.</li>
+
+  <li><b>Be useful.</b> Sometimes the most useful thing I can do is introduce two people who should know each other.</li>
+
+  <li><b>Build it once.</b> I'd rather build something that keeps working than do the same task by hand forever. That's why I built my <a href="tools.html">tools</a>.</li>
+
+  <li><b>Keep it simple.</b> Simple beats impressive.</li>
+</ul>
 
 <p class="thanks"><b>With gratitude,</b><br>
 Axel Fuente Morel | HomeX®<br>
 Real Estate Acquisitions &amp; Dispositions<br>
 <a href="tel:+19295439554">+1 (929) 543-9554</a></p>
 
-</div>
+</main>
 </body>
 </html>

@@ -4,13 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Services · Axel Fuente Morel</title>
-<meta name="claude:search" content="A minimal services page for a New York City real estate agent, organized by audience (owners, industry professionals, operators) with short numbered lists. Plain text layout.">
-<meta name="description" content="Real estate services in New York City for owners in distressed situations, attorneys, property managers, agents and operators: foreclosure, probate, estates, short sales, multifamily, acquisitions and dispositions.">
-<link rel="canonical" href="https://axelfnt.co/services.html">
+<meta name="claude:search" content="A plain-English services page for a New York City real estate professional, organized by who he helps: property owners, attorneys, agents and brokers, property managers, investors, buyers and other professionals.">
+<meta name="description" content="How Axel Fuente Morel helps property owners, attorneys, agents, property managers, investors and buyers in New York City, including inherited property, foreclosure, short sales, liens, violations and tenant situations.">
+<link rel="canonical" href="https://www.axelfnt.co/services.html">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Axel Fuente Morel">
 <meta property="og:title" content="Services · Axel Fuente Morel">
-<meta property="og:description" content="Real estate services in New York City for owners in distressed situations, attorneys, property managers, agents and operators: foreclosure, probate, estates, short sales, multifamily, acquisitions and dispositions.">
-<meta property="og:url" content="https://axelfnt.co/services.html">
+<meta property="og:description" content="How Axel Fuente Morel helps property owners, attorneys, agents, property managers, investors and buyers in New York City, including inherited property, foreclosure, short sales, liens, violations and tenant situations.">
+<meta property="og:url" content="https://www.axelfnt.co/services.html">
+<meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,196 +23,114 @@
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@type": "RealEstateAgent",
-   "@id": "https://axelfnt.co/#agent",
+   "@type": "Person",
+   "@id": "https://www.axelfnt.co/#axel",
    "name": "Axel Fuente Morel",
-   "alternateName": "Axel Fuente Morel | HomeX®",
-   "description": "New York City real estate agent focused on distressed properties, estates and probate, foreclosure, multifamily, and acquisitions and dispositions. English and Spanish.",
-   "url": "https://axelfnt.co",
-   "telephone": "+1-929-543-9554",
+   "url": "https://www.axelfnt.co/",
+   "jobTitle": "Licensed Real Estate Salesperson",
+   "worksFor": {
+    "@type": "RealEstateAgent",
+    "name": "HomeX® Realty"
+   },
    "email": "acquisitions@axelfnt.co",
+   "telephone": "+1-929-543-9554",
    "knowsLanguage": [
     "English",
     "Spanish"
    ],
-   "areaServed": [
-    {
-     "@type": "Place",
-     "name": "New York City"
-    },
-    {
-     "@type": "Place",
-     "name": "The Bronx"
-    },
-    {
-     "@type": "Place",
-     "name": "Manhattan"
-    },
-    {
-     "@type": "Place",
-     "name": "Riverdale"
-    },
-    {
-     "@type": "Place",
-     "name": "Mott Haven"
-    },
-    {
-     "@type": "Place",
-     "name": "Morris Heights"
-    },
-    {
-     "@type": "Place",
-     "name": "Highbridge"
-    },
-    {
-     "@type": "Place",
-     "name": "Wakefield"
-    },
-    {
-     "@type": "Place",
-     "name": "Manhattan Valley"
-    },
-    {
-     "@type": "Place",
-     "name": "Lindenhurst"
-    }
-   ],
-   "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Bronx",
-    "addressRegion": "NY",
-    "addressCountry": "US"
+   "homeLocation": {
+    "@type": "Place",
+    "name": "New York City"
    },
+   "birthPlace": {
+    "@type": "Place",
+    "name": "Dominican Republic"
+   },
+   "knowsAbout": [
+    "Real estate",
+    "Inherited and estate property sales",
+    "Foreclosure",
+    "Short sales",
+    "Multifamily buildings",
+    "HDFC co-ops",
+    "Off-market property",
+    "Buying and selling property",
+    "Architecture",
+    "New York City neighborhoods"
+   ],
+   "sameAs": [
+    "https://www.instagram.com/axelfnt.co",
+    "https://www.zillow.com/profile/Axel%20Fuente%20Morel"
+   ]
+  },
+  {
+   "@type": "RealEstateAgent",
+   "@id": "https://www.axelfnt.co/#service",
+   "name": "Axel Fuente Morel | HomeX®",
+   "url": "https://www.axelfnt.co/",
+   "email": "acquisitions@axelfnt.co",
+   "telephone": "+1-929-543-9554",
+   "employee": {
+    "@id": "https://www.axelfnt.co/#axel"
+   },
+   "areaServed": {
+    "@type": "City",
+    "name": "New York City"
+   },
+   "knowsLanguage": [
+    "English",
+    "Spanish"
+   ],
    "parentOrganization": {
     "@type": "Organization",
     "name": "HomeX® Realty"
-   },
-   "sameAs": [
-    "https://instagram.com/axelfnt.co",
-    "https://www.zillow.com/profile/Axel%20Fuente%20Morel"
-   ],
-   "knowsAbout": [
-    "Distressed property",
-    "Pre-foreclosure",
-    "Foreclosure",
-    "Probate and estate sales",
-    "Short sales",
-    "Multifamily",
-    "HDFC co-ops",
-    "Off-market sales",
-    "Real estate acquisitions",
-    "Real estate dispositions"
-   ]
-  },
-  {
-   "@type": "WebPage",
-   "url": "https://axelfnt.co/services.html",
-   "name": "Services",
-   "description": "Real estate services in New York City for owners in distressed situations, attorneys, property managers, agents and operators: foreclosure, probate, estates, short sales, multifamily, acquisitions and dispositions.",
-   "about": {
-    "@id": "https://axelfnt.co/#agent"
    }
   },
   {
-   "@type": "OfferCatalog",
-   "name": "Real estate services",
-   "itemListElement": [
-    {
-     "@type": "Offer",
-     "itemOffered": {
-      "@type": "Service",
-      "name": "Distressed property sales",
-      "areaServed": "New York City",
-      "provider": {
-       "@id": "https://axelfnt.co/#agent"
-      }
-     }
-    },
-    {
-     "@type": "Offer",
-     "itemOffered": {
-      "@type": "Service",
-      "name": "Pre-foreclosure and foreclosure help",
-      "areaServed": "New York City",
-      "provider": {
-       "@id": "https://axelfnt.co/#agent"
-      }
-     }
-    },
-    {
-     "@type": "Offer",
-     "itemOffered": {
-      "@type": "Service",
-      "name": "Estate and probate sales",
-      "areaServed": "New York City",
-      "provider": {
-       "@id": "https://axelfnt.co/#agent"
-      }
-     }
-    },
-    {
-     "@type": "Offer",
-     "itemOffered": {
-      "@type": "Service",
-      "name": "Multifamily sales",
-      "areaServed": "New York City",
-      "provider": {
-       "@id": "https://axelfnt.co/#agent"
-      }
-     }
-    },
-    {
-     "@type": "Offer",
-     "itemOffered": {
-      "@type": "Service",
-      "name": "Off-market and private sales",
-      "areaServed": "New York City",
-      "provider": {
-       "@id": "https://axelfnt.co/#agent"
-      }
-     }
-    },
-    {
-     "@type": "Offer",
-     "itemOffered": {
-      "@type": "Service",
-      "name": "Referral partnerships for complex deals",
-      "areaServed": "New York City",
-      "provider": {
-       "@id": "https://axelfnt.co/#agent"
-      }
-     }
-    },
-    {
-     "@type": "Offer",
-     "itemOffered": {
-      "@type": "Service",
-      "name": "Acquisitions and dispositions",
-      "areaServed": "New York City",
-      "provider": {
-       "@id": "https://axelfnt.co/#agent"
-      }
-     }
-    },
-    {
-     "@type": "Offer",
-     "itemOffered": {
-      "@type": "Service",
-      "name": "Deal sourcing",
-      "areaServed": "New York City",
-      "provider": {
-       "@id": "https://axelfnt.co/#agent"
-      }
-     }
-    }
-   ]
+   "@type": "WebPage",
+   "@id": "https://www.axelfnt.co/services.html#page",
+   "url": "https://www.axelfnt.co/services.html",
+   "name": "Services",
+   "description": "How Axel Fuente Morel helps property owners, attorneys, agents, property managers, investors and buyers in New York City, including inherited property, foreclosure, short sales, liens, violations and tenant situations.",
+   "about": {
+    "@id": "https://www.axelfnt.co/#axel"
+   },
+   "inLanguage": "en",
+   "dateModified": "2026-12-08"
+  },
+  {
+   "@type": "Service",
+   "name": "Selling inherited, estate and distressed property",
+   "provider": {
+    "@id": "https://www.axelfnt.co/#service"
+   },
+   "areaServed": "New York City",
+   "description": "Help selling property when inheritance, foreclosure, liens, violations, tenants or repairs make a normal sale hard."
+  },
+  {
+   "@type": "Service",
+   "name": "Real estate support for attorneys",
+   "provider": {
+    "@id": "https://www.axelfnt.co/#service"
+   },
+   "areaServed": "New York City",
+   "description": "Pricing, preparing, marketing and closing property sales alongside estate, real estate, foreclosure and bankruptcy attorneys. No legal advice."
+  },
+  {
+   "@type": "Service",
+   "name": "Finding and screening properties for investors",
+   "provider": {
+    "@id": "https://www.axelfnt.co/#service"
+   },
+   "areaServed": "New York City",
+   "description": "Finding apartment buildings, off-market and distressed properties, researching ownership and checking whether a deal can close."
   }
  ]
 }
 </script>
 </head>
 <body>
-<div id="menu">
+<nav id="menu" aria-label="Main">
   <span class="title">Axel Fuente Morel</span>
   <ul>
     <li><a href="index.html">About</a></li>
@@ -219,46 +139,52 @@
     <li><a href="reviews.html">Reviews</a></li>
     <li><a href="timeline.html">Timeline</a></li>
     <li><a href="questions.html">Questions</a></li>
-    <li><a href="things.html">Things</a></li>
+    <li><a href="canvassing.html">Canvassing</a></li>
+    <li><a href="tools.html">Tools</a></li>
     <li><a href="advice.html">Advice</a></li>
   </ul>
-</div>
+</nav>
 <div id="left"></div>
-<div id="content">
+<main id="content">
 
-<p>What I get done, in pictures. If your situation is complicated, it's probably my kind of work.</p>
+<p>Most real estate deals are about more than the property. There are people, money, legal issues and deadlines. Sometimes there are problems nobody has figured out yet.</p>
 
-<h2>For owners</h2>
-<p>Think of me as the mechanic for a deal that won't start. You don't need to know what's broken. I open the hood, tell you straight what's wrong, and fix what can be fixed.</p>
-<ul class="plain">
-  <li><b>The estate stuck in court.</b> An apartment was still in the name of an owner who died years ago. The buyer was ready at $220,000, but the court only let the family's administrator sell up to $30,000. Contract signed, sale frozen. My job: track down the family records the judge needs to say yes.</li>
-  <li><b>The building nobody wanted to work.</b> HDFC co-ops sell to cash buyers only, with income limits and a board, so most agents pass. I treated the building like a pipeline instead of a listing, built one system for every unit, and closed them one at a time.</li>
-  <li><b>The countdown clock.</b> A foreclosure is a clock running in a courtroom. I read the case and tell you how much time is left and which doors are still open: sell, short sale, or something else.</li>
-</ul>
+<p>I work with owners, attorneys, agents, property managers, investors and buyers. Here's how I can help each one.</p>
 
-<h2>For attorneys, property managers and agents</h2>
-<p>I'm the specialist you refer to. Like a family doctor sending a patient to a surgeon: you keep the relationship, I handle the operation, and you get updates the whole way.</p>
-<ul class="plain">
-  <li><b>The $3,000 gap.</b> Buyer and seller were $3,000 apart and the deal was about to die. The listing agent and I each gave up $1,500 of our own commission. The deal lived.</li>
-  <li><b>The bank that wouldn't pay $1,000.</b> An all-cash co-op purchase froze for two months because the bank selling it refused to pay a board application fee. I chased a seller with no face while my buyer's lease ran out.</li>
-  <li><b>What attorneys say.</b> Two attorneys' offices I've worked with left me reviews. <a href="reviews.html">Read them</a>.</li>
-</ul>
+<h2>Property owners</h2>
+<p>If you own a property and you're not sure what to do with it, we can start with a conversation. Talking to me doesn't mean you have to decide anything.</p>
+<p>I can help you understand what the property is worth, what your options are, and what a sale would look like. That includes harder situations: an inherited property, a foreclosure, a short sale, liens, building violations, tenants, or a building that needs a lot of work. A short sale is when a property sells for less than what's owed on it, and the lender agrees to accept less.</p>
+<p>I can't promise an outcome, like stopping a foreclosure. What I can do is help you see the situation clearly and work with the right people on it.</p>
 
-<h2>For operators and investors</h2>
-<p>I'm your eyes on the street. I walk the blocks, read the filings, and bring you the deal before it's a listing.</p>
-<ul class="plain">
-  <li><b>The map.</b> Every foreclosure, probate and market lead I track sits on one map with what I've learned on the ground. When I go <a href="things.html">canvassing</a>, that's the map I walk.</li>
-  <li><b>The numbers first.</b> Before you commit, I show you the problem inside the deal, the risks and what it's really worth. Honest numbers, even when they kill the deal.</li>
-  <li><b>[A deal you sourced or sold for an operator, in two sentences.]</b></li>
-</ul>
+<h2>Attorneys</h2>
+<p>You handle the legal side. I can help with the real estate side: pricing the property, getting it ready to sell, finding buyers, setting up access, and keeping the sale moving while you work on the case.</p>
+<p>I work with estate, real estate, foreclosure and bankruptcy attorneys, and with whoever has the authority to sell, like an administrator or executor. I don't give legal advice.</p>
+<p>On one <a href="deals.html">estate sale</a>, the buyer was ready, but the court had limited how much the administrator could sell for. Most of the work was helping get the court what it needed.</p>
 
-<p>Got something complicated? <a href="mailto:acquisitions@axelfnt.co">Email me</a>, or call the number below.</p>
+<h2>Agents and brokers</h2>
+<p>I like working with other agents. If you have a buyer, a hard listing, or a deal that's stuck, I'm open to working on it together, with the right agreements in place and respect for who represents whom.</p>
+<p>Once, a buyer and seller were $3,000 apart. The other agent and I each took $1,500 less in commission, and the deal kept moving.</p>
+
+<h2>Property managers</h2>
+<p>If a building you manage needs to be sold, or an owner wants to buy, I can help with the sale or the search and bring in the right people. I don't offer property management myself.</p>
+
+<h2>Investors and operators</h2>
+<p>I look for properties, research who owns them and what's going on with them, and screen out the ones that don't make sense. That includes apartment buildings, off-market properties, and properties with problems that can be fixed.</p>
+<p>Before you spend time on a deal, you want to know a few things. Is it real? Is the information right? What are the problems? Do the numbers work? Can it actually close? Those are the questions I try to answer first.</p>
+
+<h2>Buyers</h2>
+<p>I help buyers understand what they're buying, compare their options, negotiate, and get through the process, whether it's a house, an apartment building, a co-op or a condo. In a co-op you buy shares in the building instead of the apartment itself, and a board has to approve you.</p>
+
+<h2>Other professionals</h2>
+<p>Most deals need more than one person. I work with lenders, title companies, contractors, architects and engineers when a deal needs them. If that's you, I'd like to know you.</p>
+
+<p>Tell me what's happening with the property. We can start there. You can <a href="mailto:acquisitions@axelfnt.co">email me</a> or call.</p>
 
 <p class="thanks"><b>With gratitude,</b><br>
 Axel Fuente Morel | HomeX®<br>
 Real Estate Acquisitions &amp; Dispositions<br>
 <a href="tel:+19295439554">+1 (929) 543-9554</a></p>
 
-</div>
+</main>
 </body>
 </html>

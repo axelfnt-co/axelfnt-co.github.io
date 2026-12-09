@@ -4,13 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Timeline · Axel Fuente Morel</title>
-<meta name="claude:search" content="A minimal life-story timeline page: bold age ranges and places followed by short first-person paragraphs, from a childhood in the Dominican Republic to a real estate career in New York City. Plain text, like a personal memoir outline.">
-<meta name="description" content="The story of Axel Fuente Morel, from Villa Consuelo, Sabana de la Mar and San Pedro in the Dominican Republic to New York City real estate.">
-<link rel="canonical" href="https://axelfnt.co/timeline.html">
+<meta name="claude:search" content="A personal timeline in short first-person entries, from childhood in the Dominican Republic to moving to New York at 15, work, college, and getting into real estate. Minimal text layout like a short memoir.">
+<meta name="description" content="Axel Fuente Morel's story: growing up in Villa Consuelo, Sabana de la Mar and San Pedro de Macorís in the Dominican Republic, moving to New York City at 15, and finding his way into real estate.">
+<link rel="canonical" href="https://www.axelfnt.co/timeline.html">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Axel Fuente Morel">
 <meta property="og:title" content="Timeline · Axel Fuente Morel">
-<meta property="og:description" content="The story of Axel Fuente Morel, from Villa Consuelo, Sabana de la Mar and San Pedro in the Dominican Republic to New York City real estate.">
-<meta property="og:url" content="https://axelfnt.co/timeline.html">
+<meta property="og:description" content="Axel Fuente Morel's story: growing up in Villa Consuelo, Sabana de la Mar and San Pedro de Macorís in the Dominican Republic, moving to New York City at 15, and finding his way into real estate.">
+<meta property="og:url" content="https://www.axelfnt.co/timeline.html">
+<meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,128 +23,94 @@
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@type": "RealEstateAgent",
-   "@id": "https://axelfnt.co/#agent",
+   "@type": "Person",
+   "@id": "https://www.axelfnt.co/#axel",
    "name": "Axel Fuente Morel",
-   "alternateName": "Axel Fuente Morel | HomeX®",
-   "description": "New York City real estate agent focused on distressed properties, estates and probate, foreclosure, multifamily, and acquisitions and dispositions. English and Spanish.",
-   "url": "https://axelfnt.co",
-   "telephone": "+1-929-543-9554",
+   "url": "https://www.axelfnt.co/",
+   "jobTitle": "Licensed Real Estate Salesperson",
+   "worksFor": {
+    "@type": "RealEstateAgent",
+    "name": "HomeX® Realty"
+   },
    "email": "acquisitions@axelfnt.co",
+   "telephone": "+1-929-543-9554",
    "knowsLanguage": [
     "English",
     "Spanish"
    ],
-   "areaServed": [
-    {
-     "@type": "Place",
-     "name": "New York City"
-    },
-    {
-     "@type": "Place",
-     "name": "The Bronx"
-    },
-    {
-     "@type": "Place",
-     "name": "Manhattan"
-    },
-    {
-     "@type": "Place",
-     "name": "Riverdale"
-    },
-    {
-     "@type": "Place",
-     "name": "Mott Haven"
-    },
-    {
-     "@type": "Place",
-     "name": "Morris Heights"
-    },
-    {
-     "@type": "Place",
-     "name": "Highbridge"
-    },
-    {
-     "@type": "Place",
-     "name": "Wakefield"
-    },
-    {
-     "@type": "Place",
-     "name": "Manhattan Valley"
-    },
-    {
-     "@type": "Place",
-     "name": "Lindenhurst"
-    }
-   ],
-   "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Bronx",
-    "addressRegion": "NY",
-    "addressCountry": "US"
+   "homeLocation": {
+    "@type": "Place",
+    "name": "New York City"
    },
-   "parentOrganization": {
-    "@type": "Organization",
-    "name": "HomeX® Realty"
+   "birthPlace": {
+    "@type": "Place",
+    "name": "Dominican Republic"
    },
-   "sameAs": [
-    "https://instagram.com/axelfnt.co",
-    "https://www.zillow.com/profile/Axel%20Fuente%20Morel"
-   ],
    "knowsAbout": [
-    "Distressed property",
-    "Pre-foreclosure",
+    "Real estate",
+    "Inherited and estate property sales",
     "Foreclosure",
-    "Probate and estate sales",
     "Short sales",
-    "Multifamily",
+    "Multifamily buildings",
     "HDFC co-ops",
-    "Off-market sales",
-    "Real estate acquisitions",
-    "Real estate dispositions"
+    "Off-market property",
+    "Buying and selling property",
+    "Architecture",
+    "New York City neighborhoods"
+   ],
+   "sameAs": [
+    "https://www.instagram.com/axelfnt.co",
+    "https://www.zillow.com/profile/Axel%20Fuente%20Morel"
    ]
   },
   {
-   "@type": "WebPage",
-   "url": "https://axelfnt.co/timeline.html",
-   "name": "Timeline",
-   "description": "The story of Axel Fuente Morel, from Villa Consuelo, Sabana de la Mar and San Pedro in the Dominican Republic to New York City real estate.",
-   "about": {
-    "@id": "https://axelfnt.co/#agent"
-   }
-  },
-  {
-   "@type": "Person",
-   "name": "Axel Fuente Morel",
-   "url": "https://axelfnt.co/timeline.html",
-   "birthPlace": {
-    "@type": "Place",
-    "name": "Villa Consuelo, Dominican Republic"
+   "@type": "RealEstateAgent",
+   "@id": "https://www.axelfnt.co/#service",
+   "name": "Axel Fuente Morel | HomeX®",
+   "url": "https://www.axelfnt.co/",
+   "email": "acquisitions@axelfnt.co",
+   "telephone": "+1-929-543-9554",
+   "employee": {
+    "@id": "https://www.axelfnt.co/#axel"
    },
-   "homeLocation": {
-    "@type": "Place",
+   "areaServed": {
+    "@type": "City",
     "name": "New York City"
    },
    "knowsLanguage": [
     "English",
     "Spanish"
    ],
-   "jobTitle": "Real estate agent",
-   "affiliation": {
+   "parentOrganization": {
     "@type": "Organization",
     "name": "HomeX® Realty"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://www.axelfnt.co/timeline.html#page",
+   "url": "https://www.axelfnt.co/timeline.html",
+   "name": "Timeline",
+   "description": "Axel Fuente Morel's story: growing up in Villa Consuelo, Sabana de la Mar and San Pedro de Macorís in the Dominican Republic, moving to New York City at 15, and finding his way into real estate.",
+   "about": {
+    "@id": "https://www.axelfnt.co/#axel"
    },
-   "sameAs": [
-    "https://instagram.com/axelfnt.co",
-    "https://www.zillow.com/profile/Axel%20Fuente%20Morel"
-   ]
+   "inLanguage": "en",
+   "dateModified": "2026-12-08"
+  },
+  {
+   "@type": "ProfilePage",
+   "@id": "https://www.axelfnt.co/timeline.html#profile",
+   "mainEntity": {
+    "@id": "https://www.axelfnt.co/#axel"
+   }
   }
  ]
 }
 </script>
 </head>
 <body>
-<div id="menu">
+<nav id="menu" aria-label="Main">
   <span class="title">Axel Fuente Morel</span>
   <ul>
     <li><a href="index.html">About</a></li>
@@ -151,43 +119,44 @@
     <li><a href="reviews.html">Reviews</a></li>
     <li><a href="timeline.html" aria-current="page">Timeline</a></li>
     <li><a href="questions.html">Questions</a></li>
-    <li><a href="things.html">Things</a></li>
+    <li><a href="canvassing.html">Canvassing</a></li>
+    <li><a href="tools.html">Tools</a></li>
     <li><a href="advice.html">Advice</a></li>
   </ul>
-</div>
+</nav>
 <div id="left"></div>
-<div id="content">
+<main id="content">
 
-<p>My life in short entries. Not everything, but what matters.</p>
+<p>How I got here, in short.</p>
 
 <ul class="plain">
-  <li><b>0–8. Villa Consuelo.</b> Just a child.</li>
+  <li><b>0–8. Villa Consuelo, Santo Domingo.</b> Just a kid.</li>
 
-  <li><b>8–13. School, and big dreams.</b> First I wanted to be an architect, then a doctor. I sold helados de funditas from the galería of my house, and after that I just wanted a business. Drawing was one of my skills. When home got heavy, I escaped to the library. It was the only place that felt liberating and limitless. I also watched Property Brothers, over and over.</li>
+  <li><b>8–13. School, and big plans.</b> First I wanted to be an architect, then a doctor. Then I started selling helados de fundita, frozen juice in little plastic bags, from the galería of my house. After that, I just wanted a business. Drawing was one of my skills. When home felt heavy, I went to the library. It was the one place that felt free and limitless. I also watched Property Brothers, over and over, before I knew what real estate was.</li>
 
-  <li><b>13–14. Sabana de la Mar.</b> My sister and I moved four hours away from the draining city to the suburbs. I lived the whole teenage experience in one year.</li>
+  <li><b>13–14. Sabana de la Mar.</b> My sister and I moved four hours away from the city, to a slower and quieter place. I lived the whole teenage experience in one year.</li>
 
-  <li><b>14–15. San Pedro.</b> My sister and I had to start from scratch again, in another city. I worked with my grandma at the school cafeteria she ran and saw how money is really made: through effort. I gave up my lunch break to help out and got paid for it. After school I did the shopping with her for the next day. Before school I sold homemade jelly for extra income. Every evening I took everything from my two shifts and the jelly profits and sat down to bet it with my grandma, uncle, aunt and cousin, playing cards and pintintín. What a beautiful time.</li>
+  <li><b>14–15. San Pedro de Macorís.</b> My sister and I started from scratch again, in another city. I worked with my grandma in the school cafeteria she ran, and that's where I saw how money is really made: with effort. I gave up my lunch break to help and got paid for it. After school, I went with her to buy supplies for the next day. Before school, I sold homemade jelly. Every evening, I took what I'd earned and bet it at the table with my grandma, my uncle, my aunt and my cousin, playing cards and pintintín. Some of my best memories are from that table.</li>
 
-  <li><b>15. The news.</b> We were moving in three months. A whole new life again, this time in New York City. A dream, a movie. I thought I'd be rich the minute I got off the plane. It was a whole play against me. I got to my new home and sat down in the living room, thinking about what was next. Then I headed out and made curiosity my whole personality. No data, barely a phone, just wandering the city with my earphones. Still my favorite thing to do.</li>
+  <li><b>15. New York.</b> We found out we were moving in three months. A new life again, this time in New York City. It felt like a movie. I thought I was going to be rich the moment I got off the plane. That didn't happen. I got to our new place, sat in the living room, and thought about what was next. Then I went outside and started exploring. No data, barely a phone, just walking the city with my earphones. It's still my favorite thing to do.</li>
 
-  <li><b>15–16. Eleventh grade.</b> On my first day of high school I met a group of people who weirdly related to each other: all starting a new life, in the same classroom, one after another. Some were new to English, others had no clue what was going on. No skills, no English, just me and friends who carried me until I understood what the teachers were saying, in less than six months. Then COVID hit and the world went black.</li>
+  <li><b>15–16. Eleventh grade.</b> On my first day of high school, I ended up in a classroom full of people starting a new life, just like me. Some were new to English. Others had no idea what was going on. I didn't speak English yet, but I had friends who helped me until I could follow the teachers, in less than six months. Then COVID hit, and everything stopped.</li>
 
-  <li><b>16. The pizza shop.</b> After endlessly looking for a job (I needed that money), I got hired at a pizza shop opening down my block. I managed the back of the kitchen, deliveries and service. A shop for four, run by two. Underpaid and overworked, but now I saw the money they talk about. Class online until 12, then listening to my teachers while I worked, because I had to graduate. I worked 12 to 10 every day but one, and I yearned for that day every week. What a character development journey.</li>
+  <li><b>16. The pizza shop.</b> I looked for a job for a long time, because I needed the money. Then a pizza shop opened on my block and hired me. I ran the back of the kitchen, deliveries and the counter. It was a job for four people, done by two. Long hours, low pay, but it was the first time I really saw how money moves. I had class online until noon, then listened to my teachers while I worked, from 12 to 10, every day but one. I looked forward to that one day all week.</li>
 
-  <li><b>17. Twelfth grade, 2021.</b> I applied to college, my way out of that misery. My family was proud. I got to see my friends again. I didn't get the whole high school experience, but it was enough. I still keep those friends, and we're family now.</li>
+  <li><b>17. Graduating, 2021.</b> I applied to college. My family was proud. I got to see my friends in person again. I didn't get the full high school experience, but it was enough. Those friends are family now.</li>
 
-  <li><b>17–20. College, and being humbled.</b> I quit the job to focus on college and got humbled by what it means to be a first-generation student: either work or study, or do both and risk burning out. I used all my savings on dropshipping, then print on demand. I sat down with a friend selling framed motivational quotes in Union Square. I lost it all. I was disappointed by what I wasn't learning (why biology and physics when I'm enrolled in entrepreneurship?), so I transferred to a community college to speed things up and took every accounting and business class I could. I dropped classes after tragic events and lost my sanity for a while. I went back to a four-year college, then transferred back and forth, unsure it was the right call. Young, broke and lost.</li>
+  <li><b>College.</b> I quit the pizza shop to focus on school, and being a first-generation college student humbled me fast. You can work, or you can study, or you can do both and risk burning out. I spent my savings on dropshipping, then print on demand. I sold framed motivational quotes in Union Square with a friend. I lost it all. I also wasn't learning what I wanted to learn, so I moved to a community college and took every accounting and business class I could. After a hard stretch in my personal life, I dropped some classes. I went back to a four-year college, then changed schools again, not sure what the right call was.</li>
 
-  <li><b>Taking ownership.</b> I started learning on my own and going after what I actually cared about: creation, service, business, real estate. I'd been watching Property Brothers since I was eight. Why not find out how to make it real? I quietly dropped out of college. Not your expectations, Mom and Dad. My own thing.</li>
+  <li><b>Choosing my own direction.</b> I started learning on my own and going after what I actually cared about: creating things, business, service and real estate. I'd been watching Property Brothers since I was eight, so I figured I'd find out how it really works. I left college to go after it. It wasn't the expected path, and I knew that.</li>
 
-  <li><b>The email.</b> I found Brian Tracy, listened to his seminar and followed <a href="questions.html">his teachings</a> almost impulsively. I googled a top producer in the Bronx and sent an email: let me work for you for free, I can help with marketing. I barely knew what a font was, but I always trusted my disposition to get things done. I got a reply and my first official interview. Maria Capotorto gave me a chance, and I leveraged the hell out of it.</li>
+  <li><b>The email.</b> I found Brian Tracy, listened to his seminar, and followed his teachings almost right away. One of them was about taking initiative. So I googled a top real estate agent in the Bronx and sent her an email: let me work for you for free, I can help with marketing. I barely knew what a font was, but I knew I could figure things out. She replied, and I had my first real interview. Maria Capotorto gave me a chance, and I made the most of it.</li>
 
-  <li><b>2024. Licensed.</b> I failed the real estate exam over and over until I passed. Then I closed my first deal. I built systems, built a pipeline, learned how to talk to clients, and became part of the residential real estate industry, producing closings and building relationships.</li>
+  <li><b>2024. Licensed.</b> I failed the real estate exam more than once before I passed. Then I closed my first deal. I built systems and a pipeline, learned how to talk to clients, and became part of residential real estate at Douglas Elliman. The <a href="deals.html">deals</a> are here.</li>
 
-  <li><b>2026. Bigger.</b> The market shifted and forced changes. I left my first team and Douglas Elliman to go after bigger opportunities. I'm now affiliated with HomeX® Realty, with Rhykel Rodriguez as broker, and mentored by Michael Yakubov, principal operator at Stake® Property Group. I'm developing my judgment in commercial real estate, portfolios and distressed properties, and creating a whole new reality for myself.</li>
+  <li><b>2026. A new chapter.</b> The market changed, and so did I. I left my first team and Douglas Elliman to look for bigger opportunities. Today I'm a licensed real estate salesperson with HomeX® Realty, where Rhykel Rodriguez is the broker, and I'm learning from Michael Yakubov at Stake® Property Group. I'm working on my judgment in commercial real estate, distressed properties and buying property.</li>
 
-  <li><b>Next. Operator.</b> Intentional design, practical vacation rentals, and systems that create leverage and ease, so I can build relationships with the people who need me.</li>
+  <li><b>Next.</b> I want to become an owner and operator: places with intentional design, practical vacation rentals, and systems that make the work easier. I'm still figuring a lot of it out.</li>
 </ul>
 
 <p class="thanks"><b>With gratitude,</b><br>
@@ -195,6 +164,6 @@ Axel Fuente Morel | HomeX®<br>
 Real Estate Acquisitions &amp; Dispositions<br>
 <a href="tel:+19295439554">+1 (929) 543-9554</a></p>
 
-</div>
+</main>
 </body>
 </html>

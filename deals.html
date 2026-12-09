@@ -4,13 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deals · Axel Fuente Morel</title>
-<meta name="claude:search" content="A minimal personal website page listing real estate deal stories, each with a bold title, a short narrative and a lesson. Plain text-first layout with a right-floated menu. A broker's portfolio or case-study list.">
-<meta name="description" content="Real estate deals Axel Fuente Morel has worked in New York City, including Riverdale, Mott Haven, Highbridge, Morris Heights, Manhattan Valley and Wakefield, and the problem inside each one.">
-<link rel="canonical" href="https://axelfnt.co/deals.html">
+<meta name="claude:search" content="A minimal table of closed real estate transactions with date, property, neighborhood, side represented and sale price, newest first.">
+<meta name="description" content="Every real estate deal Axel Fuente Morel has closed: 10 sales in the Bronx and on Long Island, $4,592,500 in total, with price, date and which side he represented.">
+<link rel="canonical" href="https://www.axelfnt.co/deals.html">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Axel Fuente Morel">
 <meta property="og:title" content="Deals · Axel Fuente Morel">
-<meta property="og:description" content="Real estate deals Axel Fuente Morel has worked in New York City, including Riverdale, Mott Haven, Highbridge, Morris Heights, Manhattan Valley and Wakefield, and the problem inside each one.">
-<meta property="og:url" content="https://axelfnt.co/deals.html">
+<meta property="og:description" content="Every real estate deal Axel Fuente Morel has closed: 10 sales in the Bronx and on Long Island, $4,592,500 in total, with price, date and which side he represented.">
+<meta property="og:url" content="https://www.axelfnt.co/deals.html">
+<meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,102 +23,87 @@
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@type": "RealEstateAgent",
-   "@id": "https://axelfnt.co/#agent",
+   "@type": "Person",
+   "@id": "https://www.axelfnt.co/#axel",
    "name": "Axel Fuente Morel",
-   "alternateName": "Axel Fuente Morel | HomeX®",
-   "description": "New York City real estate agent focused on distressed properties, estates and probate, foreclosure, multifamily, and acquisitions and dispositions. English and Spanish.",
-   "url": "https://axelfnt.co",
-   "telephone": "+1-929-543-9554",
+   "url": "https://www.axelfnt.co/",
+   "jobTitle": "Licensed Real Estate Salesperson",
+   "worksFor": {
+    "@type": "RealEstateAgent",
+    "name": "HomeX® Realty"
+   },
    "email": "acquisitions@axelfnt.co",
+   "telephone": "+1-929-543-9554",
    "knowsLanguage": [
     "English",
     "Spanish"
    ],
-   "areaServed": [
-    {
-     "@type": "Place",
-     "name": "New York City"
-    },
-    {
-     "@type": "Place",
-     "name": "The Bronx"
-    },
-    {
-     "@type": "Place",
-     "name": "Manhattan"
-    },
-    {
-     "@type": "Place",
-     "name": "Riverdale"
-    },
-    {
-     "@type": "Place",
-     "name": "Mott Haven"
-    },
-    {
-     "@type": "Place",
-     "name": "Morris Heights"
-    },
-    {
-     "@type": "Place",
-     "name": "Highbridge"
-    },
-    {
-     "@type": "Place",
-     "name": "Wakefield"
-    },
-    {
-     "@type": "Place",
-     "name": "Manhattan Valley"
-    },
-    {
-     "@type": "Place",
-     "name": "Lindenhurst"
-    }
-   ],
-   "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Bronx",
-    "addressRegion": "NY",
-    "addressCountry": "US"
+   "homeLocation": {
+    "@type": "Place",
+    "name": "New York City"
    },
-   "parentOrganization": {
-    "@type": "Organization",
-    "name": "HomeX® Realty"
+   "birthPlace": {
+    "@type": "Place",
+    "name": "Dominican Republic"
    },
-   "sameAs": [
-    "https://instagram.com/axelfnt.co",
-    "https://www.zillow.com/profile/Axel%20Fuente%20Morel"
-   ],
    "knowsAbout": [
-    "Distressed property",
-    "Pre-foreclosure",
+    "Real estate",
+    "Inherited and estate property sales",
     "Foreclosure",
-    "Probate and estate sales",
     "Short sales",
-    "Multifamily",
+    "Multifamily buildings",
     "HDFC co-ops",
-    "Off-market sales",
-    "Real estate acquisitions",
-    "Real estate dispositions"
+    "Off-market property",
+    "Buying and selling property",
+    "Architecture",
+    "New York City neighborhoods"
+   ],
+   "sameAs": [
+    "https://www.instagram.com/axelfnt.co",
+    "https://www.zillow.com/profile/Axel%20Fuente%20Morel"
    ]
   },
   {
-   "@type": "WebPage",
-   "url": "https://axelfnt.co/deals.html",
-   "name": "Deals",
-   "description": "Real estate deals Axel Fuente Morel has worked in New York City, including Riverdale, Mott Haven, Highbridge, Morris Heights, Manhattan Valley and Wakefield, and the problem inside each one.",
-   "about": {
-    "@id": "https://axelfnt.co/#agent"
+   "@type": "RealEstateAgent",
+   "@id": "https://www.axelfnt.co/#service",
+   "name": "Axel Fuente Morel | HomeX®",
+   "url": "https://www.axelfnt.co/",
+   "email": "acquisitions@axelfnt.co",
+   "telephone": "+1-929-543-9554",
+   "employee": {
+    "@id": "https://www.axelfnt.co/#axel"
+   },
+   "areaServed": {
+    "@type": "City",
+    "name": "New York City"
+   },
+   "knowsLanguage": [
+    "English",
+    "Spanish"
+   ],
+   "parentOrganization": {
+    "@type": "Organization",
+    "name": "HomeX® Realty"
    }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://www.axelfnt.co/deals.html#page",
+   "url": "https://www.axelfnt.co/deals.html",
+   "name": "Deals",
+   "description": "Every real estate deal Axel Fuente Morel has closed: 10 sales in the Bronx and on Long Island, $4,592,500 in total, with price, date and which side he represented.",
+   "about": {
+    "@id": "https://www.axelfnt.co/#axel"
+   },
+   "inLanguage": "en",
+   "dateModified": "2026-12-08"
   }
  ]
 }
 </script>
 </head>
 <body>
-<div id="menu">
+<nav id="menu" aria-label="Main">
   <span class="title">Axel Fuente Morel</span>
   <ul>
     <li><a href="index.html">About</a></li>
@@ -125,40 +112,41 @@
     <li><a href="reviews.html">Reviews</a></li>
     <li><a href="timeline.html">Timeline</a></li>
     <li><a href="questions.html">Questions</a></li>
-    <li><a href="things.html">Things</a></li>
+    <li><a href="canvassing.html">Canvassing</a></li>
+    <li><a href="tools.html">Tools</a></li>
     <li><a href="advice.html">Advice</a></li>
   </ul>
-</div>
+</nav>
 <div id="left"></div>
-<div id="content">
+<main id="content">
 
-<p>Every deal I've worked, and the problem inside it. Every deal has one.</p>
+<p>I closed my first deal in December 2024: a $150,000 apartment in Parkchester, after failing the real estate exam more than once. Since then, I've sold HDFC co-ops in Morris Heights, a house in Mott Haven, and a $2.1 million house in Riverdale with a 15-year-old tree violation. Some deals took weeks. One took a year and a half. So far, that's 10 sales and $4,592,500, newest first below.</p>
 
-<ul class="plain">
-  <li><b>132 West 169th Street, Highbridge.</b> I represented the seller. It closed in 2025. [What happened and what almost went wrong.] <i>Lesson: [one line]</i>.</li>
+<p><b>Current goal:</b> $25,000,000 in sales, or my first 25 deals.</p>
 
-  <li><b>714 Ladd Road, Riverdale.</b> I represented the seller. It closed in January 2026 at $2,125,000. [What the property was, why the owner was selling, what almost went wrong, and what you did about it.] <i>Lesson: [one line]</i>.</li>
+<div class="goal">
+  <div class="goal-row"><span class="goal-label">Volume</span><span class="goal-track"><span class="goal-fill" style="width:18.4%"></span></span><span class="goal-num"><b>$4,592,500</b> | $25,000,000</span></div>
+  <div class="goal-row"><span class="goal-label">Deals</span><span class="goal-track"><span class="goal-fill" style="width:40.0%"></span></span><span class="goal-num"><b>10</b> | 25</span></div>
+</div>
 
-  <li><b>339 East 140th Street, Mott Haven.</b> I worked both the buy side and the list side. It closed in February 2026. [How you got both sides, what nearly broke the deal, and how you kept both parties trusting the process.] <i>Lesson: [one line]</i>.</li>
-
-  <li><b>1715 Nelson Avenue, Morris Heights.</b> In 1988 the City of New York sold this building to its tenants' housing corporation for $12,000. Almost forty years later, I'm selling its HDFC apartments one at a time. HDFC co-ops sell to cash buyers only, with income limits and a board to get through, so most agents skip them. I built a system for the building instead: a dashboard tracking every unit, an acquisition brief for cash buyers, and content with automated DM flows to bring the right people in. Units 4F and 6C closed in July 2026, and I represented both sides on each. Unit 2D closed in September with me on the listing side. [The hardest moment in this building.] <i>Lesson: a building is a pipeline, not a listing</i>.</li>
-
-  <li><b>4 Farragut Avenue, Lindenhurst.</b> I represented the seller. It closed in November 2026. [What happened.] <i>Lesson: [one line]</i>.</li>
-
-  <li><b>An estate sale in Manhattan Valley.</b> The owner of an HDFC co-op died in 2017. Her nephew, now in his nineties, is the administrator, and the shares are still in her name. We're under contract at $220,000, but the court limited his authority to $30,000. It won't expand that until it receives the death record of another family member who died in 2025. So the job is tracking down family records and getting a court to say yes. <i>Status: under contract, waiting on Surrogate's Court</i>.</li>
-
-  <li><b>A buyer in Wakefield.</b> The buyer and seller were $3,000 apart. The listing agent and I each gave up $1,500 of our own commission to close the gap. Then the inspection reopened the price. [How the renegotiation ended.] <i>Lesson: sometimes you pay to protect the deal</i>.</li>
-
-  <li><b>A bank-owned co-op in Riverdale.</b> My buyer paid all cash. The deal still froze for two months because the bank selling the unit wouldn't pay a $1,000 board application fee. Meanwhile her lease was running out and her documents were going stale. [Outcome.] <i>Lesson: [one line]</i>.</li>
-</ul>
-
-<p>Got a seller whose property comes with a huge complication? A foreclosure, an underwater owner, a title or estate problem, someone living there who shouldn't be: <a href="mailto:acquisitions@axelfnt.co">email me</a>. (Preferably with the court case number.)</p>
+<table class="deals">
+  <tr><td>10/26/26</td><td><b>4 Farragut Avenue</b><br>Lindenhurst</td><td>Seller</td><td class="num">$650,000</td></tr>
+  <tr><td>08/28/26</td><td><b>1715 Nelson Avenue‑2D</b><br>Morris Heights</td><td>Seller</td><td class="num">$100,000</td></tr>
+  <tr><td>07/08/26</td><td><b>1715 Nelson Avenue‑6C</b><br>Morris Heights</td><td>Dual</td><td class="num">$120,000</td></tr>
+  <tr><td>06/26/26</td><td><b>1715 Nelson Avenue‑4F</b><br>Morris Heights</td><td>Dual</td><td class="num">$110,000</td></tr>
+  <tr><td>02/06/26</td><td><b>339 East 140th Street</b><br>Mott Haven</td><td>Dual</td><td class="num">$750,000</td></tr>
+  <tr><td>02/06/26</td><td><b>132 West 169th Street‑2A</b><br>Highbridge</td><td>Seller</td><td class="num">$165,000</td></tr>
+  <tr><td>01/22/26</td><td><b>714 Ladd Road</b><br>Riverdale</td><td>Seller</td><td class="num">$2,125,000</td></tr>
+  <tr><td>04/21/25</td><td><b>325 East 201st Street‑6E</b><br>Bedford Park</td><td>Buyer</td><td class="num">$242,500</td></tr>
+  <tr><td>02/24/25</td><td><b>665 Thwaites Place‑5T</b><br>Pelham Parkway</td><td>Buyer</td><td class="num">$180,000</td></tr>
+  <tr><td>12/09/24</td><td><b>1506 Overing Street‑7C</b><br>Parkchester</td><td>Buyer</td><td class="num">$150,000</td></tr>
+</table>
 
 <p class="thanks"><b>With gratitude,</b><br>
 Axel Fuente Morel | HomeX®<br>
 Real Estate Acquisitions &amp; Dispositions<br>
 <a href="tel:+19295439554">+1 (929) 543-9554</a></p>
 
-</div>
+</main>
 </body>
 </html>

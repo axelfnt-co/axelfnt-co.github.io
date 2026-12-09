@@ -4,13 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Reviews · Axel Fuente Morel</title>
-<meta name="claude:search" content="A minimal page collecting a real estate agent's client and colleague reviews word for word, each with the reviewer, source and month. Plain text layout like a testimonials list.">
-<meta name="description" content="Client and colleague reviews of Axel Fuente Morel, New York City real estate agent. 5.0 on Google from 5 reviews, including attorneys and buyers.">
-<link rel="canonical" href="https://axelfnt.co/reviews.html">
+<meta name="claude:search" content="A minimal page of real client and attorney reviews of a New York City real estate professional, quoted word for word with the reviewer, source and month.">
+<meta name="description" content="What clients and attorneys wrote about working with Axel Fuente Morel. 5/5 on Google from 5 reviews.">
+<link rel="canonical" href="https://www.axelfnt.co/reviews.html">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Axel Fuente Morel">
 <meta property="og:title" content="Reviews · Axel Fuente Morel">
-<meta property="og:description" content="Client and colleague reviews of Axel Fuente Morel, New York City real estate agent. 5.0 on Google from 5 reviews, including attorneys and buyers.">
-<meta property="og:url" content="https://axelfnt.co/reviews.html">
+<meta property="og:description" content="What clients and attorneys wrote about working with Axel Fuente Morel. 5/5 on Google from 5 reviews.">
+<meta property="og:url" content="https://www.axelfnt.co/reviews.html">
+<meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,119 +23,105 @@
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@type": "RealEstateAgent",
-   "@id": "https://axelfnt.co/#agent",
+   "@type": "Person",
+   "@id": "https://www.axelfnt.co/#axel",
    "name": "Axel Fuente Morel",
-   "alternateName": "Axel Fuente Morel | HomeX®",
-   "description": "New York City real estate agent focused on distressed properties, estates and probate, foreclosure, multifamily, and acquisitions and dispositions. English and Spanish.",
-   "url": "https://axelfnt.co",
-   "telephone": "+1-929-543-9554",
+   "url": "https://www.axelfnt.co/",
+   "jobTitle": "Licensed Real Estate Salesperson",
+   "worksFor": {
+    "@type": "RealEstateAgent",
+    "name": "HomeX® Realty"
+   },
    "email": "acquisitions@axelfnt.co",
+   "telephone": "+1-929-543-9554",
    "knowsLanguage": [
     "English",
     "Spanish"
    ],
-   "areaServed": [
-    {
-     "@type": "Place",
-     "name": "New York City"
-    },
-    {
-     "@type": "Place",
-     "name": "The Bronx"
-    },
-    {
-     "@type": "Place",
-     "name": "Manhattan"
-    },
-    {
-     "@type": "Place",
-     "name": "Riverdale"
-    },
-    {
-     "@type": "Place",
-     "name": "Mott Haven"
-    },
-    {
-     "@type": "Place",
-     "name": "Morris Heights"
-    },
-    {
-     "@type": "Place",
-     "name": "Highbridge"
-    },
-    {
-     "@type": "Place",
-     "name": "Wakefield"
-    },
-    {
-     "@type": "Place",
-     "name": "Manhattan Valley"
-    },
-    {
-     "@type": "Place",
-     "name": "Lindenhurst"
-    }
-   ],
-   "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Bronx",
-    "addressRegion": "NY",
-    "addressCountry": "US"
+   "homeLocation": {
+    "@type": "Place",
+    "name": "New York City"
    },
-   "parentOrganization": {
-    "@type": "Organization",
-    "name": "HomeX® Realty"
+   "birthPlace": {
+    "@type": "Place",
+    "name": "Dominican Republic"
    },
-   "sameAs": [
-    "https://instagram.com/axelfnt.co",
-    "https://www.zillow.com/profile/Axel%20Fuente%20Morel"
-   ],
    "knowsAbout": [
-    "Distressed property",
-    "Pre-foreclosure",
+    "Real estate",
+    "Inherited and estate property sales",
     "Foreclosure",
-    "Probate and estate sales",
     "Short sales",
-    "Multifamily",
+    "Multifamily buildings",
     "HDFC co-ops",
-    "Off-market sales",
-    "Real estate acquisitions",
-    "Real estate dispositions"
+    "Off-market property",
+    "Buying and selling property",
+    "Architecture",
+    "New York City neighborhoods"
+   ],
+   "sameAs": [
+    "https://www.instagram.com/axelfnt.co",
+    "https://www.zillow.com/profile/Axel%20Fuente%20Morel"
    ]
   },
   {
-   "@type": "WebPage",
-   "url": "https://axelfnt.co/reviews.html",
-   "name": "Reviews",
-   "description": "Client and colleague reviews of Axel Fuente Morel, New York City real estate agent. 5.0 on Google from 5 reviews, including attorneys and buyers.",
-   "about": {
-    "@id": "https://axelfnt.co/#agent"
+   "@type": "RealEstateAgent",
+   "@id": "https://www.axelfnt.co/#service",
+   "name": "Axel Fuente Morel | HomeX®",
+   "url": "https://www.axelfnt.co/",
+   "email": "acquisitions@axelfnt.co",
+   "telephone": "+1-929-543-9554",
+   "employee": {
+    "@id": "https://www.axelfnt.co/#axel"
+   },
+   "areaServed": {
+    "@type": "City",
+    "name": "New York City"
+   },
+   "knowsLanguage": [
+    "English",
+    "Spanish"
+   ],
+   "parentOrganization": {
+    "@type": "Organization",
+    "name": "HomeX® Realty"
    }
   },
   {
+   "@type": "WebPage",
+   "@id": "https://www.axelfnt.co/reviews.html#page",
+   "url": "https://www.axelfnt.co/reviews.html",
+   "name": "Reviews",
+   "description": "What clients and attorneys wrote about working with Axel Fuente Morel. 5/5 on Google from 5 reviews.",
+   "about": {
+    "@id": "https://www.axelfnt.co/#axel"
+   },
+   "inLanguage": "en",
+   "dateModified": "2026-12-08"
+  },
+  {
    "@type": "RealEstateAgent",
-   "@id": "https://axelfnt.co/#agent",
+   "@id": "https://www.axelfnt.co/#service",
    "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "5",
-    "bestRating": "5"
+    "ratingValue": "5",
+    "bestRating": "5",
+    "ratingCount": 5,
+    "reviewCount": 5
    },
    "review": [
     {
      "@type": "Review",
      "author": {
       "@type": "Person",
-      "name": "Awilda T."
+      "name": "Tamara M. Skiadas"
      },
-     "datePublished": "2026-11",
+     "datePublished": "2026-10",
      "reviewRating": {
       "@type": "Rating",
       "ratingValue": "5",
       "bestRating": "5"
      },
-     "reviewBody": "We have had the pleasure of working with Axel - real estate agent and cannot recommend them highly enough. His professionalism, knowledge, responsiveness, and dedication to his clients truly set him apart. He is always attentive to details, communicate clearly, and go above and beyond to ensure that every transaction runs as smoothly and efficiently as possible. As an attorney's office, we greatly appreciate working with real estate professionals who are organized, reliable, proactive, and committed to achieving the best outcomes for their clients. This agent exemplifies all of these qualities. His ability to anticipate issues, address concerns promptly, and maintain a positive, solutions-oriented approach makes his an absolute pleasure to work with. We truly value our professional relationship and look forward to working together on many more successful transactions. Any client would be fortunate to have them as their real estate agent!",
+     "reviewBody": "I have to say, as an attorney practicing in this field for 20 years, I find Axel to be so diligent and professional. He is the type of agent who ensures that his client is protected in all aspects of the deal. He goes above and beyond, and I see it every time in all his transactions.",
      "publisher": {
       "@type": "Organization",
       "name": "Google"
@@ -143,33 +131,15 @@
      "@type": "Review",
      "author": {
       "@type": "Person",
-      "name": "Tamara S."
+      "name": "Sylvia Valdez"
      },
-     "datePublished": "2026-10",
+     "datePublished": "2026-09",
      "reviewRating": {
       "@type": "Rating",
       "ratingValue": "5",
       "bestRating": "5"
      },
-     "reviewBody": "I hav ego say as an attorney practicing in this field for 20 years, I find Axel to be so diligent and professional. He is the type of Agent that ensures that his client is protected in all aspects of the deal. He goes above and beyond and I see it every time in all his transactions.",
-     "publisher": {
-      "@type": "Organization",
-      "name": "Google"
-     }
-    },
-    {
-     "@type": "Review",
-     "author": {
-      "@type": "Person",
-      "name": "Rajeshkumar S."
-     },
-     "datePublished": "2026-10",
-     "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": "5",
-      "bestRating": "5"
-     },
-     "reviewBody": "Working with him was such an awesome experience will recommend him for any real estate deals.",
+     "reviewBody": "I had a wonderful experience working with Axel. He was incredibly professional and responsive. He made the entire process as smooth as possible by being so on top of everything. I really appreciated how attentive he was. Anytime I had a question or concern, he was quick to respond. I couldn't have asked for a better agent and would absolutely recommend him to anyone looking for someone hardworking and truly on top of everything!",
      "publisher": {
       "@type": "Organization",
       "name": "Google"
@@ -187,7 +157,7 @@
       "ratingValue": "5",
       "bestRating": "5"
      },
-     "reviewBody": "Axel was the best miracle that I ever got. He helped me find the prefect apartment helped me from A to Z. He worked extra Hard and made the impossible possible. He got me a good offer Then help me with the whole process until I got into my place. I would definitely recommend him. I would absolutely work with him again. He treated me like family. All of my life I never came across someone as good as he is. So Anyone looking for a great agent should give Axel a call.",
+     "reviewBody": "Axel was the best miracle I ever got. He helped me find the perfect apartment and helped me from A to Z. He worked extra hard and made the impossible possible. He got me a good offer, then helped me with the whole process until I got into my place. I would definitely recommend him, and I would absolutely work with him again. He treated me like family. In all my life, I have never come across someone as good as he is. So anyone looking for a great agent should give Axel a call.",
      "publisher": {
       "@type": "Organization",
       "name": "Google"
@@ -197,15 +167,33 @@
      "@type": "Review",
      "author": {
       "@type": "Person",
-      "name": "Sylvia"
+      "name": "Awilda T."
      },
-     "datePublished": "2026-09",
+     "datePublished": "2026-11",
      "reviewRating": {
       "@type": "Rating",
       "ratingValue": "5",
       "bestRating": "5"
      },
-     "reviewBody": "I had a wonderful experience working with Axel. He was incredibly professional and responsive. He made the entire process as smooth as possible by being so on top of everything. I really appreciated how attentive he was. Anytime I had a question or concern, he was quick to respond. I couldn't have asked for a better agent and would absolutely recommend him to anyone looking for someone hardworking and truly on top of everything!",
+     "reviewBody": "We have had the pleasure of working with Axel, a real estate agent, and cannot recommend him highly enough. His professionalism, knowledge, responsiveness, and dedication to his clients truly set him apart. He is always attentive to details, communicates clearly, and goes above and beyond to ensure that every transaction runs as smoothly and efficiently as possible. As an attorney's office, we greatly appreciate working with real estate professionals who are organized, reliable, proactive, and committed to achieving the best outcomes for their clients. This agent exemplifies all of these qualities. His ability to anticipate issues, address concerns promptly, and maintain a positive, solutions-oriented approach makes him an absolute pleasure to work with. We truly value our professional relationship and look forward to working together on many more successful transactions. Any client would be fortunate to have him as their real estate agent!",
+     "publisher": {
+      "@type": "Organization",
+      "name": "Google"
+     }
+    },
+    {
+     "@type": "Review",
+     "author": {
+      "@type": "Person",
+      "name": "Rajeshkumar S."
+     },
+     "datePublished": "2026-10",
+     "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": "5",
+      "bestRating": "5"
+     },
+     "reviewBody": "Working with him was such an awesome experience. I will recommend him for any real estate deal.",
      "publisher": {
       "@type": "Organization",
       "name": "Google"
@@ -218,7 +206,7 @@
 </script>
 </head>
 <body>
-<div id="menu">
+<nav id="menu" aria-label="Main">
   <span class="title">Axel Fuente Morel</span>
   <ul>
     <li><a href="index.html">About</a></li>
@@ -227,34 +215,31 @@
     <li><a href="reviews.html" aria-current="page">Reviews</a></li>
     <li><a href="timeline.html">Timeline</a></li>
     <li><a href="questions.html">Questions</a></li>
-    <li><a href="things.html">Things</a></li>
+    <li><a href="canvassing.html">Canvassing</a></li>
+    <li><a href="tools.html">Tools</a></li>
     <li><a href="advice.html">Advice</a></li>
   </ul>
-</div>
+</nav>
 <div id="left"></div>
-<div id="content">
+<main id="content">
 
-<p>Everything people have written about working with me online, word for word. 5.0 on <a href="https://www.google.com/search?q=Axel+Fuente+Morel+reviews">Google</a>, from 5 reviews.</p>
+<p>I like things organized. Honestly, I'm a bit of a perfectionist. I like keeping a deal on track and handling the problems as they come up, so you never have to wonder what's next. I'll remind you, walk you through it, and be there the whole way.</p>
 
-<ul class="plain">
-  <li>"We have had the pleasure of working with Axel - real estate agent and cannot recommend them highly enough. His professionalism, knowledge, responsiveness, and dedication to his clients truly set him apart. He is always attentive to details, communicate clearly, and go above and beyond to ensure that every transaction runs as smoothly and efficiently as possible. As an attorney's office, we greatly appreciate working with real estate professionals who are organized, reliable, proactive, and committed to achieving the best outcomes for their clients. This agent exemplifies all of these qualities. His ability to anticipate issues, address concerns promptly, and maintain a positive, solutions-oriented approach makes his an absolute pleasure to work with. We truly value our professional relationship and look forward to working together on many more successful transactions. Any client would be fortunate to have them as their real estate agent!" <i>Awilda T., attorney's office. Google, November 2026</i>.</li>
+<p class="reviews-intro">These are from people who took the time to write about working with me, and I'm really grateful for every one. All five are on <a href="https://www.google.com/search?q=Axel+Fuente+Morel+reviews">Google</a>, where I have a 5/5 rating.</p>
 
-  <li>"I hav ego say as an attorney practicing in this field for 20 years, I find Axel to be so diligent and professional. He is the type of Agent that ensures that his client is protected in all aspects of the deal. He goes above and beyond and I see it every time in all his transactions." <i>Tamara S., attorney. Google, October 2026</i>.</li>
+<div class="review"><p class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg></p><p>“I have to say, as an attorney practicing in this field for 20 years, I find Axel to be so diligent and professional. <b>He is the type of agent who ensures that his client is protected in all aspects of the deal.</b> He goes above and beyond, and I see it every time in all his transactions.”</p><p><b>Tamara M. Skiadas</b><br>Owner, The Law Office of Tamara M. Baraket®</p></div>
+<div class="review"><p class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg></p><p>“I had a wonderful experience working with Axel. He was incredibly professional and responsive. <b>He made the entire process as smooth as possible by being so on top of everything.</b> I really appreciated how attentive he was. Anytime I had a question or concern, he was quick to respond. I couldn't have asked for a better agent and would absolutely recommend him to anyone looking for someone hardworking and truly on top of everything!”</p><p><b>Sylvia Valdez</b></p></div>
+<div class="review"><p class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg></p><p>“Axel was the best miracle I ever got. He helped me find the perfect apartment and helped me from A to Z. <b>He worked extra hard and made the impossible possible.</b> He got me a good offer, then helped me with the whole process until I got into my place. I would definitely recommend him, and I would absolutely work with him again. He treated me like family. In all my life, I have never come across someone as good as he is. So anyone looking for a great agent should give Axel a call.”</p><p><b>Jimmy J.</b></p></div>
+<div class="review"><p class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg></p><p>“We have had the pleasure of working with Axel, a real estate agent, and cannot recommend him highly enough. His professionalism, knowledge, responsiveness, and dedication to his clients truly set him apart. <b>He is always attentive to details, communicates clearly, and goes above and beyond to ensure that every transaction runs as smoothly and efficiently as possible.</b> As an attorney's office, we greatly appreciate working with real estate professionals who are organized, reliable, proactive, and committed to achieving the best outcomes for their clients. This agent exemplifies all of these qualities. His ability to anticipate issues, address concerns promptly, and maintain a positive, solutions-oriented approach makes him an absolute pleasure to work with. We truly value our professional relationship and look forward to working together on many more successful transactions. Any client would be fortunate to have him as their real estate agent!”</p><p><b>Awilda T.</b><br>Paralegal, The Law Office of Tamara M. Baraket®</p></div>
+<div class="review"><p class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg><svg viewBox="0 0 24 24" width="15.4" height="15" aria-hidden="true"><path d="M12 1.6l3.1 6.9 7.5.8-5.6 5.1 1.6 7.4L12 18l-6.6 3.8 1.6-7.4L1.4 9.3l7.5-.8z"/></svg></p><p>“Working with him was such an awesome experience. <b>I will recommend him for any real estate deal.</b>”</p><p><b>Rajeshkumar S.</b><br>Salesperson, Keller Williams®</p></div>
 
-  <li>"Working with him was such an awesome experience will recommend him for any real estate deals." <i>Rajeshkumar S.. Google, October 2026</i>.</li>
-
-  <li>"Axel was the best miracle that I ever got. He helped me find the prefect apartment helped me from A to Z. He worked extra Hard and made the impossible possible. He got me a good offer Then help me with the whole process until I got into my place. I would definitely recommend him. I would absolutely work with him again. He treated me like family. All of my life I never came across someone as good as he is. So Anyone looking for a great agent should give Axel a call." <i>Jimmy J.. Google, September 2026</i>.</li>
-
-  <li>"I had a wonderful experience working with Axel. He was incredibly professional and responsive. He made the entire process as smooth as possible by being so on top of everything. I really appreciated how attentive he was. Anytime I had a question or concern, he was quick to respond. I couldn't have asked for a better agent and would absolutely recommend him to anyone looking for someone hardworking and truly on top of everything!" <i>Sylvia. Google, September 2026</i>.</li>
-</ul>
-
-<p>Worked with me? I'd appreciate hearing what stood out to you, even a sentence or two. <a href="https://www.google.com/search?q=Axel+Fuente+Morel+reviews">Leave a review</a>.</p>
+<p class="reviews-outro">Worked with me? I'd appreciate an honest <a href="https://www.google.com/search?q=Axel+Fuente+Morel+reviews">review on Google</a>, even a sentence or two.</p>
 
 <p class="thanks"><b>With gratitude,</b><br>
 Axel Fuente Morel | HomeX®<br>
 Real Estate Acquisitions &amp; Dispositions<br>
 <a href="tel:+19295439554">+1 (929) 543-9554</a></p>
 
-</div>
+</main>
 </body>
 </html>

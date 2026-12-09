@@ -1,3 +1,21 @@
+/* Spacing system: 4/8-point tokens, one vertical rhythm for every page.
+   Body stays 13px / 18px (the Collison look). Closer = related, farther = separate. */
+:root {
+  --s-4: 4px; --s-8: 8px; --s-12: 12px; --s-16: 16px; --s-20: 20px; --s-24: 24px;
+  --s-32: 32px; --s-40: 40px; --s-48: 48px; --s-64: 64px; --s-80: 80px; --s-96: 96px;
+  --gap-micro: var(--s-8);      /* related details: a name and its title, a bar and its label */
+  --gap-small: var(--s-16);     /* paragraph to paragraph */
+  --gap-item: var(--s-12);      /* list item to list item */
+  --gap-head: var(--s-8);       /* a heading to what it introduces */
+  --gap-group: var(--s-32);     /* content groups: intro to list, goal to table */
+  --gap-section: var(--s-48);   /* a new subject on the same page */
+  --gap-footer: var(--s-64);    /* content to signature */
+  --top: var(--s-32);           /* top of page, menu and content line up */
+}
+@media (max-width: 720px) {
+  :root { --gap-group: var(--s-24); --gap-section: var(--s-32); --gap-footer: var(--s-48); --top: var(--s-24); }
+}
+
 /* Layout copied 1:1 from patrickcollison.com, Helvetica swapped for Google Sans. */
 body { font-family: "Google Sans", Helvetica; font-size: 13px; }
 #menu { float: right; margin-top: 30px; margin-right: 20px; text-align: right; width: 150px; font-family: "Google Sans", "Helvetica Neue", Helvetica; }
@@ -35,6 +53,10 @@ a:hover { text-decoration: underline dotted; text-decoration-thickness: 1.5px; t
 #content .thanks { margin-top: 1em; padding-top: 0.6em; border-top: 1px solid rgb(238, 238, 238); margin-bottom: 4em; font-size: 13px; line-height: 17px; color: rgb(119, 119, 119); text-align: left; }
 #content .thanks a { color: rgb(119, 119, 119); }
 
+/* Legal disclosure under the signature (required for NY licensees) */
+#content .disclosure { margin-top: 1em; margin-bottom: 4em; line-height: 17px; color: rgb(119, 119, 119); text-align: left; }
+#content .disclosure a { color: rgb(119, 119, 119); }
+
 /* Phones only: desktop is untouched */
 @media (max-width: 720px) {
   #left { display: none; }
@@ -43,3 +65,77 @@ a:hover { text-decoration: underline dotted; text-decoration-thickness: 1.5px; t
   #content { float: none; width: auto; }
   body { margin: 0 16px; }
 }
+
+/* Canvassing pictures */
+figure { margin: 0 0 1.5em; }
+figure img { display: block; max-width: 100%; height: auto; }
+figcaption { margin-top: .4em; }
+
+/* Deals table: same size as everything else, no lines */
+table.deals { border-collapse: collapse; width: 100%; margin: 0 0 1.5em; }
+table.deals td { padding: 0 1em .9em 0; vertical-align: top; text-align: left; }
+table.deals td:last-child { padding-right: 0; }
+table.deals td.num { text-align: right; white-space: nowrap; font-weight: bold; }
+table.deals td:first-child { white-space: nowrap; }
+
+/* Review cards, like the Google review graphics */
+#content .reviews-intro { margin-bottom: 36px; }
+#content .review { margin: 0 0 54px; }
+#content .review p { margin: 0 0 18px; }
+#content .review p:last-child { margin-bottom: 0; }
+#content .review .stars { margin: 0 0 19px; line-height: 15px; height: 15px; text-align: left; }
+#content .review .stars svg { display: inline-block; vertical-align: top; fill: #fbbc04; margin-right: .8px; }
+#content .review .source { color: #777; }
+
+/* Goal bars, styled like the Sales Radar progress bar: white cell, thin black border, light red berry fill */
+#content .goal { margin: 0 0 1.5em; display: grid; grid-template-columns: auto 1fr auto; column-gap: 1em; row-gap: .6em; align-items: center; }
+#content .goal-row { display: contents; line-height: 18px; }
+#content .goal-label { min-width: 4em; font-weight: bold; }
+#content .goal-track { flex: 1; height: 18px; border: 1px solid #000; background: #fff; padding: 2px; box-sizing: border-box; }
+#content .goal-fill { display: block; height: 100%; background: #e6b8af; }
+#content .goal-num { font-weight: normal; white-space: nowrap; text-align: right; }
+
+/* match paragraph color */
+#content table.deals, #content .goal { color: rgb(51, 51, 51); line-height: 18px; }
+#content .goal-track { border-color: rgb(51, 51, 51); }
+
+/* ── Spacing system applied (overrides the older one-off margins above) ── */
+#menu { margin-top: var(--top); }
+#content { margin-top: var(--top); }
+#content > :first-child { margin-top: 0; }
+#content p, #content ul, #content ol, #content table, #content figure { margin: 0 0 var(--gap-small); }
+#content li { margin-bottom: var(--gap-item); }
+#content li:last-child { margin-bottom: 0; }
+#content h2 { margin: var(--gap-section) 0 var(--gap-head); }
+#content h2 + p, #content h2 + ul { margin-top: 0; }
+#content p + ul.plain, #content p + ol.brackets { margin-top: var(--gap-small); }
+#content .thanks { margin-top: var(--gap-footer); margin-bottom: var(--s-64); padding-top: var(--s-12); }
+
+figure { margin: 0 0 var(--gap-group); }
+figcaption { margin-top: var(--gap-micro); }
+
+/* Deals */
+#content .goal { margin: var(--s-12) 0 var(--gap-group); row-gap: var(--gap-micro); column-gap: var(--s-16); }
+#content table.deals { margin: 0 0 var(--gap-small); }
+#content table.deals td { padding: 0 var(--s-16) var(--s-16) 0; }
+#content table.deals td:last-child { padding-right: 0; }
+#content table.deals tr:last-child td { padding-bottom: 0; }
+
+/* Reviews */
+#content .reviews-intro { margin-bottom: var(--gap-group); }
+#content .review { margin: 0 0 var(--gap-section); }
+#content .review:last-of-type { margin-bottom: 0; }
+#content .review .stars { margin: 0 0 var(--s-8); }
+#content .review p { margin: 0 0 var(--s-12); }
+#content .review p:last-child { margin-bottom: 0; }
+
+@media (max-width: 720px) {
+  body { margin: 0 var(--s-24); }
+  #menu { margin: var(--top) 0 0; }
+  #menu li { margin-right: var(--s-12); }
+  #content { margin-top: var(--s-40); }
+}
+
+/* Reviews: keep justified, but never split a word inside a quote */
+#content .review p { hyphens: manual; -webkit-hyphens: manual; }
+#content .reviews-outro { margin-top: var(--gap-section); }

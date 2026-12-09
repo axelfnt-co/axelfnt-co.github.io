@@ -3,14 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Axel Fuente Morel · NYC Real Estate</title>
-<meta name="claude:search" content="A minimal personal homepage for a New York City real estate agent: a short first-person bio with links to deals, reviews, services, a life timeline, things he knows and does, and advice. Plain text layout with a right-floated menu.">
-<meta name="description" content="Axel Fuente Morel is a New York City real estate agent with HomeX® Realty, focused on distressed properties, estates, foreclosure and multifamily across the Bronx and NYC. English and Spanish.">
-<link rel="canonical" href="https://axelfnt.co/">
+<title>Axel Fuente Morel</title>
+<meta name="claude:search" content="A minimal personal homepage for a New York City real estate professional: a short plain-English introduction, a list of personal interests, and links to deals, services, reviews, a life timeline, reflection questions, field notes and advice.">
+<meta name="description" content="Axel Fuente Morel lives in New York City and works in real estate, mostly buying and selling property when the situation isn't simple. Licensed real estate salesperson with HomeX® Realty. English and Spanish.">
+<link rel="canonical" href="https://www.axelfnt.co/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Axel Fuente Morel · NYC Real Estate">
-<meta property="og:description" content="Axel Fuente Morel is a New York City real estate agent with HomeX® Realty, focused on distressed properties, estates, foreclosure and multifamily across the Bronx and NYC. English and Spanish.">
-<meta property="og:url" content="https://axelfnt.co/">
+<meta property="og:site_name" content="Axel Fuente Morel">
+<meta property="og:title" content="Axel Fuente Morel · New York City Real Estate">
+<meta property="og:description" content="Axel Fuente Morel lives in New York City and works in real estate, mostly buying and selling property when the situation isn't simple. Licensed real estate salesperson with HomeX® Realty. English and Spanish.">
+<meta property="og:url" content="https://www.axelfnt.co/">
+<meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,102 +23,94 @@
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@type": "RealEstateAgent",
-   "@id": "https://axelfnt.co/#agent",
+   "@type": "Person",
+   "@id": "https://www.axelfnt.co/#axel",
    "name": "Axel Fuente Morel",
-   "alternateName": "Axel Fuente Morel | HomeX®",
-   "description": "New York City real estate agent focused on distressed properties, estates and probate, foreclosure, multifamily, and acquisitions and dispositions. English and Spanish.",
-   "url": "https://axelfnt.co",
-   "telephone": "+1-929-543-9554",
+   "url": "https://www.axelfnt.co/",
+   "jobTitle": "Licensed Real Estate Salesperson",
+   "worksFor": {
+    "@type": "RealEstateAgent",
+    "name": "HomeX® Realty"
+   },
    "email": "acquisitions@axelfnt.co",
+   "telephone": "+1-929-543-9554",
    "knowsLanguage": [
     "English",
     "Spanish"
    ],
-   "areaServed": [
-    {
-     "@type": "Place",
-     "name": "New York City"
-    },
-    {
-     "@type": "Place",
-     "name": "The Bronx"
-    },
-    {
-     "@type": "Place",
-     "name": "Manhattan"
-    },
-    {
-     "@type": "Place",
-     "name": "Riverdale"
-    },
-    {
-     "@type": "Place",
-     "name": "Mott Haven"
-    },
-    {
-     "@type": "Place",
-     "name": "Morris Heights"
-    },
-    {
-     "@type": "Place",
-     "name": "Highbridge"
-    },
-    {
-     "@type": "Place",
-     "name": "Wakefield"
-    },
-    {
-     "@type": "Place",
-     "name": "Manhattan Valley"
-    },
-    {
-     "@type": "Place",
-     "name": "Lindenhurst"
-    }
-   ],
-   "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Bronx",
-    "addressRegion": "NY",
-    "addressCountry": "US"
+   "homeLocation": {
+    "@type": "Place",
+    "name": "New York City"
    },
-   "parentOrganization": {
-    "@type": "Organization",
-    "name": "HomeX® Realty"
+   "birthPlace": {
+    "@type": "Place",
+    "name": "Dominican Republic"
    },
-   "sameAs": [
-    "https://instagram.com/axelfnt.co",
-    "https://www.zillow.com/profile/Axel%20Fuente%20Morel"
-   ],
    "knowsAbout": [
-    "Distressed property",
-    "Pre-foreclosure",
+    "Real estate",
+    "Inherited and estate property sales",
     "Foreclosure",
-    "Probate and estate sales",
     "Short sales",
-    "Multifamily",
+    "Multifamily buildings",
     "HDFC co-ops",
-    "Off-market sales",
-    "Real estate acquisitions",
-    "Real estate dispositions"
+    "Off-market property",
+    "Buying and selling property",
+    "Architecture",
+    "New York City neighborhoods"
+   ],
+   "sameAs": [
+    "https://www.instagram.com/axelfnt.co",
+    "https://www.zillow.com/profile/Axel%20Fuente%20Morel"
    ]
   },
   {
-   "@type": "WebPage",
-   "url": "https://axelfnt.co/",
-   "name": "About",
-   "description": "Axel Fuente Morel is a New York City real estate agent with HomeX® Realty, focused on distressed properties, estates, foreclosure and multifamily across the Bronx and NYC. English and Spanish.",
-   "about": {
-    "@id": "https://axelfnt.co/#agent"
+   "@type": "RealEstateAgent",
+   "@id": "https://www.axelfnt.co/#service",
+   "name": "Axel Fuente Morel | HomeX®",
+   "url": "https://www.axelfnt.co/",
+   "email": "acquisitions@axelfnt.co",
+   "telephone": "+1-929-543-9554",
+   "employee": {
+    "@id": "https://www.axelfnt.co/#axel"
+   },
+   "areaServed": {
+    "@type": "City",
+    "name": "New York City"
+   },
+   "knowsLanguage": [
+    "English",
+    "Spanish"
+   ],
+   "parentOrganization": {
+    "@type": "Organization",
+    "name": "HomeX® Realty"
    }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://www.axelfnt.co/#page",
+   "url": "https://www.axelfnt.co/",
+   "name": "Axel Fuente Morel · New York City Real Estate",
+   "description": "Axel Fuente Morel lives in New York City and works in real estate, mostly buying and selling property when the situation isn't simple. Licensed real estate salesperson with HomeX® Realty. English and Spanish.",
+   "about": {
+    "@id": "https://www.axelfnt.co/#axel"
+   },
+   "inLanguage": "en",
+   "dateModified": "2026-12-08"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.axelfnt.co/#site",
+   "name": "Axel Fuente Morel",
+   "url": "https://www.axelfnt.co/",
+   "inLanguage": "en"
   }
  ]
 }
 </script>
 </head>
 <body>
-<div id="menu">
+<nav id="menu" aria-label="Main">
   <span class="title">Axel Fuente Morel</span>
   <ul>
     <li><a href="index.html" aria-current="page">About</a></li>
@@ -125,32 +119,51 @@
     <li><a href="reviews.html">Reviews</a></li>
     <li><a href="timeline.html">Timeline</a></li>
     <li><a href="questions.html">Questions</a></li>
-    <li><a href="things.html">Things</a></li>
+    <li><a href="canvassing.html">Canvassing</a></li>
+    <li><a href="tools.html">Tools</a></li>
     <li><a href="advice.html">Advice</a></li>
   </ul>
-</div>
+</nav>
 <div id="left"></div>
-<div id="content">
+<main id="content">
 
-<p>I'm a real estate agent in New York City. I work with owners whose property comes with a complication (foreclosure, an estate, a title problem, a building nobody wants to deal with) and with the attorneys, property managers, agents and operators who run into those situations every day.</p>
+<p>I live in New York City and work in real estate. Most of my work is buying and selling property, often when the situation isn't simple.</p>
 
 <p>I grew up in the Dominican Republic and came to New York at 15. I work in English, Spanish and, most days, both at once. The whole story is on the <a href="timeline.html">timeline</a>.</p>
 
-<p>I started in the Bronx on The Capotorto Team at Douglas Elliman. In 2026 the market shifted and I left to go after bigger opportunities. I'm now affiliated with HomeX® Realty and mentored by Michael Yakubov, principal operator at Stake® Property Group, building judgment in commercial real estate, portfolios and distressed properties.</p>
+<p>A lot of what I do is reading public records, looking at properties, talking to people, and figuring out what's stopping a sale from moving forward. You can see how that plays out on <a href="deals.html">deals</a>, and how I might help you on <a href="services.html">services</a>.</p>
 
-<p>Most of what I do is not glamorous. I read court cases, pull deeds, knock on doors and track every conversation in a system I built myself. The <a href="deals.html">deals</a> page has the stories. The <a href="services.html">services</a> page has who I help and how.</p>
+<p>I'm a licensed real estate salesperson with HomeX® Realty. I started in the Bronx with the Capotorto Team at Douglas Elliman. Now I'm learning from Michael Yakubov at Stake® Property Group, mostly about buying property, distressed properties and commercial real estate.</p>
 
-<p>I'm not a savior. I'm in the business of solutions: creating leverage for whoever thinks there's no way, creating outcomes, and going out of my way to make things work for whoever is working with me, for me, or with my service.</p>
+<p>One day, I'd like to own and operate places that are beautiful, practical, and enjoyable to stay in. I'm not there yet. The <a href="timeline.html">timeline</a> is how I got this far.</p>
 
-<p>Long term, I want to be an operator, with intentional design, practical vacation rentals and systems that create leverage and ease. My goal is to develop my potential, find my area of excellence and use it for growth and service.</p>
+<h2>Things I'm interested in...</h2>
 
-<p>If you own something complicated, or you know someone who does, <a href="mailto:acquisitions@axelfnt.co">email me</a>.</p>
+<ul class="plain">
+  <li><b>Real estate.</b> I spend a lot of time trying to understand why some properties sit stuck for years, and what's keeping them from being used.</li>
+
+  <li><b>Architecture.</b> I wanted to be an architect when I was a kid, and drawing was one of my skills. I still pay more attention to buildings, floor plans and how a space feels than I probably need to.</li>
+
+  <li><b>Cities.</b> I've been exploring New York since I got here at 15, usually walking with my earphones in. Walking neighborhoods is still one of the ways I learn about real estate. Some of what I notice ends up on <a href="canvassing.html">canvassing</a>.</li>
+
+  <li><b>Systems.</b> I build my own tools to keep track of deals, people and next steps. I like it when a business gets easier to run without getting worse. A few of them are on <a href="tools.html">tools</a>.</li>
+
+  <li><b>Business.</b> I've been selling things since I was a kid: helados, homemade jelly, framed quotes in Union Square. I like seeing how people turn effort and ideas into something useful.</li>
+
+  <li><b>People.</b> I want to understand why people decide what they decide, why change is hard, and how to explain a difficult situation so it's easier to understand.</li>
+
+  <li><b>Growing.</b> I'm curious about how much a person can grow through learning and practice. I keep a list of <a href="questions.html">questions</a> I'm curious about.</li>
+
+  <li><b>Hospitality.</b> I like thinking about what makes a place enjoyable to stay in: the design, the service, and the feeling of being there.</li>
+</ul>
+
+<p>If you want to talk, about a property or anything else here, <a href="mailto:acquisitions@axelfnt.co">email me</a>.</p>
 
 <p class="thanks"><b>With gratitude,</b><br>
 Axel Fuente Morel | HomeX®<br>
 Real Estate Acquisitions &amp; Dispositions<br>
 <a href="tel:+19295439554">+1 (929) 543-9554</a></p>
 
-</div>
+</main>
 </body>
 </html>
