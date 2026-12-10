@@ -178,3 +178,9 @@ figcaption { margin-top: var(--gap-micro); }
   #menu ul.secondary { margin-top: var(--s-8); }
   #menu ul.secondary li { display: inline; margin-right: var(--s-12); }
 }
+
+/* Footer icons: email, Instagram, LinkedIn. Same gray as the signature. */
+#content .thanks .social { display: flex; gap: var(--s-12); margin-top: var(--s-12); }
+#content .thanks .social a { display: inline-flex; color: rgb(119, 119, 119); text-decoration: none; }
+#content .thanks .social a:hover { color: rgb(51, 51, 51); }
+#content .thanks .social svg { fill: currentColor; display: block; }
