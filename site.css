@@ -139,3 +139,17 @@ figcaption { margin-top: var(--gap-micro); }
 /* Reviews: keep justified, but never split a word inside a quote */
 #content .review p { hyphens: manual; -webkit-hyphens: manual; }
 #content .reviews-outro { margin-top: var(--gap-section); }
+
+/* Questions: question on the left, answer on the right, like the Deals table */
+#content .faq-title { margin: var(--gap-section) 0 var(--s-12); }
+#content .faq-intro + .faq-title { margin-top: var(--gap-group); }
+#content table.faq { border-collapse: collapse; width: 100%; margin: 0; color: rgb(51, 51, 51); line-height: 18px; }
+#content table.faq td { vertical-align: top; text-align: left; padding: 0 0 var(--s-16); hyphens: manual; -webkit-hyphens: manual; }
+#content table.faq td:first-child { width: 42%; padding-right: var(--s-24); font-weight: bold; }
+#content table.faq tr:last-child td { padding-bottom: 0; }
+#content .faq-ask { margin-top: var(--gap-group); }
+@media (max-width: 600px) {
+  #content table.faq, #content table.faq tbody, #content table.faq tr, #content table.faq td { display: block; width: auto; }
+  #content table.faq td:first-child { width: auto; padding: 0 0 var(--s-4); }
+  #content table.faq td:last-child { padding-bottom: var(--s-16); }
+}
