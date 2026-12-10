@@ -2,7 +2,7 @@
 
 > Axel Fuente Morel lives in New York City and works in real estate, mostly buying and selling property when the
 > situation isn't simple: inherited and estate property, foreclosure, short sales, liens, violations, tenant
-> situations, multifamily and off-market property. He is a licensed real estate salesperson with HomeX® Realty, and works
+> situations, multifamily and off-market property. He is a licensed real estate salesperson with HomeX Realty, and works
 > with owners, attorneys, agents, property managers, investors and buyers. He speaks English and Spanish.
 > He does not give legal advice or offer property management.
 
@@ -28,3 +28,4 @@ Reviews: 5/5 on Google from 5 reviews.
 - [Canvassing](https://www.axelfnt.co/canvassing.html): pictures and notes from walking New York neighborhoods
 - [Tools](https://www.axelfnt.co/tools.html): free templates for agents: deal trackers for co-ops, condos, houses, multifamily and commercial
 - [Advice](https://www.axelfnt.co/advice.html): plain advice he tries to follow
+- [Notebook](https://www.axelfnt.co/notebook.html): index of his questions, canvassing notes and advice

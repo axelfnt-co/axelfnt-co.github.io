@@ -154,14 +154,27 @@ figcaption { margin-top: var(--gap-micro); }
   #content table.faq td:last-child { padding-bottom: var(--s-16); }
 }
 
-/* Portrait: the polaroid sits in the empty left column, top lined up with the first line of text, mirroring the menu on the right */
-#left.has-portrait { height: auto; overflow: visible; margin-top: calc(var(--top) - 6px); }
-#left .portrait { margin: 0 var(--s-16) 0 auto; width: 180px; }
-#left .portrait img { display: block; width: 180px; height: auto; }
-#left .portrait-slot { display: flex; width: 140px; height: 175px; border: 1px dashed rgb(51, 51, 51); color: rgb(119, 119, 119); align-items: center; justify-content: center; text-align: center; box-sizing: border-box; }
+/* Portrait: sits on top of the About text, lined up with the left edge of the column */
+#content .portrait { margin: 0 0 var(--s-32); width: 200px; }
+#content .portrait img { display: block; width: 200px; height: auto; }
+#content .portrait-slot { display: flex; width: 160px; height: 200px; border: 1px dashed rgb(51, 51, 51); color: rgb(119, 119, 119); align-items: center; justify-content: center; text-align: center; box-sizing: border-box; }
 @media (max-width: 720px) {
-  #left.has-portrait { display: block; float: none; width: auto; height: auto; margin: var(--s-32) 0 0; }
-  #left .portrait { margin: 0; width: 170px; }
-  #left .portrait img { width: 170px; }
-  #left.has-portrait + #content { margin-top: var(--s-24); }
+  #content .portrait { width: 170px; margin-bottom: var(--s-24); }
+  #content .portrait img { width: 170px; }
+}
+
+/* Menu: name, five sections, then the open section's pages (smaller and lighter) */
+#menu a.title { font-weight: 400; color: inherit; text-decoration: none; display: inline-block; }
+#menu a.title:hover { text-decoration: underline dotted; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+#menu li a.in { text-decoration: underline dotted; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+#menu ul.secondary { margin-top: var(--s-12); font-size: 12px; line-height: 20px; }
+#menu ul.secondary a { font-weight: 400; color: rgb(119, 119, 119); }
+#menu ul.secondary a:hover, #menu ul.secondary a[aria-current] { color: rgb(51, 51, 51); }
+#menu ul.secondary a[aria-current] { text-decoration: underline dotted; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+#menu a:focus-visible { outline: 1px dotted currentColor; outline-offset: 2px; }
+#content .deals-outro { margin-top: var(--gap-group); }
+#content .nb-entry { margin-bottom: var(--s-16); }
+@media (max-width: 720px) {
+  #menu ul.secondary { margin-top: var(--s-8); }
+  #menu ul.secondary li { display: inline; margin-right: var(--s-12); }
 }
