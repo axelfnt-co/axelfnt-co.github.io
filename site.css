@@ -153,3 +153,15 @@ figcaption { margin-top: var(--gap-micro); }
   #content table.faq td:first-child { width: auto; padding: 0 0 var(--s-4); }
   #content table.faq td:last-child { padding-bottom: var(--s-16); }
 }
+
+/* Portrait: the polaroid sits in the empty left column, top lined up with the first line of text, mirroring the menu on the right */
+#left.has-portrait { height: auto; overflow: visible; margin-top: calc(var(--top) - 6px); }
+#left .portrait { margin: 0 var(--s-16) 0 auto; width: 180px; }
+#left .portrait img { display: block; width: 180px; height: auto; }
+#left .portrait-slot { display: flex; width: 140px; height: 175px; border: 1px dashed rgb(51, 51, 51); color: rgb(119, 119, 119); align-items: center; justify-content: center; text-align: center; box-sizing: border-box; }
+@media (max-width: 720px) {
+  #left.has-portrait { display: block; float: none; width: auto; height: auto; margin: var(--s-32) 0 0; }
+  #left .portrait { margin: 0; width: 170px; }
+  #left .portrait img { width: 170px; }
+  #left.has-portrait + #content { margin-top: var(--s-24); }
+}
