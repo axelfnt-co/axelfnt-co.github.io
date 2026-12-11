@@ -4,7 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#1A2415">
+<link rel="alternate" hreflang="en" href="https://www.axelfnt.co/menu.html"><link rel="alternate" hreflang="es" href="https://www.axelfnt.co/menu-es.html">
 <title>Menu — Real Estate Acquisitions &amp; Dispositions | Axel Fuente Morel</title>
+<link rel="icon" href="favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <meta name="claude:search" content="Axel Fuente Morel's menu: three ways to work with him in New York City real estate. Acquisitions (buying), dispositions (selling, including inherited, foreclosure, short sale, tenant and title situations) and collaborations with agents, attorneys, investors and other professionals.">
 <meta name="description" content="Helping property owners, attorneys, real estate agents and investors buy, sell and work through complicated real estate transactions in New York City.">
 <link rel="canonical" href="https://www.axelfnt.co/menu.html">
@@ -17,8 +20,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="icon" href="favicon.ico?v=2" sizes="any">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <link rel="stylesheet" href="site.css">
 <script type="application/ld+json">
 {
@@ -108,7 +109,7 @@
     "@id": "https://www.axelfnt.co/#service"
    },
    "areaServed": "New York City",
-   "description": "Help finding and buying homes, apartments, cooperatives, condominiums, land, multifamily, off-market, distressed and investment properties."
+   "description": "Help finding and buying cooperatives, condominiums, land, multifamily, off-market, distressed and investment properties."
   },
   {
    "@type": "Service",
@@ -144,6 +145,7 @@
       <li><a href="tools.html">Tools</a></li>
       <li><a href="notebook.html">Notebook</a></li>
     </ul></nav>
+    <a class="hdr-cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Let's talk</a>
   </div>
 </header>
 <nav id="sub" aria-label="Menu pages"><ul>
@@ -152,48 +154,77 @@
 </ul></nav>
 <div id="page">
 <section class="hero">
-  <p class="label"><span class="acc">00</span> / <span data-t="Menu">Menu</span></p>
-  <h1>Buy. Sell.<span class="two">Work it together.</span></h1>
+  <p class="label"><span class="acc">00</span> <span class="sep" aria-hidden="true"></span> <span data-t="Menu">Menu</span></p>
+  <h1>Buy. Sell.<span class="two">Work together.</span></h1>
+  <p class="lang"><a href="menu.html" aria-current="page" hreflang="en">EN</a><span class="sep" aria-hidden="true"></span><a href="menu-es.html" hreflang="es" lang="es">ES</a></p>
   
 </section>
 
 <main id="content">
-<p>I help people buy, sell and move real estate deals forward. I also work with people who see opportunities we can pursue together.</p>
+<p>Whether you have a property, a problem or an opportunity, I can help you figure out what to do next.</p>
 <p class="menu-meta">New York City · English &amp; Español</p>
-<p class="menu-start"><a class="btn" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Let's talk</a><span class="menu-aside">A conversation is a good place to start.</span></p>
+<p class="menu-start"><a class="btn" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Let's talk</a><span class="menu-aside">No commitment. Just a conversation about your situation.</span></p>
+
+<div class="proof"><div class="stat"><b>10</b><span>Closed sales</span></div><div class="stat"><b class="acc">$4.59M</b><span>Sales volume</span></div><div class="stat"><b>EN/ES</b><span>Two languages</span></div><blockquote class="pull"><p>“He is the type of agent who ensures that his client is protected in all aspects of the deal.”</p><footer><b>Tamara M. Skiadas</b> Owner, The Law Office of Tamara M. Baraket</footer></blockquote></div>
+<script>
+(function(){
+  // Numbers count up once when they come into view, unless motion is reduced.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  var els = [].slice.call(document.querySelectorAll('.proof .stat b'));
+  els.forEach(function(el){
+    var t = el.textContent, m = t.match(/^(\D*)([\d.,]+)(.*)$/); if (!m) return;
+    el._c = { p: m[1], e: parseFloat(m[2].replace(/,/g, '')), d: (m[2].split('.')[1] || '').length, s: m[3], f: t };
+    el.textContent = m[1] + (0).toFixed(el._c.d) + m[3];
+  });
+  function run(el){
+    var c = el._c, t0 = null, dur = 1400;
+    function step(ts){
+      if (!t0) t0 = ts;
+      var k = Math.min(1, (ts - t0) / dur), v = c.e * (1 - Math.pow(1 - k, 3));
+      el.textContent = k < 1 ? c.p + v.toFixed(c.d) + c.s : c.f;
+      if (k < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting) { io.unobserve(e.target); run(e.target); } });
+  }, { threshold: .4 });
+  els.forEach(function(el){ if (el._c) io.observe(el); });
+})();
+</script>
 
 <div class="offers">
 <section class="offer" aria-labelledby="offer-01">
 <p class="offer-label">01 · Acquisitions</p>
 <h2 id="offer-01">I want to buy.</h2>
-<p>Whether you're looking for a home, an investment or an off-market property, I can help you find opportunities, understand what you're buying and move forward.</p>
-<p class="offer-examples">Homes and apartments · Cooperatives · Condominiums · Land · Multifamily properties · Off-market opportunities · Distressed properties · Investment properties</p>
+<p>Find the right property. Understand the numbers, the risks and what it will take to close.</p>
+<p class="offer-examples">Cooperatives · Condominiums · Land · Multifamily properties · Off-market opportunities · Distressed properties · Investment properties</p>
 <p class="offer-cta"><a class="cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Tell me what you're looking for</a></p>
 </section>
 <section class="offer" aria-labelledby="offer-02">
 <p class="offer-label">02 · Dispositions</p>
 <h2 id="offer-02">I want to sell.</h2>
-<p>A property doesn't need to be in perfect condition or have a simple story to be sold. I can help you understand your options, find buyers and work through the real estate side of the sale.</p>
+<p>You don't need to solve every problem with your property before we talk. We'll look at what you have, what you owe and what options you may have.</p>
 <p class="offer-examples">Inherited properties · Properties facing foreclosure · Short sales · Properties with tenants · Liens, violations or title issues · Traditional property sales</p>
-<p class="offer-cta"><a class="cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Tell me about your property</a></p>
+<p class="offer-cta"><a class="cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Discuss your property</a></p>
 </section>
 <section class="offer" aria-labelledby="offer-03">
 <p class="offer-label">03 · Collaborations</p>
 <h2 id="offer-03">Let's work together.</h2>
-<p>Have a difficult deal, a client who needs help, a property that needs a buyer or an opportunity worth exploring? I'm open to working on it together.</p>
-<p class="offer-examples">Co-brokerage · Difficult or stalled transactions · Investor and buyer introductions · Property research · Acquisition opportunities · Real estate support for attorneys · Professional partnerships</p>
-<p class="offer-cta"><a class="cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Explore working together</a></p>
+<p>Have a deal that's not moving? A client who needs help? An opportunity you can't take on alone? Let's see what we can do together.</p>
+<p class="offer-examples">Agents · Attorneys · Investors · Property managers · Professional partners</p>
+<p class="offer-cta"><a class="cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Bring me in</a></p>
 </section>
 </div>
 
 <h2 class="menu-h">What brings you here?</h2>
 <table class="faq who">
-  <tr><td>Property owners</td><td>You have a property and want to understand what you can do with it. I can help you explore its value, your sale options and what it would take to move forward.<br><a class="cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Discuss your property</a></td></tr>
-  <tr><td>Attorneys</td><td>You have a client or case that involves real estate. I can help with the property research, buyer search, marketing and sale coordination while you handle the legal matters.<br><a class="cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Discuss a case</a></td></tr>
-  <tr><td>Real estate agents</td><td>You have a difficult listing, a deal that is not moving or a client who needs additional support. We can explore working together through an approved brokerage arrangement.<br><a class="cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Discuss a deal</a></td></tr>
-  <tr><td>Investors and operators</td><td>You are looking for properties to buy, opportunities to explore or assets to sell. Tell me what you are looking for. I can help identify and research opportunities that may fit.<br><a class="cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Share your criteria</a></td></tr>
-  <tr><td>Property managers and building owners</td><td>You have a property, a unit or an ownership situation that requires real estate support. I can help explore the commercial options and coordinate the appropriate transaction work.<br><a class="cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Discuss the property</a></td></tr>
-  <tr><td>Professional partners</td><td>You are a lender, contractor, architect, engineer, title professional or someone whose work intersects with real estate. I'd like to know what you do and see where our work may connect.<br><a class="cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Introduce yourself</a></td></tr>
+  <tr><td>Property owners</td><td>You have a property and you're not sure what to do with it. I'll help you see your options clearly: what it's worth, what's in the way, and what it would take to sell.<br><a class="cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Discuss your property</a></td></tr>
+  <tr><td>Attorneys</td><td>You have a client or a case that involves real estate. You handle the legal work. I'll handle the real estate side: researching the property, finding buyers and coordinating the sale with your office.<br><a class="cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Discuss a case</a></td></tr>
+  <tr><td>Real estate agents</td><td>You have a listing or a deal that's not moving. You don't have to walk away from it. Bring me the problem, and let's work it together through an approved brokerage arrangement, with respect for your client relationship.<br><a class="cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Discuss a deal</a></td></tr>
+  <tr><td>Investors and operators</td><td>You're looking for properties to buy, or assets to sell. Tell me what you want. I'll keep your criteria in mind as I research properties and come across opportunities.<br><a class="cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Share your criteria</a></td></tr>
+  <tr><td>Property managers and building owners</td><td>A building or a unit needs a sale or a purchase to move forward. I can look at the options and coordinate the real estate side with the right people.<br><a class="cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Discuss the property</a></td></tr>
+  <tr><td>Professional partners</td><td>You're a lender, contractor, architect, engineer or title professional. I'd like to know what you do and see where our work connects.<br><a class="cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Introduce yourself</a></td></tr>
 </table>
 
 <h2 class="menu-h">How I work.</h2>
@@ -205,15 +236,46 @@
 </ol>
 <p class="menu-note">Talking to me doesn't commit you to anything. Not every situation has an easy answer, but I'll tell you what I see.</p>
 
+<h2 class="menu-h">Let's figure out what's possible.</h2>
+<p>Tell me about your property, your deal or your idea. I'll listen, ask questions and tell you what I see. Then you decide what makes sense next.</p>
+<ul class="facts">
+  <li>In English or Spanish.</li>
+  <li>No obligation to move forward.</li>
+  <li>Prefer not to book? Call <a href="tel:+19295439554">+1 (929) 543-9554</a> or email <a href="mailto:sales@axelfnt.co">sales@axelfnt.co</a>.</li>
+</ul>
+<p class="menu-start"><a class="btn" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Schedule a conversation</a></p>
+
 <h2 class="menu-h">The work speaks for itself.</h2>
 <p class="menu-proof">I've closed <b>10 sales</b>, <b>$4,592,500</b> in total. Every one is on <a href="deals.html">deals</a>, with the date, the price and which side I represented. What people said about working with me is on <a href="reviews.html">reviews</a>.</p>
+<script>
+(function(){
+  // The proof numbers count up once when they come into view, unless motion is reduced.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  var els = [].slice.call(document.querySelectorAll('.menu-proof b'));
+  els.forEach(function(el){
+    var t = el.textContent, m = t.match(/^(\D*)([\d,]+)(.*)$/); if (!m) return;
+    el._c = { p: m[1], e: parseInt(m[2].replace(/,/g, ''), 10), comma: m[2].indexOf(',') > -1, s: m[3], f: t };
+    el.textContent = m[1] + '0' + m[3];
+  });
+  function fmt(c, v){ var n = Math.round(v); return c.comma ? n.toLocaleString('en-US') : String(n); }
+  function run(el){
+    var c = el._c, t0 = null, dur = 1400;
+    function step(ts){
+      if (!t0) t0 = ts;
+      var k = Math.min(1, (ts - t0) / dur), v = c.e * (1 - Math.pow(1 - k, 3));
+      el.textContent = k < 1 ? c.p + fmt(c, v) + c.s : c.f;
+      if (k < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting) { io.unobserve(e.target); run(e.target); } });
+  }, { threshold: .4 });
+  els.forEach(function(el){ if (el._c) io.observe(el); });
+})();
+</script>
 
-<h2 class="menu-h">Good things start with a conversation.</h2>
-<p>You don't need to have everything figured out. Whether you have a property, a difficult deal, an idea or an opportunity worth exploring, tell me what's on your mind.</p>
-<p>We'll start there.</p>
-<p class="menu-start"><a class="btn" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Let's talk</a><span class="menu-aside">Or <a href="mailto:sales@axelfnt.co">sales@axelfnt.co</a>.</span></p>
-
-<p class="menu-fine">I'm a licensed real estate salesperson with HomeX Realty. I help with the real estate side of a deal. I don't give legal, tax or lending advice, and I don't offer foreclosure defense, loan modifications, property management or appraisals. When a deal needs an attorney, a lender or another expert, I'll help bring the right person in.</p>
+<p class="menu-fine">I'm a licensed real estate salesperson with HomeX® Realty. I help with the real estate side of a deal. I don't give legal, tax or lending advice, and I don't offer foreclosure defense, loan modifications, property management or appraisals. When a deal needs an attorney, a lender or another expert, I'll help bring the right person in.</p>
 
 <p class="thanks"><a class="sig-strong" href="https://www.axelfnt.co/">With gratitude,</a><br>
 <a href="index.html">Axel Fuente Morel | Real Estate</a><br>

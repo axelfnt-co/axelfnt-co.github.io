@@ -4,7 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#1A2415">
+
 <title>Axel Fuente Morel · New York City Real Estate</title>
+<link rel="icon" href="favicon.ico?v=2" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <meta name="claude:search" content="A minimal personal homepage for a New York City real estate professional: a short plain-English introduction, a list of personal interests, and links to deals, a menu of services, reviews, a life timeline, reflection questions, field notes and advice.">
 <meta name="description" content="Axel Fuente Morel lives in New York City and works in real estate, mostly buying and selling property when the situation isn't simple. Licensed real estate salesperson with HomeX Realty. English and Spanish.">
 <link rel="canonical" href="https://www.axelfnt.co/">
@@ -17,8 +20,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="icon" href="favicon.ico?v=2" sizes="any">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <link rel="stylesheet" href="site.css">
 <script type="application/ld+json">
 {
@@ -124,6 +125,7 @@
       <li><a href="tools.html">Tools</a></li>
       <li><a href="notebook.html">Notebook</a></li>
     </ul></nav>
+    <a class="hdr-cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Let's talk</a>
   </div>
 </header>
 <nav id="sub" aria-label="About pages"><ul>
@@ -133,11 +135,38 @@
 </ul></nav>
 <div id="page">
 <section class="hero">
-  <p class="label"><span class="acc">00</span> / <span data-t="MMXXVI">MMXXVI</span></p>
+  <p class="label"><span class="acc">00</span> <span class="sep" aria-hidden="true"></span> <span data-t="MMXXVI">MMXXVI</span></p>
   <h1>Real estate.<span class="two">Even when it's complicated.</span></h1>
-  <p class="lede">You'll understand what's happening, and I'll tell you the truth about it.</p>
+  
+  <p class="lede">You'll understand what's happening, and I'll tell you the truth about it.</p><p class="menu-start hero-cta"><a class="btn" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Let's talk</a><a class="cta" href="menu.html">See how I can help</a></p><p class="cred">Licensed Real Estate Salesperson · HomeX® Realty</p>
 </section>
-<section class="stats" aria-label="Proof"><p class="label"><span class="acc">01</span> / The numbers</p><div class="stat"><b>10</b><span>Sales closed</span></div><div class="stat"><b class="acc">$4.59M</b><span>In total sales</span></div><div class="stat"><b>2</b><span>Languages, English &amp; Español</span></div><p class="src">Every sale is listed on <a href="deals.html">deals</a>: $4,592,500 across 10 closings since 2024.</p></section>
+<section class="stats" aria-label="Proof"><p class="label"><span class="acc">01</span> <span class="sep" aria-hidden="true"></span> The numbers</p><div class="stat"><b>10</b><span>Sales closed</span></div><div class="stat"><b class="acc">$4.59M</b><span>In total sales</span></div><div class="stat"><b>2</b><span>Languages, English &amp; Español</span></div><p class="src"><span>Every sale is on the record: <b>$4,592,500</b> across 10 closings since 2024.</span><a href="deals.html">See every deal</a></p></section>
+<script>
+(function(){
+  // Numbers count up once when they come into view, unless motion is reduced.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  var els = [].slice.call(document.querySelectorAll('.stats .stat b'));
+  els.forEach(function(el){
+    var t = el.textContent, m = t.match(/^(\D*)([\d.,]+)(.*)$/); if (!m) return;
+    el._c = { p: m[1], e: parseFloat(m[2].replace(/,/g, '')), d: (m[2].split('.')[1] || '').length, s: m[3], f: t };
+    el.textContent = m[1] + (0).toFixed(el._c.d) + m[3];
+  });
+  function run(el){
+    var c = el._c, t0 = null, dur = 1400;
+    function step(ts){
+      if (!t0) t0 = ts;
+      var k = Math.min(1, (ts - t0) / dur), v = c.e * (1 - Math.pow(1 - k, 3));
+      el.textContent = k < 1 ? c.p + v.toFixed(c.d) + c.s : c.f;
+      if (k < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting) { io.unobserve(e.target); run(e.target); } });
+  }, { threshold: .4 });
+  els.forEach(function(el){ if (el._c) io.observe(el); });
+})();
+</script>
 <main id="content" style="counter-reset: sec 1">
 <p>I live in New York City and work in real estate. Most of my work is buying and selling property, often when the situation isn't simple.</p>
 
