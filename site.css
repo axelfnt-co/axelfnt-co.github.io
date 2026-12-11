@@ -122,7 +122,13 @@ i, em { color: var(--ink); }
 #content ol.steps b { font-family: var(--sans); }
 #content .menu-note { color: var(--mute); margin-top: 20px; }
 #content .menu-proof b { color: var(--ink); }
-#content .menu-fine { margin-top: 56px; font: 700 12px/20px var(--sans); color: var(--mute); letter-spacing: .02em; }
+#content p.menu-fine { margin: 28px 0 0; max-width: 600px; font: 400 11px/16px var(--sans); color: var(--mute); letter-spacing: 0; text-align: justify; hyphens: auto; }
+#content p.menu-fine + .thanks { margin-top: 64px; }
+/* Menu opening: one large lead sentence, then a ruled row with the button and its note */
+#content p.menu-lead { margin: 0; max-width: 30ch; font: 500 28px/38px var(--sans); letter-spacing: -0.01em; color: var(--ink); text-wrap: pretty; }
+#content .menu-start.intro { margin: 36px 0 0; padding-top: 24px; border-top: 1px solid var(--line); gap: 12px 24px; }
+#content .menu-start.intro .menu-aside { max-width: 34ch; font-size: 14px; line-height: 22px; }
+@media (max-width: 640px) { #content p.menu-lead { font-size: 22px; line-height: 31px; } }
 
 /* Notebook */
 #content .nb-entry { padding: 20px 0; margin: 0 !important; border-bottom: 1px solid var(--line); }
@@ -313,6 +319,15 @@ body { color: var(--ink); }
 @keyframes cta-ring { 0% { box-shadow: 0 0 0 0 rgba(210,100,60,.55); } 45%, 100% { box-shadow: 0 0 0 10px rgba(210,100,60,0); } }
 @media (prefers-reduced-motion: reduce) { #top .hdr-cta::before, #top .hdr-cta::after { animation: none; } #top .hdr-cta:hover { transform: none; } }
 
+/* Header button removed from the top bar; its live dot and breathing ring now sit on every page button */
+#top .hdr-cta { display: none; }
+#content a.btn, .hero a.btn { position: relative; gap: 8px; transition: background .2s, border-color .2s, transform .2s; }
+#content a.btn::before, .hero a.btn::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; flex: none; animation: cta-dot 2.4s ease-in-out infinite; }
+#content a.btn::after, .hero a.btn::after { content: ""; position: absolute; inset: 0; border-radius: 4px; box-shadow: 0 0 0 0 rgba(210,100,60,.55); pointer-events: none; animation: cta-ring 3.6s cubic-bezier(.2,.6,.3,1) infinite; }
+#content a.btn:hover, .hero a.btn:hover { transform: translateY(-1px); }
+#content a.btn:hover::after, .hero a.btn:hover::after { animation: none; }
+@media (prefers-reduced-motion: reduce) { #content a.btn::before, #content a.btn::after, .hero a.btn::before, .hero a.btn::after { animation: none; } #content a.btn:hover, .hero a.btn:hover { transform: none; } }
+
 /* Calmer spacing between sections */
 #content h2 { margin-top: 88px; }
 #content h2.menu-h { margin-top: 88px; }
@@ -408,10 +423,53 @@ body { color: var(--ink); }
 #content .menu-fine { margin: 48px 0 0; font: 400 11px/15px var(--sans); letter-spacing: 0; color: var(--mute); text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 #content .menu-fine + .thanks { margin-top: 12px; }
 
+/* Home credential line: a short terracotta rule leads into a quiet caps label */
+.hero .cred { display: flex; align-items: center; gap: 14px; margin-top: 36px; color: var(--mute); }
+.hero .cred::before { content: ""; width: 32px; height: 2px; background: var(--accent); flex: none; }
+
+/* Home numbers strip: even columns with thin dividers */
+.stats { column-gap: 0; align-items: start; }
+.stats .stat { min-width: 0; padding: 0 32px; border-left: 1px solid var(--line); }
+.stats .label + .stat { padding-left: 0; border-left: 0; }
+.stats .stat span { max-width: 22ch; }
+@media (max-width: 1000px) {
+  .stats { column-gap: 0; }
+  .stats .stat { padding: 0 20px; }
+}
+@media (max-width: 640px) {
+  .stats { row-gap: 0; }
+  .stats .stat { padding: 20px 0; border-left: 0; border-top: 1px solid var(--line); }
+  .stats .label + .stat { padding-top: 0; border-top: 0; }
+  .stats .src { margin-top: 12px; }
+}
+/* Numbers scale with the column so $4.59M never runs into its neighbour */
+.stats .stat b { font-size: clamp(44px, 5.6vw, 80px); white-space: nowrap; }
+.stats .stat { padding: 4px 28px 8px; }
+.stats .label + .stat { padding-left: 0; }
+.stats .stat span { margin-top: 14px; }
+.stats .src { margin-top: 36px; }
+@media (max-width: 1000px) { .stats .stat { padding: 4px 20px 8px; } }
+@media (max-width: 640px) {
+  .stats .stat b { font-size: 64px; }
+  .stats .stat { padding: 20px 0; }
+  .stats .label + .stat { padding-top: 0; }
+}
+
 /* Selected deals: result as its own strip */
 #content .cases-intro { color: var(--mute) !important; margin: -12px 0 24px; }
 #content .case-where { margin: -4px 0 14px !important; font: 700 11px/1.6 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--mute) !important; }
 #content .case { padding: 40px 0 36px; }
+/* Case label: editorial, no filled tag. Number, a thin rule, the theme in quiet caps */
+#content .case { position: relative; }
+#content .case .case-label { display: flex; align-items: center; gap: 14px; margin: 0 0 18px !important; }
+#content .case .case-label .tag { order: 2; background: none; padding: 0; border-radius: 0; color: var(--mute) !important; font: 700 11px/1.6 var(--sans); letter-spacing: .18em; }
+#content .case .case-n { order: 1; display: inline-flex; align-items: center; gap: 14px; margin: 0; font: 400 22px/1 var(--display); letter-spacing: .02em; color: var(--accent); }
+#content .case .case-n::after { content: ""; width: 32px; height: 1px; background: var(--accent); }
+@media (min-width: 1001px) {
+  #content .case .case-n { position: absolute; left: calc(-1 * var(--label-col)); top: 36px; font-size: 64px; line-height: .9; }
+  #content .case .case-n::after { display: none; }
+  #content .case .case-label::before { content: ""; width: 32px; height: 1px; background: var(--accent); flex: none; }
+}
 #content .case-result { margin-top: 24px; border-top: 1px solid var(--line); padding-top: 14px; }
 #content .case-result-label { margin: 0 0 10px !important; font: 700 11px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--mute) !important; }
 #content .case-result ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; }
@@ -421,4 +479,80 @@ body { color: var(--ink); }
   #content .case-result ul { display: block; }
   #content .case-result li { padding: 6px 0; border-left: 0; border-top: 1px solid var(--line); font-size: 20px; }
   #content .case-result li:first-child { border-top: 0; padding-top: 0; }
+}
+
+/* Review numbers: same as Selected deals. Big Anton number in the left column, a thin Terracotta rule before the stars */
+#content .review::before { font: 400 64px/.9 var(--display); letter-spacing: .02em; color: var(--accent); top: 44px; }
+#content .review .stars { display: flex; align-items: center; gap: 0; line-height: 1; }
+#content .review .stars::before { content: ""; width: 32px; height: 1px; margin-right: 14px; background: var(--accent); flex: none; }
+#content .review .stars svg { margin-right: 3px; }
+@media (max-width: 1000px) {
+  #content .review { padding-top: 40px; }
+  #content .review::before { position: static; display: inline-flex; align-items: center; gap: 14px; margin: 0 0 16px; font-size: 22px; line-height: 1; }
+  #content .review::after { content: none; }
+  #content .review .stars::before { content: none; }
+}
+
+/* ══ Mobile & tablet refinement (≤1000px only). Desktop is locked: nothing here applies above 1000px. ══ */
+@media (max-width: 1000px) {
+  /* Calmer rhythm between sections */
+  #content h2 { margin-top: 64px; padding-top: 26px; }
+  #content h2.menu-h { margin-top: 64px; }
+  #content .next { margin-top: 64px; }
+  #content .thanks { margin-top: 80px; }
+  /* Menu: the proof strip flows straight into the offers (no empty band) */
+  #content .proof ~ .offers { margin-top: 0; border-top: 0; }
+  #content .proof { padding-bottom: 28px; }
+  #content .offer { padding: 36px 0 32px; }
+}
+
+@media (max-width: 640px) {
+  /* Header and hero */
+  .hero { padding: 40px 0 40px; }
+  .hero .label { padding-bottom: 16px; }
+  .hero h1 { font-size: 50px; }
+  #content { padding-top: 36px; }
+
+  /* Section numbers sit tight above their heading */
+  #content h2 { font-size: 36px; margin-top: 56px; padding-top: 24px; }
+  #content h2.menu-h { margin-top: 56px; }
+  #content .offer h2 { font-size: 40px; }
+  #content .next { margin-top: 56px; }
+  #content .thanks { margin-top: 64px; padding-bottom: 48px; }
+
+  /* Home numbers: one compact row of three, thin dividers, like desktop */
+  .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 32px 0; }
+  .stats .label { grid-column: 1 / -1; padding: 0 0 18px; }
+  .stats .stat, .stats .label + .stat { padding: 0 10px; border-top: 0; border-left: 1px solid var(--line); }
+  .stats .label + .stat { padding-left: 0; border-left: 0; }
+  .stats .stat b { font-size: 30px; }
+  .stats .stat span { margin-top: 8px; font-size: 10px; line-height: 1.4; letter-spacing: .1em; }
+  .stats .src { grid-column: 1 / -1; margin-top: 24px; padding-top: 16px; font-size: 14px; line-height: 22px; }
+
+  /* Menu proof: the same compact row */
+  #content .proof { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin-top: 36px; padding: 24px 0; }
+  #content .proof .stat { padding: 0 10px; border-left: 1px solid var(--line); }
+  #content .proof .stat:first-child { padding-left: 0; border-left: 0; }
+  #content .proof .stat b { font-size: 30px; white-space: nowrap; }
+  #content .proof .stat span { font-size: 10px; letter-spacing: .1em; }
+  #content .pull { margin-top: 24px; padding-top: 18px; }
+  #content .pull p { font-size: 18px; line-height: 27px; }
+  #content .pull footer b { display: block; margin: 0 0 2px; }
+
+  /* Deals goal: label, bar, then the numbers, full width */
+  #content .goal { gap: 22px; margin: 28px 0 8px; }
+  #content .goal-row { grid-template-columns: 1fr; gap: 8px; }
+  #content .goal-label, #content .goal-track, #content .goal-num { grid-column: 1; grid-row: auto; }
+
+  /* Selected deals and reviews breathe a little less */
+  #content .case { padding: 32px 0 28px; }
+  #content .review { padding: 32px 0 30px; }
+  #content .review::before { margin-bottom: 12px; }
+  #content .review p:last-child { margin-top: 18px; }
+
+  /* Questions */
+  #content summary { font-size: 16px; line-height: 24px; padding: 16px 36px 16px 0; }
+
+  /* Footer line */
+  .colophon { padding-bottom: 32px; line-height: 1.7; }
 }
