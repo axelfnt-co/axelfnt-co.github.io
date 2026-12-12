@@ -67,6 +67,8 @@ i, em { color: var(--ink); }
 #content ul.plain { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 #content ul.plain > li { padding: 18px 0; border-bottom: 1px solid var(--line); }
 #content ul.plain > li > b:first-child { display: inline; }
+#content ul.plain.interests > li { padding: 22px 0 20px; }
+#content ul.plain.interests > li > b:first-child { display: inline; margin: 0; font-weight: 700; color: var(--ink); }
 
 /* Tables: deals, questions, who */
 #content table { width: 100%; border-collapse: collapse; margin: 0; }
@@ -124,6 +126,8 @@ i, em { color: var(--ink); }
 #content .menu-proof b { color: var(--ink); }
 #content p.menu-fine { margin: 28px 0 0; max-width: 600px; font: 400 11px/16px var(--sans); color: var(--mute); letter-spacing: 0; text-align: justify; hyphens: auto; }
 #content p.menu-fine + .thanks { margin-top: 64px; }
+main#content p.menu-fine { max-width: none; line-height: 14px; margin-top: 24px; }
+main#content p.menu-fine + p.thanks { margin-top: 20px; }
 /* Menu opening: one large lead sentence, then a ruled row with the button and its note */
 #content p.menu-lead { margin: 0; max-width: 30ch; font: 500 28px/38px var(--sans); letter-spacing: -0.01em; color: var(--ink); text-wrap: pretty; }
 #content .menu-start.intro { margin: 36px 0 0; padding-top: 24px; border-top: 1px solid var(--line); gap: 12px 24px; }
@@ -152,12 +156,16 @@ i, em { color: var(--ink); }
 
 /* Section rail (desktop only) */
 #rail { position: fixed; right: 24px; top: 50%; transform: translateY(-50%); list-style: none; margin: 0; padding: 0; display: none; }
-#rail li { display: flex; justify-content: flex-end; align-items: center; gap: 10px; height: 22px; }
-#rail a { font: 700 11px var(--sans); letter-spacing: .12em; color: transparent; white-space: nowrap; transition: color .2s; }
-#rail li::after { content: ""; width: 10px; height: 1px; background: #3a3a3a; transition: width .2s, background .2s; }
+#rail { counter-reset: rail; }
+#rail li { counter-increment: rail; display: flex; justify-content: flex-end; align-items: center; gap: 12px; height: 28px; }
+#rail a { font: 700 11px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; text-decoration: none; color: transparent; white-space: nowrap; transition: color .2s; }
+#rail a::after { content: counter(rail, decimal-leading-zero); margin-left: 10px; padding-left: 10px; background: linear-gradient(var(--line), var(--line)) left center / 1px 11px no-repeat; color: var(--mute); transition: color .2s; }
+#rail li::after { content: ""; width: 12px; height: 2px; background: #3a3a3a; transition: width .2s, background .2s; }
 #rail:hover a { color: var(--mute); }
+#rail a:hover { color: var(--ink); text-decoration: none; }
 #rail li.on a { color: var(--ink); }
-#rail li.on::after { width: 20px; background: var(--ink); }
+#rail li.on a::after { color: var(--accent); }
+#rail li.on::after { width: 28px; background: var(--ink); }
 @media (min-width: 1280px) { #rail { display: block; } }
 
 @media (max-width: 1000px) {
@@ -555,4 +563,29 @@ body { color: var(--ink); }
 
   /* Footer line */
   .colophon { padding-bottom: 32px; line-height: 1.7; }
+}
+
+/* ── Collaborators page (new classes only; nothing else on the site changes) ── */
+#content .collab-key { display: flex; flex-wrap: wrap; gap: 6px 28px; margin: 0 0 8px; font-size: 14px; line-height: 22px; color: var(--mute); }
+#content .collab-key b { font: 700 11px/22px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink); margin-right: 6px; }
+#content .collab-group { border-top: 2px solid var(--line); }
+#content .collab { padding: 28px 0 26px; border-bottom: 1px solid var(--line); }
+#content .collab p { margin: 0 0 8px; }
+#content .collab-kind { font: 700 11px/1 var(--sans) !important; letter-spacing: .12em; text-transform: uppercase; color: var(--mute) !important; margin-bottom: 12px !important; }
+#content .collab h3 { margin: 0 0 6px; font: 400 32px/1.06 var(--display); text-transform: uppercase; color: var(--ink); letter-spacing: .01em; }
+#content .collab-org { font-size: 15px; line-height: 22px; color: var(--mute) !important; margin-bottom: 12px !important; }
+#content .collab-org a { color: var(--mute); }
+#content .collab-areas { font: 700 11px/1.7 var(--sans) !important; letter-spacing: .12em; text-transform: uppercase; color: var(--mute) !important; margin-top: 12px !important; }
+#content .collab-rel { color: var(--ink) !important; margin-top: 12px !important; }
+#content .collab-card { margin: 18px 0 0 !important; padding-left: 16px; border-left: 2px solid var(--line); font-size: 15px; line-height: 24px; }
+#content .collab-card span { display: block; }
+#content .collab-card .cc-name { font-weight: 700; }
+#content .collab-acts { display: flex; flex-wrap: wrap; gap: 10px 24px; margin-top: 16px !important; }
+#content .collab-acts a, #content .collab-acts button { font: 700 11px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink); background: none; border: 0; padding: 0 0 5px; border-bottom: 2px solid var(--accent); text-decoration: none; cursor: pointer; }
+#content .collab-acts a:hover, #content .collab-acts button:hover { color: var(--accent); }
+#content .collab-note { margin-top: 40px; font: 400 11px/14px var(--sans); letter-spacing: 0; color: var(--mute) !important; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+@media (max-width: 640px) {
+  #content .collab { padding: 24px 0 22px; }
+  #content .collab h3 { font-size: 28px; }
+  #content .collab-contact { line-height: 26px; }
 }
