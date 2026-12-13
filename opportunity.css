@@ -18,7 +18,7 @@
 .op-status-in_contract, .op-status-sold, .op-status-withdrawn { background: var(--mute) !important; }
 
 /* Wide blocks: photos, plans, the conditions table */
-#content.op .op-wide { width: calc(100% + 164px); max-width: none; }
+#content.op .op-wide { width: min(calc(100% + 164px), calc(100vw - var(--label-col) - 2 * var(--pad) - 16px)); max-width: none; }
 #content.op figure { margin: 0; }
 #content.op img { display: block; width: 100%; height: auto; }
 #content.op figcaption { margin-top: 10px; color: var(--mute); font-size: 13px; line-height: 20px; }
