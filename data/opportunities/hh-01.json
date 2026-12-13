@@ -361,8 +361,7 @@
   "documents": [
     {
       "name": "Offering memorandum",
-      "state": "On request",
-      "note": "After a signed NDA."
+      "state": "On request"
     },
     {
       "name": "Floor plans",
@@ -442,10 +441,6 @@
     [
       "Proof of funds",
       "Required before a showing is confirmed. I'll send you a secure way to share it. Don't email account statements with full account numbers."
-    ],
-    [
-      "NDA",
-      "Where ownership requires one."
     ],
     [
       "Brokers",

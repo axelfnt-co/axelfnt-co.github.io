@@ -276,13 +276,14 @@ def build_page(d, icons, header, tail):
     if open_:
         out.append(f'<p class="op-actions">{a_mail(d, "walk", "Request a walkthrough", "btn", "close-walk")}{a_mail(d, "offer", "Submit an offer", "cta", "close-offer")}</p>'
                    f'<p>{a_mail(d, "info", "Have another question?", "cta", "close-info")}</p>')
-    out.append(f'''<div class="op-card">
-<p class="op-card-name">Axel Fuente Morel</p>
-<p>Licensed Real Estate Salesperson · HomeX® Realty</p>
-<p>English &amp; Español</p>
-<p><a href="tel:+19295439554">+1 (929) 543-9554</a> · <a href="mailto:{d["inbox"]}">{d["inbox"]}</a></p>
-</div>
-<p class="op-legal">{e(d["legal"])} Updated {e(d["updated"])}.</p>''')
+    out.append(f'<p class="op-legal menu-fine">{e(d["legal"])} Updated {e(d["updated"])}.</p>')
+    out.append(f'''<div class="thanks">
+<a class="sig-strong" href="{prefix}">With gratitude,</a><br>
+<a href="{prefix}">Axel Fuente Morel | Real Estate</a><br>
+<a href="{prefix}deals">Acquisitions, dispositions and collaborations.</a><br>
+<a class="sig-strong" href="tel:+19295439554">+1 (929) 543-9554</a>
+<div class="social"><a href="https://instagram.com/axelfnt.co" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3"/></svg></a><a href="https://www.linkedin.com/in/axel-fuente-morel-374480197" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h3.5v11H4zM5.75 3.5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM10 9h3.4v1.6c.5-.9 1.7-1.9 3.5-1.9 3.6 0 4.1 2.3 4.1 5.3V20h-3.5v-5.3c0-1.3 0-2.9-1.8-2.9s-2.2 1.4-2.2 2.8V20H10z"/></svg></a><a href="mailto:{d["inbox"]}" aria-label="Email"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5 12 13l8.5-6.5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
+</div>''')
     out.append('</main>\n</div>')
     if open_:
         out.append(f'<div class="op-bar" role="region" aria-label="Quick actions">{a_mail(d, "walk", "Walkthrough", "op-bar-a", "bar-walk")}{a_mail(d, "offer", "Submit offer", "op-bar-a op-bar-b", "bar-offer")}</div>')
