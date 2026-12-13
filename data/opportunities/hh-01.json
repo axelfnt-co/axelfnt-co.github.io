@@ -145,7 +145,7 @@
         1600,
         2200
       ],
-      "span": "F",
+      "span": "H",
       "label": "Ground floor",
       "caption": "Living room",
       "alt": "Ground-floor living room with tall windows, high ceilings and hardwood floors.",
@@ -190,7 +190,7 @@
         1600,
         2200
       ],
-      "span": "F",
+      "span": "H",
       "label": "Bedroom",
       "caption": "Fireplace and closet doors",
       "alt": "Bedroom with a carved mantel, hardwood floors and double doors to a walk-in closet.",
@@ -235,7 +235,7 @@
         1600,
         2200
       ],
-      "span": "F",
+      "span": "H",
       "label": "Bedroom",
       "caption": "Two windows",
       "alt": "Long bedroom with two tall windows and original baseboards.",
@@ -280,40 +280,10 @@
         1600,
         2200
       ],
-      "span": "F",
+      "span": "H",
       "label": "Upper unit",
       "caption": "Kitchen",
       "alt": "Upper-unit kitchen with an island, white cabinets and a skylight above.",
-      "identifying": false
-    },
-    {
-      "name": "upper-kitchen-skylight",
-      "w": 2336,
-      "h": 1752,
-      "widths": [
-        1000,
-        1600,
-        2200
-      ],
-      "span": "H",
-      "label": "Upper unit",
-      "caption": "Kitchen skylight",
-      "alt": "Upper-unit kitchen seen from the side, under a skylight.",
-      "identifying": false
-    },
-    {
-      "name": "roof-deck",
-      "w": 2336,
-      "h": 1752,
-      "widths": [
-        1000,
-        1600,
-        2200
-      ],
-      "span": "H",
-      "label": "Roof deck",
-      "caption": "Wood tiles",
-      "alt": "Roof deck with wood deck tiles and a metal railing.",
       "identifying": false
     },
     {
@@ -325,7 +295,7 @@
         1600,
         2200
       ],
-      "span": "F",
+      "span": "H",
       "label": "Roof deck",
       "caption": "Staged photo",
       "alt": "Roof deck with wood tiles and lattice screens, in a staged photo.",

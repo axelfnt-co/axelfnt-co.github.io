@@ -64,6 +64,8 @@
 /* 03 Gallery */
 .op-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 36px 24px; align-items: start; }
 .op-g-full { grid-column: 1 / -1; }
+/* Every room photo the same size: 4:3 tiles, filled edge to edge */
+#content.op .op-g img { aspect-ratio: 4 / 3; object-fit: cover; }
 #content.op .op-photo img { box-sizing: border-box; border: 1px solid var(--accent); border-radius: 4px; }
 #content.op .op-g figcaption b, #content.op .op-strip figcaption b { margin-right: 8px; font: 700 11px/18px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink); }
 #content.op .op-strip-head { display: flex; justify-content: space-between; margin: 48px 0 12px; padding-top: 14px; border-top: 2px solid var(--line); font: 700 11px/18px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
