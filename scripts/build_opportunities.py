@@ -158,8 +158,8 @@ def build_page(d, icons, header, tail):
     out.append('<main id="content" class="op">')
     hero = d["hero_image"]
     if not (blind and hero.get("identifying")):
-        out.append(f'<figure class="op-wide op-lead"><button class="op-zoom" type="button" data-gallery="0" aria-label="Enlarge photo">'
-                   f'{picture(d, hero, "(max-width: 1000px) 100vw, 884px", eager=True, prefix=prefix)}</button>'
+        out.append(f'<figure class="op-wide op-lead op-photo">'
+                   f'{picture(d, hero, "(max-width: 1000px) 100vw, 1060px", eager=True, prefix=prefix)}'
                    f'<figcaption>{e(hero["caption"])}</figcaption></figure>')
 
     # 01
@@ -216,14 +216,17 @@ def build_page(d, icons, header, tail):
     out.append('<h2 id="property">The property.</h2>')
     if gal:
         items = []
-        lead_shown = not (blind and hero.get("identifying"))
-        for i, g in enumerate(gal):
-            if i == 0 and lead_shown and g["name"] == hero["name"]:
-                continue  # already shown large at the top
-            items.append(f'<figure class="op-g"><button class="op-zoom" type="button" data-gallery="{i}" aria-label="Enlarge: {e(g["caption"])}">'
-                         f'{picture(d, g, "(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 440px" if i else "(max-width: 1000px) 100vw, 884px", prefix=prefix)}</button>'
-                         f'<figcaption>{e(g["caption"])}</figcaption></figure>')
+        for g in gal:
+            full = g.get("span") == "F"
+            sizes = "(max-width: 1000px) 100vw, 1060px" if full else "(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 520px"
+            items.append(f'<figure class="op-photo op-g {"op-g-full" if full else "op-g-half"}">{picture(d, g, sizes, prefix=prefix)}'
+                         f'<figcaption><b>{e(g["label"])}</b> {e(g["caption"])}</figcaption></figure>')
         out.append('<div class="op-wide op-gallery">' + "".join(items) + '</div>')
+    fac = [g for g in d.get("facades", []) if not (blind and g.get("identifying"))]
+    if fac:
+        strip = "".join(f'<figure class="op-photo">{picture(d, g, "(max-width: 640px) 50vw, 260px", prefix=prefix)}<figcaption><b>{e(g["caption"].split(",")[1].split(".")[0].strip())}</b></figcaption></figure>' for g in fac)
+        out.append('<p class="op-wide op-strip-head"><span>The façade, 2020 to 2026</span><span>Historical photos</span></p>')
+        out.append('<div class="op-wide op-strip">' + strip + '</div>')
     out.append(f'<p class="op-small">{e(d["gallery_note"])}</p>')
 
     # 04 plans
@@ -324,7 +327,7 @@ def build_page(d, icons, header, tail):
         out.append(f'<div class="op-bar" role="region" aria-label="Quick actions">{a_mail(d, "walk", "Walkthrough", "op-bar-a", "bar-walk")}{a_mail(d, "offer", "Submit offer", "op-bar-a op-bar-b", "bar-offer")}</div>')
 
     # lightbox data
-    lb = [{"src": f'{prefix}assets/opportunities/{d["id"]}/{g["name"]}-{max(w for w in g["widths"] if w <= g["w"])}.jpg', "alt": g["alt"], "cap": g["caption"]} for g in gal]
+    lb = [] and [{"src": f'{prefix}assets/opportunities/{d["id"]}/{g["name"]}-{max(w for w in g["widths"] if w <= g["w"])}.jpg', "alt": g["alt"], "cap": g["caption"]} for g in gal]
     if not (blind and hero.get("identifying")):
         pass
     out.append(f'<dialog class="op-lb" aria-label="Photo viewer"><button type="button" class="op-lb-x" aria-label="Close">Close</button>'

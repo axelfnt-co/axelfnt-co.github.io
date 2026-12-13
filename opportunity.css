@@ -62,7 +62,12 @@
 .op-c-contract .op-c-bar i { background: var(--ink); }
 
 /* 03 Gallery */
-.op-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 24px; }
+.op-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 36px 24px; align-items: start; }
+.op-g-full { grid-column: 1 / -1; }
+#content.op .op-photo img { box-sizing: border-box; border: 1px solid var(--accent); border-radius: 4px; }
+#content.op .op-g figcaption b, #content.op .op-strip figcaption b { margin-right: 8px; font: 700 11px/18px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink); }
+#content.op .op-strip-head { display: flex; justify-content: space-between; margin: 48px 0 12px; padding-top: 14px; border-top: 2px solid var(--line); font: 700 11px/18px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
+.op-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 
 /* 04 Plans */
 .op-tabs { display: flex; flex-wrap: wrap; gap: 8px 28px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
@@ -166,7 +171,8 @@
   .op-c-psf { grid-row: 2; grid-column: 2; font-size: 18px; }
   .op-price-n { font-size: 44px; }
   .op-where { font-size: 16px; }
-  .op-gallery { grid-template-columns: 1fr; gap: 24px; }
+  .op-gallery { grid-template-columns: 1fr; gap: 28px; }
+  .op-strip { grid-template-columns: 1fr 1fr; }
   .op-plan { padding: 12px; }
   #content table.op-spec th { width: 40%; font-size: 11px; line-height: 20px; padding-right: 14px; }
   .op-n { font-size: 20px; }

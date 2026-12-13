@@ -134,68 +134,202 @@
       "source": "To be set in the contract"
     }
   ],
-  "gallery_note": "Interior photos aren't published yet. Ask for them, or see the house in person.",
+  "gallery_note": "Interior photos come from the owner's marketing files. Check the current condition on a walkthrough.",
   "gallery": [
     {
-      "name": "exterior",
-      "w": 2220,
-      "h": 1489,
+      "name": "living",
+      "w": 2674,
+      "h": 1504,
       "widths": [
-        800,
-        1400,
-        2000
+        1000,
+        1600,
+        2200
       ],
-      "alt": "The townhouse row on Saint Nicholas Avenue, with the offered house outlined in yellow.",
-      "caption": "Exterior, 2020, before the current scaffolding. Outline marks the house.",
-      "identifying": true
+      "span": "F",
+      "label": "Ground floor",
+      "caption": "Living room",
+      "alt": "Ground-floor living room with tall windows, high ceilings and hardwood floors.",
+      "identifying": false
     },
     {
-      "name": "facade-2020",
-      "w": 1012,
-      "h": 679,
+      "name": "kitchen-dining",
+      "w": 2496,
+      "h": 1664,
       "widths": [
-        600,
-        1000
+        1000,
+        1600,
+        2200
       ],
-      "alt": "Front façade of the row in 2020, masonry fully visible.",
-      "caption": "Façade, 2020. Historical photo.",
-      "identifying": true
+      "span": "H",
+      "label": "Ground floor",
+      "caption": "Kitchen and dining",
+      "alt": "Ground-floor kitchen and dining area.",
+      "identifying": false
     },
     {
-      "name": "facade-2022",
-      "w": 1012,
-      "h": 679,
+      "name": "bedroom-fireplace",
+      "w": 2336,
+      "h": 1752,
       "widths": [
-        600,
-        1000
+        1000,
+        1600,
+        2200
       ],
-      "alt": "Front façade in 2022, without a sidewalk shed.",
-      "caption": "Façade, 2022. Historical photo.",
-      "identifying": true
+      "span": "H",
+      "label": "Bedroom",
+      "caption": "Fireplace",
+      "alt": "Bedroom with a decorative fireplace mantel.",
+      "identifying": false
     },
     {
-      "name": "facade-2024",
-      "w": 1012,
-      "h": 679,
+      "name": "bedroom-closet-doors",
+      "w": 2336,
+      "h": 1752,
       "widths": [
-        600,
-        1000
+        1000,
+        1600,
+        2200
       ],
-      "alt": "Front façade in 2024 with a green sidewalk shed at street level.",
-      "caption": "Façade, 2024. Sidewalk shed up. Historical photo.",
-      "identifying": true
+      "span": "F",
+      "label": "Bedroom",
+      "caption": "Fireplace and closet doors",
+      "alt": "Bedroom with a carved mantel, hardwood floors and double doors to a walk-in closet.",
+      "identifying": false
     },
     {
-      "name": "facade-2026",
-      "w": 1012,
-      "h": 679,
+      "name": "bedroom-walkin",
+      "w": 2336,
+      "h": 1752,
       "widths": [
-        600,
-        1000
+        1000,
+        1600,
+        2200
       ],
-      "alt": "Front façade in 2026 covered by scaffolding and protective netting above a sidewalk shed.",
-      "caption": "Façade, 2026. Scaffolding and netting up.",
-      "identifying": true
+      "span": "H",
+      "label": "Bedroom",
+      "caption": "Walk-in closet doors",
+      "alt": "Bedroom with sliding doors open to a fitted walk-in closet.",
+      "identifying": false
+    },
+    {
+      "name": "walkin-closet",
+      "w": 2336,
+      "h": 1752,
+      "widths": [
+        1000,
+        1600,
+        2200
+      ],
+      "span": "H",
+      "label": "Walk-in closet",
+      "caption": "Fitted shelving",
+      "alt": "Walk-in closet with built-in shelves, drawers and hanging rods.",
+      "identifying": false
+    },
+    {
+      "name": "bedroom-windows",
+      "w": 2336,
+      "h": 1752,
+      "widths": [
+        1000,
+        1600,
+        2200
+      ],
+      "span": "F",
+      "label": "Bedroom",
+      "caption": "Two windows",
+      "alt": "Long bedroom with two tall windows and original baseboards.",
+      "identifying": false
+    },
+    {
+      "name": "bath",
+      "w": 2336,
+      "h": 1752,
+      "widths": [
+        1000,
+        1600,
+        2200
+      ],
+      "span": "H",
+      "label": "Bathroom",
+      "caption": "Clawfoot tub",
+      "alt": "Bathroom with a clawfoot tub, vanity and window.",
+      "identifying": false
+    },
+    {
+      "name": "stair-skylight",
+      "w": 2336,
+      "h": 1752,
+      "widths": [
+        1000,
+        1600,
+        2200
+      ],
+      "span": "H",
+      "label": "Stair hall",
+      "caption": "Skylight",
+      "alt": "Stair hall with a skylight and a wood handrail.",
+      "identifying": false
+    },
+    {
+      "name": "upper-kitchen",
+      "w": 2336,
+      "h": 1752,
+      "widths": [
+        1000,
+        1600,
+        2200
+      ],
+      "span": "F",
+      "label": "Upper unit",
+      "caption": "Kitchen",
+      "alt": "Upper-unit kitchen with an island, white cabinets and a skylight above.",
+      "identifying": false
+    },
+    {
+      "name": "upper-kitchen-skylight",
+      "w": 2336,
+      "h": 1752,
+      "widths": [
+        1000,
+        1600,
+        2200
+      ],
+      "span": "H",
+      "label": "Upper unit",
+      "caption": "Kitchen skylight",
+      "alt": "Upper-unit kitchen seen from the side, under a skylight.",
+      "identifying": false
+    },
+    {
+      "name": "roof-deck",
+      "w": 2336,
+      "h": 1752,
+      "widths": [
+        1000,
+        1600,
+        2200
+      ],
+      "span": "H",
+      "label": "Roof deck",
+      "caption": "Wood tiles",
+      "alt": "Roof deck with wood deck tiles and a metal railing.",
+      "identifying": false
+    },
+    {
+      "name": "roof-deck-staged",
+      "w": 2336,
+      "h": 1752,
+      "widths": [
+        1000,
+        1600,
+        2200
+      ],
+      "span": "F",
+      "label": "Roof deck",
+      "caption": "Staged photo",
+      "alt": "Roof deck with wood tiles and lattice screens, in a staged photo.",
+      "identifying": false
     }
   ],
   "plans": {
@@ -749,5 +883,55 @@
         "mi": 0.74
       }
     ]
-  }
+  },
+  "facades": [
+    {
+      "name": "facade-2020",
+      "w": 1012,
+      "h": 679,
+      "widths": [
+        600,
+        1000
+      ],
+      "alt": "Front façade of the row in 2020, masonry fully visible.",
+      "caption": "Façade, 2020. Historical photo.",
+      "identifying": true
+    },
+    {
+      "name": "facade-2022",
+      "w": 1012,
+      "h": 679,
+      "widths": [
+        600,
+        1000
+      ],
+      "alt": "Front façade in 2022, without a sidewalk shed.",
+      "caption": "Façade, 2022. Historical photo.",
+      "identifying": true
+    },
+    {
+      "name": "facade-2024",
+      "w": 1012,
+      "h": 679,
+      "widths": [
+        600,
+        1000
+      ],
+      "alt": "Front façade in 2024 with a green sidewalk shed at street level.",
+      "caption": "Façade, 2024. Sidewalk shed up. Historical photo.",
+      "identifying": true
+    },
+    {
+      "name": "facade-2026",
+      "w": 1012,
+      "h": 679,
+      "widths": [
+        600,
+        1000
+      ],
+      "alt": "Front façade in 2026 covered by scaffolding and protective netting above a sidewalk shed.",
+      "caption": "Façade, 2026. Scaffolding and netting up.",
+      "identifying": true
+    }
+  ]
 }
