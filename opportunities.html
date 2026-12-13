@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1A2415">
+<title>Opportunities: Properties for Sale | Axel Fuente Morel</title>
+<meta name="description" content="Properties Axel Fuente Morel is offering for sale in New York City, with the facts, the conditions and how to take the next step.">
+<link rel="canonical" href="https://www.axelfnt.co/opportunities">
+<meta property="og:url" content="https://www.axelfnt.co/opportunities">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Axel Fuente Morel">
+<meta property="og:title" content="Opportunities: Properties for Sale | Axel Fuente Morel">
+<meta property="og:description" content="Properties Axel Fuente Morel is offering for sale in New York City, with the facts, the conditions and how to take the next step.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/opportunity.css">
+</head>
+<body>
+
+<header id="top">
+  <div class="bar">
+    <a class="logo" href="/" aria-label="Axel Fuente Morel, home">Axelfnt<span>.</span>co</a>
+    <nav aria-label="Main"><ul class="primary">
+      <li><a href="/">About</a></li>
+      <li><a href="/menu">Menu</a></li>
+      <li><a href="/deals" aria-current="page" class="in">Deals</a></li>
+      <li><a href="/tools">Tools</a></li>
+      <li><a href="/notebook">Notebook</a></li>
+    </ul></nav>
+    <a class="hdr-cta" href="https://calendar.app.google/RS9HPf6p6mji3mUcA" target="_blank" rel="noopener">Let's talk</a>
+  </div>
+</header>
+
+<nav id="sub" aria-label="Deals pages"><ul>
+  <li><a href="/deals">Closed deals</a></li>
+  <li><a href="/opportunities" aria-current="page">Opportunities</a></li>
+  <li><a href="/reviews">Reviews</a></li>
+</ul></nav>
+<div id="page">
+<section class="hero">
+  <p class="label"><span class="acc">00</span> <span class="sep" aria-hidden="true"></span> <span data-t="Opportunities">Opportunities</span></p>
+  <h1>Properties<span class="two">I'm offering.</span></h1>
+</section>
+<main id="content">
+<p>Each one comes with the facts, the problems and what it takes to close. Some are shared privately first, with registered buyers and agents.</p>
+<h2>Current.</h2>
+<p>Nothing public right now. To hear about private opportunities first, <a href="mailto:dispositions@axelfnt.co?subject=Private%20opportunities&amp;body=Hi%20Axel%2C%0A%0AI%20would%20like%20to%20hear%20about%20private%20opportunities.%0A%0AName%3A%0ABuyer%20/%20Broker%3A%0AWhat%20I%20am%20looking%20for%3A%0AFunding%20method%3A%0APhone%20number%3A%0A%0AThank%20you.">tell me what you're looking for</a>.</p>
+<p class="op-small">Every property listed here is offered subject to errors, omissions, prior sale or withdrawal. Equal Housing Opportunity.</p>
+</main>
+</div>
+<p class="colophon"><b>Licensed Real Estate Salesperson · HomeX® Realty</b> · New York City · English &amp; Español · MMXXVI</p>
+<script>
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Section rail: one tick per heading, the current one lights up.
+  var hs = [].slice.call(document.querySelectorAll('#content > h2, #content .faq-title'));
+  if (hs.length > 1) {
+    var rail = document.createElement('ol'); rail.id = 'rail'; rail.setAttribute('aria-label', 'On this page');
+    hs.forEach(function(h, i){
+      if (!h.id) h.id = 's' + (i + 1);
+      var li = document.createElement('li'), a = document.createElement('a');
+      a.href = '#' + h.id; a.textContent = h.textContent.replace(/[.?!…]+$/, '');
+      li.appendChild(a); rail.appendChild(li);
+    });
+    document.body.appendChild(rail);
+    var lis = rail.children;
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) { var i = hs.indexOf(e.target); for (var j = 0; j < lis.length; j++) lis[j].classList.toggle('on', j === i); } });
+    }, { rootMargin: '-30% 0px -60% 0px' });
+    hs.forEach(function(h){ io.observe(h); });
+  }
+  // Labels type themselves in once, unless motion is reduced.
+  if (reduce) return;
+  var chars = '*|/-\\';
+  document.querySelectorAll('.label [data-t]').forEach(function(el){
+    var t = el.getAttribute('data-t'), n = 0;
+    var id = setInterval(function(){
+      n++;
+      el.textContent = t.split('').map(function(c, i){ return i < n ? c : (c === ' ' ? ' ' : chars[(i + n) % chars.length]); }).join('');
+      if (n >= t.length) clearInterval(id);
+    }, 28);
+  });
+})();
+</script>
+</body>
+</html>

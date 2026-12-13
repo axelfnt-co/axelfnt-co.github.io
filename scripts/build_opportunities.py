@@ -1,0 +1,344 @@
+#!/usr/bin/env python3
+"""Build the Opportunities index and one page per opportunity.
+
+Each opportunity is one JSON file in data/opportunities/. To add a property:
+  1. Copy data/opportunities/hh-01.json to a new file and edit it.
+  2. Put its images in assets/opportunities/<id>/ (see the names in the JSON).
+  3. Run:  python3 scripts/build_opportunities.py
+
+Flags in the JSON:
+  status            available | under_review | in_contract | sold | withdrawn
+  private           true  -> page gets noindex, no canonical or social preview,
+                             and is left off the public index, sitemap and llms.txt.
+  disclose_address  false -> blind version: no address, no identifying photos.
+
+Use --preview to list private opportunities on the index (for a private preview only).
+"""
+import json, html, sys, pathlib
+from urllib.parse import quote
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+DATA = ROOT / "data" / "opportunities"
+PREVIEW = "--preview" in sys.argv
+
+STATUS = {
+    "available":    ("Available", True),
+    "under_review": ("Under review", True),
+    "in_contract":  ("In contract", False),
+    "sold":         ("Sold", False),
+    "withdrawn":    ("Withdrawn", False),
+}
+
+e = html.escape
+PRIVATE_BODY = "Hi Axel,\n\nI would like to hear about private opportunities.\n\nName:\nBuyer / Broker:\nWhat I am looking for:\nFunding method:\nPhone number:\n\nThank you."
+
+
+def shell_parts():
+    """Header, footer and scripts come from the live Deals page, so they stay identical."""
+    s = (ROOT / "deals.html").read_text()
+    head_icons = s[s.index('<link rel="icon"'):s.index('<meta name="theme-color"')]
+    header = s[s.index('<header id="top">'):s.index('<nav id="sub"')]
+    tail = s[s.index('<p class="colophon">'):]
+    return head_icons, header, tail
+
+
+def sub_nav(current, prefix):
+    items = [("Closed deals", f"{prefix}deals"), ("Opportunities", f"{prefix}opportunities"), ("Reviews", f"{prefix}reviews")]
+    lis = "\n".join(
+        f'  <li><a href="{h}"{" aria-current=\"page\"" if n == current else ""}>{n}</a></li>' for n, h in items)
+    return f'<nav id="sub" aria-label="Deals pages"><ul>\n{lis}\n</ul></nav>'
+
+
+def head(title, desc, private, prefix, icons, canonical=None, og_image=None):
+    meta = []
+    if private:
+        meta.append('<meta name="robots" content="noindex, nofollow, noarchive">')
+        meta.append('<meta name="referrer" content="no-referrer">')
+    else:
+        if canonical:
+            meta.append(f'<link rel="canonical" href="{canonical}">')
+            meta.append(f'<meta property="og:url" content="{canonical}">')
+        meta += ['<meta property="og:type" content="website">', '<meta property="og:site_name" content="Axel Fuente Morel">',
+                 f'<meta property="og:title" content="{e(title)}">', f'<meta property="og:description" content="{e(desc)}">']
+        if og_image:
+            meta += [f'<meta property="og:image" content="{og_image}">', '<meta name="twitter:card" content="summary_large_image">']
+    icons = icons.replace('href="/', f'href="{prefix}')
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+{icons}<meta name="theme-color" content="#1A2415">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+{chr(10).join(meta)}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{prefix}site.css">
+<link rel="stylesheet" href="{prefix}opportunity.css">
+</head>
+<body>
+"""
+
+
+def fix_prefix(block, prefix):
+    return block.replace('href="/', f'href="{prefix}') if prefix != "/" else block
+
+
+# ---------- email templates ----------
+def mailto(d, key, src_note=True):
+    tag = f"[{d['campaign']}]"
+    n = d["short_name"]
+    t = {
+        "walk": (f"{tag} Walkthrough Request — Buyer",
+                 f"Hi Axel,\n\nI'm interested in {n} and would like to arrange a walkthrough.\n\nFull name:\nPurchasing entity, if applicable:\nIntended use:\nFunding method:\nPreferred showing dates:\nPhone number:\n\nPlease send me the instructions for submitting proof of funds securely.\n\nThank you."),
+        "register": (f"{tag} Buyer Registration — Broker / Representative",
+                 f"Hi Axel,\n\nI have a buyer interested in {n}.\n\nMy name:\nBrokerage or company:\nProfessional role:\nBuyer or purchasing entity:\nFunding method:\nEstimated acquisition timeline:\nPreferred showing dates:\nPhone number:\n\nPlease confirm the buyer registration process, showing requirements and applicable brokerage arrangements.\n\nThank you."),
+        "rep_walk": (f"{tag} Walkthrough Request — Broker / Representative",
+                 f"Hi Axel,\n\nI represent a buyer and would like to arrange a walkthrough of {n}.\n\nMy name:\nBrokerage or company:\nBuyer or purchasing entity:\nFunding method:\nPreferred showing dates:\nPhone number:\n\nPlease confirm the registration and proof of funds steps.\n\nThank you."),
+        "offer": (f"{tag} Purchase Offer",
+                 f"Hi Axel,\n\nI would like to submit the following offer for {n}.\n\nBuyer or purchasing entity:\nPurchase price:\nFunding method:\nProposed contract deposit:\nProposed closing timeline:\nContingencies, if any:\nAdditional terms or conditions:\nAttorney information, if available:\nBuyer representative, if applicable:\nPhone number:\n\nPlease confirm receipt and provide instructions for submitting supporting documentation securely.\n\nThank you."),
+        "rep_offer": (f"{tag} Purchase Offer — Broker / Representative",
+                 f"Hi Axel,\n\nI would like to submit my client's offer for {n}.\n\nMy name and brokerage:\nBuyer or purchasing entity:\nPurchase price:\nFunding method:\nProposed contract deposit:\nProposed closing timeline:\nContingencies, if any:\nAdditional terms or conditions:\nBuyer's attorney, if available:\nPhone number:\n\nPlease confirm receipt and provide instructions for submitting supporting documentation securely.\n\nThank you."),
+        "info": (f"{tag} Additional Information Request",
+                 "Hi Axel,\n\nI've reviewed the property information and would like to clarify the following before moving forward:\n\nQuestion or document requested:\n\nMy name:\nBuyer / Broker / Representative:\nPhone number:\n\nThank you."),
+        "coop": (f"{tag} Brokerage Cooperation",
+                 f"Hi Axel,\n\nI'm interested in discussing cooperation on {n}.\n\nName:\nBrokerage:\nLicense type:\nBuyer profile:\nPhone number:\n\nPlease share the registration process and applicable brokerage terms.\n\nThank you."),
+    }[key]
+    return f'mailto:{d["inbox"]}?subject={quote(t[0])}&body={quote(t[1])}'
+
+
+def a_mail(d, key, text, cls="cta", track=None):
+    return (f'<a class="{cls}" href="{e(mailto(d, key))}" data-mail="{key}" data-track="{track or key}">{text}</a>')
+
+
+def picture(d, img, sizes, cls="", eager=False, prefix="/"):
+    base = f'{prefix}assets/opportunities/{d["id"]}/{img["name"]}'
+    ws = img["widths"]
+    srcset = lambda ext: ", ".join(f"{base}-{w}.{ext} {w}w" for w in ws if w <= img["w"] or w == ws[0])
+    big = max(w for w in ws if w <= img["w"])
+    return (f'<picture><source type="image/webp" srcset="{srcset("webp")}" sizes="{sizes}">'
+            f'<img src="{base}-{ws[0]}.jpg" srcset="{srcset("jpg")}" sizes="{sizes}" width="{img["w"]}" height="{img["h"]}" '
+            f'alt="{e(img["alt"])}" {"fetchpriority=\"high\"" if eager else "loading=\"lazy\""} decoding="async" '
+            f'data-full="{base}-{big}.jpg"{f" class=\"{cls}\"" if cls else ""}></picture>')
+
+
+def build_page(d, icons, header, tail):
+    prefix = "../"
+    blind = not d.get("disclose_address", False)
+    label, open_ = STATUS[d["status"]]
+    title = f'{d["campaign"]} · {"A townhouse in Sugar Hill" if blind else d["address"]} | Axel Fuente Morel'
+    desc = d["index_blurb"]
+    out = [head(title, desc, d["private"], prefix, icons)]
+    out.append(fix_prefix(header, prefix))
+    out.append(sub_nav("Opportunities", prefix))
+    out.append('<div id="page">')
+
+    # 00 hero
+    where = d["blind_area_line"] if blind else f'{d["address"]} · {d["area_line"]}'
+    facts = " · ".join(d["facts_line"])
+    ctas = ""
+    if open_:
+        ctas = (f'<p class="op-actions">{a_mail(d, "walk", "Request a walkthrough", "btn", "hero-walk")}'
+                f'{a_mail(d, "offer", "Submit an offer", "cta", "hero-offer")}</p>'
+                f'<p class="op-quiet">{e(d["hero_note"])}</p>')
+    else:
+        ctas = f'<p class="op-quiet">This property is {label.lower()}. It is no longer taking walkthroughs or offers.</p>'
+    out.append(f'''<section class="hero op-hero">
+  <p class="label"><span class="acc">00</span> <span class="sep" aria-hidden="true"></span> <span data-t="Opportunity {d["number"]} / {d["market"]}">Opportunity {d["number"]} / {d["market"]}</span></p>
+  <div class="op-hero-body">
+    <h1>{e(d["title"])}<span class="two">{e(d["title_two"])}</span></h1>
+    <p class="op-where">{e(where)}</p>
+    <p class="op-price"><span class="op-price-n">{e(d["price"])}</span> <span class="tag op-status op-status-{d["status"]}">{label}</span></p>
+    <p class="op-facts">{e(facts)}</p>
+    {ctas}
+  </div>
+</section>''')
+    out.append('<main id="content" class="op">')
+    hero = d["hero_image"]
+    if not (blind and hero.get("identifying")):
+        out.append(f'<figure class="op-wide op-lead"><button class="op-zoom" type="button" data-gallery="0" aria-label="Enlarge photo">'
+                   f'{picture(d, hero, "(max-width: 1000px) 100vw, 884px", eager=True, prefix=prefix)}</button>'
+                   f'<figcaption>{e(hero["caption"])}</figcaption></figure>')
+
+    # 01
+    out.append('<h2 id="opportunity">The opportunity.</h2>')
+    out += [f"<p>{p}</p>" for p in d["opportunity"]]
+
+    # 02 numbers
+    rows = []
+    for r in d["numbers"]:
+        v = f'<span class="op-n{" op-n-big" if r.get("big") else ""}">{e(r["value"])}</span>'
+        src = f'<span class="op-src">{"<b>Verified</b> · " if r.get("verified") else ""}{e(r["source"])}</span>'
+        rows.append(f'<tr><th scope="row">{e(r["label"])}</th><td>{v}{src}</td></tr>')
+    out.append('<h2 id="numbers">The numbers.</h2>')
+    out.append('<table class="op-spec">' + "".join(rows) + '</table>')
+    out.append('<p class="op-small">"Verified" means I matched it to a city record. Everything else comes from the offering materials and still needs your confirmation.</p>')
+
+    # 03 property
+    gal = [g for g in d["gallery"] if not (blind and g.get("identifying"))]
+    out.append('<h2 id="property">The property.</h2>')
+    if gal:
+        items = []
+        lead_shown = not (blind and hero.get("identifying"))
+        for i, g in enumerate(gal):
+            if i == 0 and lead_shown and g["name"] == hero["name"]:
+                continue  # already shown large at the top
+            items.append(f'<figure class="op-g"><button class="op-zoom" type="button" data-gallery="{i}" aria-label="Enlarge: {e(g["caption"])}">'
+                         f'{picture(d, g, "(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 440px" if i else "(max-width: 1000px) 100vw, 884px", prefix=prefix)}</button>'
+                         f'<figcaption>{e(g["caption"])}</figcaption></figure>')
+        out.append('<div class="op-wide op-gallery">' + "".join(items) + '</div>')
+    out.append(f'<p class="op-small">{e(d["gallery_note"])}</p>')
+
+    # 04 plans
+    P = d["plans"]
+    sets = "".join(f'<button type="button" role="tab" aria-selected="{"true" if i == 0 else "false"}" data-set="{s["key"]}">{e(s["label"])}</button>' for i, s in enumerate(P["sets"]))
+    floors = "".join(f'<button type="button" aria-pressed="{"true" if k == "all" else "false"}" data-floor="{k}">{e(n)}</button>' for k, n in P["floors"])
+    notes = "".join(f'<p class="op-plan-note" data-note="{s["key"]}"{"" if i == 0 else " hidden"}>{e(s["note"])}</p>' for i, s in enumerate(P["sets"]))
+    first = P["sets"][0]["key"]
+    out.append('<h2 id="plans">Floor plans.</h2>')
+    out.append(f'''<div class="op-wide op-plans" data-base="{prefix}assets/opportunities/{d["id"]}/plan-">
+<div class="op-tabs" role="tablist" aria-label="Layout">{sets}</div>
+<div class="op-floors" aria-label="Floor">{floors}</div>
+<figure class="op-plan"><button class="op-zoom" type="button" data-plan aria-label="Open the plan full screen"><img src="{prefix}assets/opportunities/{d["id"]}/plan-{first}-all.png" alt="{e(P["sets"][0]["label"])}, all floors" width="2270" height="1742" loading="lazy"></button></figure>
+{notes}
+</div>''')
+    out.append(f'<p class="op-small">{e(P["disclaimer"])} Tap a plan to open it full screen and zoom.</p>')
+
+    # 05 ways
+    out.append('<h2 id="ways">Three ways to look at it.</h2>')
+    ways = []
+    for i, w in enumerate(d["ways"], 1):
+        ways.append(f'<section class="op-way"><p class="op-way-label"><span>{i:02d}</span> {e(w["label"])}</p><h3>{e(w["title"])}</h3>' + "".join(f"<p>{p}</p>" for p in w["body"]) + '</section>')
+    out.append('<div class="op-ways">' + "".join(ways) + '</div>')
+    out.append('<p class="op-small">These are possible strategies, not approved or promised outcomes.</p>')
+
+    # 06 location
+    out.append('<h2 id="location">Location and architecture.</h2>')
+    out += [f"<p>{p}</p>" for p in d["location"]]
+    if not blind:
+        out.append('<p class="op-links">' + " ".join(f'<a class="cta" href="{h}" target="_blank" rel="noopener">{e(t)}</a>' for t, h in d["location_links"]) + '</p>')
+
+    # 07 conditions
+    out.append('<h2 id="conditions">What you should know before buying.</h2>')
+    out.append(f'<p>{e(d["conditions_intro"])}</p>')
+    crow = "".join(
+        f'<tr><th scope="row">{e(c["issue"])}<span class="op-state op-state-{c["state"].lower()}">{e(c["state"])}</span></th>'
+        f'<td data-k="Status">{e(c["status"])}</td><td data-k="What it means">{e(c["impact"])}</td><td data-k="Next step">{e(c["next"])}</td></tr>'
+        for c in d["conditions"])
+    out.append('<div class="op-wide"><table class="op-cond"><thead><tr><th scope="col">Issue</th><th scope="col">Current status</th><th scope="col">What it means</th><th scope="col">Next step</th></tr></thead><tbody>' + crow + '</tbody></table></div>')
+
+    # 08 documents
+    out.append('<h2 id="documents">The document room.</h2>')
+    drows = []
+    for doc in d["documents"]:
+        href = doc.get("href")
+        if blind and href and href.startswith("http"):
+            href = None
+        name = (f'<a href="{href}"{" target=\"_blank\" rel=\"noopener\"" if href.startswith("http") else ""} data-track="doc">{e(doc["name"])}</a>' if href else e(doc["name"]))
+        if not href and doc["state"] == "On request":
+            name = f'{e(doc["name"])} <a class="op-req" href="{e(mailto(d, "info"))}" data-mail="info" data-track="doc-request">Request</a>'
+        note = f'<span class="op-src">{e(doc["note"])}</span>' if doc.get("note") else ""
+        drows.append(f'<tr><th scope="row">{name}{note}</th><td>{e(doc["state"])}</td></tr>')
+    out.append('<table class="op-docs">' + "".join(drows) + '</table>')
+    if not blind:
+        out.append(f'<p class="op-small">City identifiers: {e(d["ids"])}. Confidential documents are shared privately, never on this page.</p>')
+
+    # 09 terms
+    out.append('<h2 id="terms">Transaction terms.</h2>')
+    out.append(f'<p>{e(d["terms_intro"])}</p>')
+    out.append('<table class="op-spec op-terms">' + "".join(f'<tr><th scope="row">{e(a)}</th><td>{e(b)}</td></tr>' for a, b in d["terms"]) + '</table>')
+    out += [f"<p>{e(p)}</p>" for p in d["terms_after"]]
+
+    # 10 next step
+    out.append('<h2 id="next">Take the next step.</h2>')
+    if open_:
+        out.append(f'''<div class="op-paths">
+<section class="op-path"><h3>I am a buyer.</h3><p>For buyers, investors, operators and people who plan to live there.</p>
+<ul class="op-acts"><li>{a_mail(d, "walk", "Request a walkthrough")}</li><li>{a_mail(d, "offer", "Submit an offer")}</li><li>{a_mail(d, "info", "Ask for more information")}</li></ul></section>
+<section class="op-path"><h3>I represent a buyer.</h3><p>For licensed agents, brokers and other authorized representatives.</p>
+<ul class="op-acts"><li>{a_mail(d, "register", "Register my buyer")}</li><li>{a_mail(d, "rep_walk", "Request a walkthrough")}</li><li>{a_mail(d, "rep_offer", "Submit my client's offer")}</li><li>{a_mail(d, "coop", "Discuss brokerage cooperation")}</li></ul>
+<p class="op-small">Your representation of your buyer is respected and documented through the proper brokerage steps.</p></section>
+</div>''')
+    else:
+        out.append(f'<p>This property is {label.lower()}. If you want to hear about the next one, <a href="mailto:{d["inbox"]}?subject={quote("Future opportunities")}">email me</a>.</p>')
+    out.append(f'''<p class="op-mailbox">Every link opens an email to <b>{d["inbox"]}</b> with a short form inside. No email app? <button type="button" class="op-copy" data-copy="{d["inbox"]}">Copy the address</button></p>
+<p class="op-small">Don't email bank statements or account numbers. I'll send a secure way to share proof of funds. I never ask for passwords or login details.</p>''')
+
+    # 11 faq
+    out.append('<h2 id="faq">Questions.</h2>')
+    out.append('<table class="faq op-faq">' + "".join(f'<tr><td>{e(q)}</td><td>{a}</td></tr>' for q, a in d["faq"]) + '</table>')
+
+    # closing
+    out.append('<h2 id="interested">Interested in the property?</h2>')
+    out.append(f'<p>{e(d["closing_line"])}</p>')
+    if open_:
+        out.append(f'<p class="op-actions">{a_mail(d, "walk", "Request a walkthrough", "btn", "close-walk")}{a_mail(d, "offer", "Submit an offer", "cta", "close-offer")}</p>'
+                   f'<p>{a_mail(d, "info", "Have another question?", "cta", "close-info")}</p>')
+    out.append(f'''<div class="op-card">
+<p class="op-card-name">Axel Fuente Morel</p>
+<p>Licensed Real Estate Salesperson · HomeX® Realty</p>
+<p>English &amp; Español</p>
+<p><a href="tel:+19295439554">+1 (929) 543-9554</a> · <a href="mailto:{d["inbox"]}">{d["inbox"]}</a></p>
+</div>
+<p class="op-legal">{e(d["legal"])} Updated {e(d["updated"])}.</p>''')
+    out.append('</main>\n</div>')
+    if open_:
+        out.append(f'<div class="op-bar" role="region" aria-label="Quick actions">{a_mail(d, "walk", "Walkthrough", "op-bar-a", "bar-walk")}{a_mail(d, "offer", "Submit offer", "op-bar-a op-bar-b", "bar-offer")}</div>')
+
+    # lightbox data
+    lb = [{"src": f'{prefix}assets/opportunities/{d["id"]}/{g["name"]}-{max(w for w in g["widths"] if w <= g["w"])}.jpg', "alt": g["alt"], "cap": g["caption"]} for g in gal]
+    if not (blind and hero.get("identifying")):
+        pass
+    out.append(f'<dialog class="op-lb" aria-label="Photo viewer"><button type="button" class="op-lb-x" aria-label="Close">Close</button>'
+               f'<button type="button" class="op-lb-p" aria-label="Previous">←</button><figure><img alt=""><figcaption></figcaption></figure>'
+               f'<button type="button" class="op-lb-n" aria-label="Next">→</button></dialog>')
+    out.append(f'<script>window.OP={json.dumps({"gallery": lb, "campaign": d["campaign"]})};</script>')
+    out.append(f'<script src="{prefix}opportunity.js" defer></script>')
+    out.append(fix_prefix(tail, prefix))
+    return "\n".join(out)
+
+
+def build_index(ds, icons, header, tail):
+    prefix = "/"
+    shown = [d for d in ds if PREVIEW or not d["private"]]
+    out = [head("Opportunities: Properties for Sale | Axel Fuente Morel",
+                "Properties Axel Fuente Morel is offering for sale in New York City, with the facts, the conditions and how to take the next step.",
+                False, prefix, icons, canonical="https://www.axelfnt.co/opportunities")]
+    out.append(header)
+    out.append(sub_nav("Opportunities", prefix))
+    out.append('<div id="page">\n<section class="hero">\n  <p class="label"><span class="acc">00</span> <span class="sep" aria-hidden="true"></span> <span data-t="Opportunities">Opportunities</span></p>\n  <h1>Properties<span class="two">I\'m offering.</span></h1>\n</section>\n<main id="content">')
+    out.append("<p>Each one comes with the facts, the problems and what it takes to close. Some are shared privately first, with registered buyers and agents.</p>")
+    out.append('<h2>Current.</h2>')
+    if shown:
+        cards = []
+        for d in shown:
+            label, _ = STATUS[d["status"]]
+            blind = not d.get("disclose_address", False)
+            name = d["blind_area_line"] if blind else f'{d["address"]} · {d["area_line"]}'
+            priv = ' <span class="tag">Private</span>' if d["private"] else ""
+            cards.append(f'<tr><td>{d["campaign"]}</td><td><a href="/opportunities/{d["id"]}">{e(d["title"])} {e(d["title_two"])}</a><br><span class="op-src">{e(name)} · {e(" · ".join(d["facts_line"]))}</span></td>'
+                         f'<td><span class="tag op-status op-status-{d["status"]}">{label}</span>{priv}</td><td class="num">{e(d["price"])}</td></tr>')
+        out.append('<table class="deals op-index">' + "".join(cards) + '</table>')
+    else:
+        out.append(f'<p>Nothing public right now. To hear about private opportunities first, <a href="mailto:dispositions@axelfnt.co?subject={quote("Private opportunities")}&amp;body={quote(PRIVATE_BODY)}">tell me what you\'re looking for</a>.</p>')
+    out.append('<p class="op-small">Every property listed here is offered subject to errors, omissions, prior sale or withdrawal. Equal Housing Opportunity.</p>')
+    out.append('</main>\n</div>')
+    out.append(tail)
+    return "\n".join(out)
+
+
+def main():
+    icons, header, tail = shell_parts()
+    ds = [json.loads(p.read_text()) for p in sorted(DATA.glob("*.json"))]
+    (ROOT / "opportunities").mkdir(exist_ok=True)
+    for d in ds:
+        (ROOT / "opportunities" / f'{d["id"]}.html').write_text(build_page(d, icons, header, tail))
+        print("built opportunities/%s.html" % d["id"])
+    (ROOT / "opportunities.html").write_text(build_index(ds, icons, header, tail))
+    print("built opportunities.html", "(preview: private listed)" if PREVIEW else "")
+
+
+if __name__ == "__main__":
+    main()
