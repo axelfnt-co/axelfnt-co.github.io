@@ -32,7 +32,7 @@
       2000
     ],
     "alt": "A row of limestone Romanesque Revival townhouses on Saint Nicholas Avenue with towers at each end. A yellow outline marks the house being offered.",
-    "caption": "The house, outlined, in an earlier photo taken before the current scaffolding went up. Date of photo not confirmed.",
+    "caption": "The house, outlined, in a 2020 photo taken before the current scaffolding went up.",
     "identifying": true
   },
   "opportunity": [
@@ -146,7 +146,7 @@
         2000
       ],
       "alt": "The townhouse row on Saint Nicholas Avenue, with the offered house outlined in yellow.",
-      "caption": "Exterior, earlier photo before the current scaffolding. Outline marks the house.",
+      "caption": "Exterior, 2020, before the current scaffolding. Outline marks the house.",
       "identifying": true
     },
     {
@@ -514,5 +514,240 @@
     ]
   ],
   "closing_line": "If the numbers and the opportunity make sense for you or your client, send me your information and we'll set up the next step.",
-  "legal": "Information comes from the sources shown and is believed reliable, but it is not guaranteed. Measurements, legal use, conditions and timelines must be verified independently. Offered subject to errors, omissions, change of price or terms, prior sale or withdrawal without notice. Equal Housing Opportunity."
+  "legal": "Information comes from the sources shown and is believed reliable, but it is not guaranteed. Measurements, legal use, conditions and timelines must be verified independently. Offered subject to errors, omissions, change of price or terms, prior sale or withdrawal without notice. Equal Housing Opportunity.",
+  "comps": {
+    "source": "MarketProof sales data, December 2026. Prices as reported, rounded. I haven't inspected these houses.",
+    "sold": [
+      {
+        "address": "420 W 144th St",
+        "area": "Hamilton Heights",
+        "type": "Multifamily",
+        "built": 1897,
+        "bdba": "4 / 3.5",
+        "sf": 3615,
+        "price": 2750000,
+        "psf": 761,
+        "date": "Feb 2025",
+        "mi": 0.15
+      },
+      {
+        "address": "426 W 144th St",
+        "area": "Hamilton Heights",
+        "type": "Multifamily",
+        "built": 1897,
+        "bdba": "5 / 3.5",
+        "sf": 3619,
+        "price": 2500000,
+        "psf": 691,
+        "date": "Jan 2025",
+        "mi": 0.15
+      },
+      {
+        "address": "465 W 144th St",
+        "area": "Hamilton Heights",
+        "type": "Single-family",
+        "built": 1890,
+        "bdba": "4 / 4",
+        "sf": 3750,
+        "price": 1950000,
+        "psf": 520,
+        "date": "Sep 2026",
+        "mi": 0.18
+      },
+      {
+        "address": "28 Hamilton Ter",
+        "area": "Hamilton Heights",
+        "type": "Multifamily",
+        "built": 1898,
+        "bdba": "4 / 3.5",
+        "sf": 3700,
+        "price": 1750000,
+        "psf": 473,
+        "date": "Jul 2026",
+        "mi": 0.21
+      },
+      {
+        "address": "226 W 139th St",
+        "area": "Harlem",
+        "type": "Multifamily",
+        "built": 1891,
+        "bdba": "5 / 3.5",
+        "sf": 3544,
+        "price": 2550000,
+        "psf": 720,
+        "date": "Aug 2026",
+        "mi": 0.44
+      },
+      {
+        "address": "218 W 139th St",
+        "area": "Harlem",
+        "type": "Multifamily",
+        "built": 1891,
+        "bdba": "5 / 4",
+        "sf": 3852,
+        "price": 2900000,
+        "psf": 753,
+        "date": "Jun 2026",
+        "mi": 0.46
+      },
+      {
+        "address": "292 W 137th St",
+        "area": "Harlem",
+        "type": "Multifamily",
+        "built": 1899,
+        "bdba": "5 / 4",
+        "sf": 4144,
+        "price": 1500000,
+        "psf": 362,
+        "date": "Jan 2025",
+        "mi": 0.5
+      },
+      {
+        "address": "124 W 131st St",
+        "area": "Harlem",
+        "type": "Single-family",
+        "built": 1885,
+        "bdba": "5 / 3",
+        "sf": 4238,
+        "price": 3400000,
+        "psf": 802,
+        "date": "Apr 2026",
+        "mi": 0.88
+      },
+      {
+        "address": "481 W 145th St",
+        "area": "Hamilton Heights",
+        "type": "Multifamily",
+        "built": 1910,
+        "bdba": "4 / 3.5",
+        "sf": 3666,
+        "price": 2380000,
+        "psf": 648,
+        "date": "Jul 2026",
+        "mi": 0.17
+      },
+      {
+        "address": "409 W 147th St",
+        "area": "Hamilton Heights",
+        "type": "Multifamily",
+        "built": 1896,
+        "bdba": "5 / 3",
+        "sf": 3360,
+        "price": 1420000,
+        "psf": 423,
+        "date": "May 2026",
+        "mi": 0.07
+      },
+      {
+        "address": "226 Edgecombe Ave",
+        "area": "Harlem",
+        "type": "Multifamily",
+        "built": 1901,
+        "bdba": "5 / 4",
+        "sf": 2926,
+        "price": 1310000,
+        "psf": 449,
+        "date": "Nov 2025",
+        "mi": 0.11
+      },
+      {
+        "address": "45 Bradhurst Ave",
+        "area": "Harlem",
+        "type": "Multifamily",
+        "built": 1901,
+        "bdba": "5 / 3.5",
+        "sf": 3052,
+        "price": 1800000,
+        "psf": 590,
+        "date": "Nov 2025",
+        "mi": 0.14
+      },
+      {
+        "address": "207 Edgecombe Ave",
+        "area": "Harlem",
+        "type": "Multifamily",
+        "built": 1901,
+        "bdba": "5 / 3.5",
+        "sf": 3452,
+        "price": 1850000,
+        "psf": 536,
+        "date": "Sep 2026",
+        "mi": 0.14
+      },
+      {
+        "address": "518 W 149th St",
+        "area": "Hamilton Heights",
+        "type": "Multifamily",
+        "built": 1926,
+        "bdba": "5 / 4",
+        "sf": 3292,
+        "price": 1950000,
+        "psf": 591,
+        "date": "Aug 2026",
+        "mi": 0.27
+      },
+      {
+        "address": "546 W 148th St",
+        "area": "Hamilton Heights",
+        "type": "Five- to six-family",
+        "built": 1926,
+        "bdba": "5 / 4",
+        "sf": 2646,
+        "price": 1380000,
+        "psf": 520,
+        "date": "May 2025",
+        "mi": 0.3
+      },
+      {
+        "address": "609 W 147th St",
+        "area": "Hamilton Heights",
+        "type": "Multifamily",
+        "built": 1901,
+        "bdba": "5 / 3.5",
+        "sf": 2400,
+        "price": 1190000,
+        "psf": 496,
+        "date": "May 2025",
+        "mi": 0.38
+      },
+      {
+        "address": "541 W 141st St",
+        "area": "Hamilton Heights",
+        "type": "Multifamily",
+        "built": 1899,
+        "bdba": "5 / 2.5",
+        "sf": 3714,
+        "price": 2200000,
+        "psf": 592,
+        "date": "Dec 2024",
+        "mi": 0.39
+      },
+      {
+        "address": "106 W 131st St",
+        "area": "Harlem",
+        "type": "Multifamily",
+        "built": 1884,
+        "bdba": "5 / 3.5",
+        "sf": 2548,
+        "price": 1910000,
+        "psf": 750,
+        "date": "Dec 2025",
+        "mi": 0.9
+      }
+    ],
+    "contract": [
+      {
+        "address": "10 Jumel Ter",
+        "area": "Washington Heights",
+        "type": "Single-family",
+        "built": 1896,
+        "bdba": "5 / 3",
+        "sf": 3728,
+        "price": 2310000,
+        "psf": 620,
+        "date": "Contract Feb 2026",
+        "mi": 0.74
+      }
+    ]
+  }
 }

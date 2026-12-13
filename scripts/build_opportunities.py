@@ -176,6 +176,42 @@ def build_page(d, icons, header, tail):
     out.append('<table class="op-spec">' + "".join(rows) + '</table>')
     out.append('<p class="op-small">"Verified" means I matched it to a city record. Everything else comes from the offering materials and still needs your confirmation.</p>')
 
+    # comps: how the price compares
+    C = d.get("comps")
+    if C:
+        import statistics
+        sold = C["sold"]; psfs = [c["psf"] for c in sold]
+        ask_psf = round(int(d["price"].replace("$", "").replace(",", "")) / int(d["numbers"][2]["value"].split()[0].replace(",", "")))
+        med = int(statistics.median(psfs) + 0.5); near = [c["psf"] for c in sold if c["mi"] <= 0.25]
+        near_med = int(statistics.median(near) + 0.5) if near else None
+        above = sum(p > ask_psf for p in psfs)
+        lo, hi = 300, 850
+        def pct(v): return max(2, min(100, (v - lo) / (hi - lo) * 100))
+        def money(v): return f"${v/1e6:.2f}M".replace(".00M", "M") if v % 10000 else f"${v/1e6:g}M"
+        rows = [dict(c, kind="sold") for c in sold] + [dict(c, kind="contract") for c in C.get("contract", [])]
+        rows.append(dict(address=(d["address"] if not blind else "This house"), area="Asking price", bdba="5 / 3.5", sf=4320, price=int(d["price"].replace("$", "").replace(",", "")), psf=ask_psf, date="", mi=0, kind="subject"))
+        rows.sort(key=lambda r: -r["psf"])
+        items = []
+        for r in rows:
+            if r["kind"] == "subject":
+                meta = f'Asking {e(d["price"])} · {r["sf"]:,} SF'
+                tag = '<span class="tag">This house</span>'
+            else:
+                meta = f'{e(r["area"])} · {e(r["bdba"])} · {r["sf"]:,} SF · {money(r["price"])} · {e(r["date"] if r["kind"]=="contract" else "Sold " + r["date"])} · {r["mi"]} mi'
+                tag = '<span class="op-state">In contract</span>' if r["kind"] == "contract" else ""
+            items.append(f'<li class="op-c op-c-{r["kind"]}"><div class="op-c-name"><b>{e(r["address"])}</b>{tag}<span>{meta}</span></div>'
+                         f'<div class="op-c-bar" aria-hidden="true"><i style="width:{pct(r["psf"]):.1f}%"></i></div><div class="op-c-psf">${r["psf"]:,}</div></li>')
+        out.append('<h2 id="comps">How the price compares.</h2>')
+        out.append(f'<p>The asking price works out to ${ask_psf} a square foot. I compared it with {len(sold)} townhouse sales nearby, from December 2024 to September 2026, plus one house in contract.</p>')
+        stats = [(f"${ask_psf}", "Asking, per SF"), (f"${med}", f"Median of {len(sold)} sales")]
+        if near_med: stats.append((f"${near_med}", f"Median of the {len(near)} closest, within a quarter mile"))
+        stats.append((f"{above} of {len(sold)}", f"Sold for more per SF than this asking price"))
+        out.append('<div class="op-stats">' + "".join(f'<div><span class="op-n op-n-big">{a}</span><span class="op-src">{e(b)}</span></div>' for a, b in stats) + '</div>')
+        out.append('<p class="op-wide op-c-head"><span>Sale</span><span>Price per square foot</span></p>')
+        out.append('<ol class="op-wide op-comps">' + "".join(items) + '</ol>')
+        out.append('<p>The sales at the low end tended to have fewer baths or need more work. The ones at the top had more baths or were in better condition. This house needs façade work and has open violations, so compare carefully and price the work into your number.</p>')
+        out.append(f'<p class="op-small">{e(C["source"])} Price per square foot uses each sale\'s recorded size. This is a comparison, not an appraisal.</p>')
+
     # 03 property
     gal = [g for g in d["gallery"] if not (blind and g.get("identifying"))]
     out.append('<h2 id="property">The property.</h2>')
