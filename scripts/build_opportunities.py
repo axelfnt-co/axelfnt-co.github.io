@@ -146,7 +146,7 @@ def build_page(d, icons, header, tail):
     else:
         ctas = f'<p class="op-quiet">This property is {label.lower()}. It is no longer taking walkthroughs or offers.</p>'
     out.append(f'''<section class="hero op-hero">
-  <p class="label"><span class="acc">00</span> <span class="sep" aria-hidden="true"></span> <span data-t="Opportunity {d["number"]} / {d["market"]}">Opportunity {d["number"]} / {d["market"]}</span></p>
+  <p class="label"><span class="acc">00</span> <span class="sep" aria-hidden="true"></span> <span data-t="Opportunity {d["number"]}">Opportunity {d["number"]}</span> <span class="sep" aria-hidden="true"></span> <span data-t="{d["market"]}">{d["market"]}</span></p>
   <div class="op-hero-body">
     <h1>{e(d["title"])}<span class="two">{e(d["title_two"])}</span></h1>
     <p class="op-where">{e(where)}</p>
@@ -188,7 +188,7 @@ def build_page(d, icons, header, tail):
         def pct(v): return max(2, min(100, (v - lo) / (hi - lo) * 100))
         def money(v): return f"${v/1e6:.2f}M".replace(".00M", "M") if v % 10000 else f"${v/1e6:g}M"
         rows = [dict(c, kind="sold") for c in sold] + [dict(c, kind="contract") for c in C.get("contract", [])]
-        rows.append(dict(address=(d["address"] if not blind else "This house"), area="Asking price", bdba="5 / 3.5", sf=4320, price=int(d["price"].replace("$", "").replace(",", "")), psf=ask_psf, date="", mi=0, kind="subject"))
+        rows.append(dict(address=(d["address"] if not blind else "This house"), area="Asking price", bdba="5 bd · 3.5 ba", sf=4320, price=int(d["price"].replace("$", "").replace(",", "")), psf=ask_psf, date="", mi=0, kind="subject"))
         rows.sort(key=lambda r: -r["psf"])
         items = []
         for r in rows:

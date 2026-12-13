@@ -302,7 +302,7 @@
       "next": "Confirm its status in DOB's records."
     },
     {
-      "issue": "Penalties (OATH / ECB)",
+      "issue": "Penalties (OATH and ECB)",
       "status": "1 active: sidewalk shed not to code, issued July 1, 2026. $10,000 imposed, $0 paid, decided by default, no compliance recorded.",
       "state": "Open",
       "impact": "Open penalties can affect the closing.",
@@ -519,11 +519,11 @@
     "source": "MarketProof sales data, December 2026. Prices as reported, rounded. I haven't inspected these houses.",
     "sold": [
       {
-        "address": "420 W 144th St",
+        "address": "420 West 144th Street",
         "area": "Hamilton Heights",
         "type": "Multifamily",
         "built": 1897,
-        "bdba": "4 / 3.5",
+        "bdba": "4 bd · 3.5 ba",
         "sf": 3615,
         "price": 2750000,
         "psf": 761,
@@ -531,11 +531,11 @@
         "mi": 0.15
       },
       {
-        "address": "426 W 144th St",
+        "address": "426 West 144th Street",
         "area": "Hamilton Heights",
         "type": "Multifamily",
         "built": 1897,
-        "bdba": "5 / 3.5",
+        "bdba": "5 bd · 3.5 ba",
         "sf": 3619,
         "price": 2500000,
         "psf": 691,
@@ -543,11 +543,11 @@
         "mi": 0.15
       },
       {
-        "address": "465 W 144th St",
+        "address": "465 West 144th Street",
         "area": "Hamilton Heights",
         "type": "Single-family",
         "built": 1890,
-        "bdba": "4 / 4",
+        "bdba": "4 bd · 4 ba",
         "sf": 3750,
         "price": 1950000,
         "psf": 520,
@@ -555,11 +555,11 @@
         "mi": 0.18
       },
       {
-        "address": "28 Hamilton Ter",
+        "address": "28 Hamilton Terrace",
         "area": "Hamilton Heights",
         "type": "Multifamily",
         "built": 1898,
-        "bdba": "4 / 3.5",
+        "bdba": "4 bd · 3.5 ba",
         "sf": 3700,
         "price": 1750000,
         "psf": 473,
@@ -567,11 +567,11 @@
         "mi": 0.21
       },
       {
-        "address": "226 W 139th St",
+        "address": "226 West 139th Street",
         "area": "Harlem",
         "type": "Multifamily",
         "built": 1891,
-        "bdba": "5 / 3.5",
+        "bdba": "5 bd · 3.5 ba",
         "sf": 3544,
         "price": 2550000,
         "psf": 720,
@@ -579,11 +579,11 @@
         "mi": 0.44
       },
       {
-        "address": "218 W 139th St",
+        "address": "218 West 139th Street",
         "area": "Harlem",
         "type": "Multifamily",
         "built": 1891,
-        "bdba": "5 / 4",
+        "bdba": "5 bd · 4 ba",
         "sf": 3852,
         "price": 2900000,
         "psf": 753,
@@ -591,11 +591,11 @@
         "mi": 0.46
       },
       {
-        "address": "292 W 137th St",
+        "address": "292 West 137th Street",
         "area": "Harlem",
         "type": "Multifamily",
         "built": 1899,
-        "bdba": "5 / 4",
+        "bdba": "5 bd · 4 ba",
         "sf": 4144,
         "price": 1500000,
         "psf": 362,
@@ -603,11 +603,11 @@
         "mi": 0.5
       },
       {
-        "address": "124 W 131st St",
+        "address": "124 West 131st Street",
         "area": "Harlem",
         "type": "Single-family",
         "built": 1885,
-        "bdba": "5 / 3",
+        "bdba": "5 bd · 3 ba",
         "sf": 4238,
         "price": 3400000,
         "psf": 802,
@@ -615,11 +615,11 @@
         "mi": 0.88
       },
       {
-        "address": "481 W 145th St",
+        "address": "481 West 145th Street",
         "area": "Hamilton Heights",
         "type": "Multifamily",
         "built": 1910,
-        "bdba": "4 / 3.5",
+        "bdba": "4 bd · 3.5 ba",
         "sf": 3666,
         "price": 2380000,
         "psf": 648,
@@ -627,11 +627,11 @@
         "mi": 0.17
       },
       {
-        "address": "409 W 147th St",
+        "address": "409 West 147th Street",
         "area": "Hamilton Heights",
         "type": "Multifamily",
         "built": 1896,
-        "bdba": "5 / 3",
+        "bdba": "5 bd · 3 ba",
         "sf": 3360,
         "price": 1420000,
         "psf": 423,
@@ -639,11 +639,11 @@
         "mi": 0.07
       },
       {
-        "address": "226 Edgecombe Ave",
+        "address": "226 Edgecombe Avenue",
         "area": "Harlem",
         "type": "Multifamily",
         "built": 1901,
-        "bdba": "5 / 4",
+        "bdba": "5 bd · 4 ba",
         "sf": 2926,
         "price": 1310000,
         "psf": 449,
@@ -651,11 +651,11 @@
         "mi": 0.11
       },
       {
-        "address": "45 Bradhurst Ave",
+        "address": "45 Bradhurst Avenue",
         "area": "Harlem",
         "type": "Multifamily",
         "built": 1901,
-        "bdba": "5 / 3.5",
+        "bdba": "5 bd · 3.5 ba",
         "sf": 3052,
         "price": 1800000,
         "psf": 590,
@@ -663,11 +663,11 @@
         "mi": 0.14
       },
       {
-        "address": "207 Edgecombe Ave",
+        "address": "207 Edgecombe Avenue",
         "area": "Harlem",
         "type": "Multifamily",
         "built": 1901,
-        "bdba": "5 / 3.5",
+        "bdba": "5 bd · 3.5 ba",
         "sf": 3452,
         "price": 1850000,
         "psf": 536,
@@ -675,11 +675,11 @@
         "mi": 0.14
       },
       {
-        "address": "518 W 149th St",
+        "address": "518 West 149th Street",
         "area": "Hamilton Heights",
         "type": "Multifamily",
         "built": 1926,
-        "bdba": "5 / 4",
+        "bdba": "5 bd · 4 ba",
         "sf": 3292,
         "price": 1950000,
         "psf": 591,
@@ -687,11 +687,11 @@
         "mi": 0.27
       },
       {
-        "address": "546 W 148th St",
+        "address": "546 West 148th Street",
         "area": "Hamilton Heights",
         "type": "Five- to six-family",
         "built": 1926,
-        "bdba": "5 / 4",
+        "bdba": "5 bd · 4 ba",
         "sf": 2646,
         "price": 1380000,
         "psf": 520,
@@ -699,11 +699,11 @@
         "mi": 0.3
       },
       {
-        "address": "609 W 147th St",
+        "address": "609 West 147th Street",
         "area": "Hamilton Heights",
         "type": "Multifamily",
         "built": 1901,
-        "bdba": "5 / 3.5",
+        "bdba": "5 bd · 3.5 ba",
         "sf": 2400,
         "price": 1190000,
         "psf": 496,
@@ -711,11 +711,11 @@
         "mi": 0.38
       },
       {
-        "address": "541 W 141st St",
+        "address": "541 West 141st Street",
         "area": "Hamilton Heights",
         "type": "Multifamily",
         "built": 1899,
-        "bdba": "5 / 2.5",
+        "bdba": "5 bd · 2.5 ba",
         "sf": 3714,
         "price": 2200000,
         "psf": 592,
@@ -723,11 +723,11 @@
         "mi": 0.39
       },
       {
-        "address": "106 W 131st St",
+        "address": "106 West 131st Street",
         "area": "Harlem",
         "type": "Multifamily",
         "built": 1884,
-        "bdba": "5 / 3.5",
+        "bdba": "5 bd · 3.5 ba",
         "sf": 2548,
         "price": 1910000,
         "psf": 750,
@@ -737,11 +737,11 @@
     ],
     "contract": [
       {
-        "address": "10 Jumel Ter",
+        "address": "10 Jumel Terrace",
         "area": "Washington Heights",
         "type": "Single-family",
         "built": 1896,
-        "bdba": "5 / 3",
+        "bdba": "5 bd · 3 ba",
         "sf": 3728,
         "price": 2310000,
         "psf": 620,
