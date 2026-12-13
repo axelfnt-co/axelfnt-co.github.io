@@ -30,6 +30,12 @@ STATUS = {
 }
 
 e = html.escape
+
+
+def ver(name):
+    """Short fingerprint of a file, added to its link so browsers fetch the new copy after each change."""
+    import hashlib
+    return hashlib.sha1((ROOT / name).read_bytes()).hexdigest()[:8]
 PRIVATE_BODY = "Hi Axel,\n\nI would like to hear about private opportunities.\n\nName:\nBuyer / Broker:\nWhat I am looking for:\nFunding method:\nPhone number:\n\nThank you."
 
 
@@ -75,8 +81,8 @@ def head(title, desc, private, prefix, icons, canonical=None, og_image=None):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{prefix}site.css">
-<link rel="stylesheet" href="{prefix}opportunity.css">
+<link rel="stylesheet" href="{prefix}site.css?v={ver("site.css")}">
+<link rel="stylesheet" href="{prefix}opportunity.css?v={ver("opportunity.css")}">
 </head>
 <body>
 """
@@ -334,7 +340,7 @@ def build_page(d, icons, header, tail):
                f'<button type="button" class="op-lb-p" aria-label="Previous">←</button><figure><img alt=""><figcaption></figcaption></figure>'
                f'<button type="button" class="op-lb-n" aria-label="Next">→</button></dialog>')
     out.append(f'<script>window.OP={json.dumps({"gallery": lb, "campaign": d["campaign"]})};</script>')
-    out.append(f'<script src="{prefix}opportunity.js" defer></script>')
+    out.append(f'<script src="{prefix}opportunity.js?v={ver("opportunity.js")}" defer></script>')
     out.append(fix_prefix(tail, prefix))
     return "\n".join(out)
 
