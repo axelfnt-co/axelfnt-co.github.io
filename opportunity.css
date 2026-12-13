@@ -24,6 +24,8 @@
 #content.op figcaption { margin-top: 10px; color: var(--mute); font-size: 13px; line-height: 20px; }
 .op-lead { margin-top: 0 !important; }
 .op-zoom { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+/* Pictures: thin Terracotta line, 4px corners like the buttons */
+#content.op .op-zoom img { box-sizing: border-box; border: 1px solid var(--accent); border-radius: 4px; }
 .op-zoom:focus-visible { outline: 1px dashed var(--accent); outline-offset: 4px; }
 #content.op .op-small { color: var(--mute); font-size: 13px; line-height: 20px; margin-top: 16px; }
 #content.op h3 { margin: 0 0 12px; color: var(--ink); font: 400 28px/1.08 var(--display); text-transform: uppercase; letter-spacing: .01em; }
@@ -51,7 +53,8 @@
 .op-floors button { min-height: 36px; }
 .op-floors button[aria-pressed="true"] { color: var(--accent); }
 .op-tabs button:hover, .op-floors button:hover { color: var(--ink); }
-.op-plan { background: #F4EFE4; padding: 24px; }
+.op-plan { background: #F4EFE4; padding: 24px; border: 1px solid var(--accent); border-radius: 4px; }
+#content.op .op-plan .op-zoom img { border: 0; border-radius: 0; }
 #content.op .op-plan img { max-height: 78vh; width: auto; max-width: 100%; margin: 0 auto; }
 #content.op .op-plan-note { margin: 14px 0 0; color: var(--text); font-size: 15px; line-height: 24px; }
 
@@ -97,7 +100,8 @@
 .op-card { margin-top: 40px; padding-top: 24px; border-top: 2px solid var(--line); }
 #content.op .op-card p { margin: 0 0 4px; }
 .op-card-name { font: 400 28px/1.1 var(--display); text-transform: uppercase; color: var(--ink); margin-bottom: 10px !important; }
-#content.op .op-legal { margin-top: 32px; color: var(--mute); font-size: 12px; line-height: 19px; text-align: justify; hyphens: auto; }
+#content.op .op-legal { max-width: none; margin-top: 24px; color: var(--mute); font: 400 11px/14px var(--sans); letter-spacing: 0; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+#content.op .op-legal + .thanks { margin-top: 20px; }
 
 /* Index */
 #content table.op-index td:nth-child(2) a { color: var(--ink); }
