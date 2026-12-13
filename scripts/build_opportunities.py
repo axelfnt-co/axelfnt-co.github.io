@@ -174,7 +174,6 @@ def build_page(d, icons, header, tail):
         rows.append(f'<tr><th scope="row">{e(r["label"])}</th><td>{v}{src}</td></tr>')
     out.append('<h2 id="numbers">The numbers.</h2>')
     out.append('<table class="op-spec">' + "".join(rows) + '</table>')
-    out.append('<p class="op-small">"Verified" means I matched it to a city record. Everything else comes from the offering materials and still needs your confirmation.</p>')
 
     # comps: how the price compares
     C = d.get("comps")
