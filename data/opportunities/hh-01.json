@@ -38,7 +38,7 @@
   "opportunity": [
     "A two-family brick townhouse in the Hamilton Heights / Sugar Hill Historic District, asking $2,250,000. That's about $521 a square foot, under the $591 median of 18 nearby townhouse sales.",
     "It's one of a row of seven Romanesque Revival houses built around 1890, near the 145th Street A, B, C and D trains.",
-    "The front façade has open violations, and permitted repairs are not finished yet. <a href=\"#conditions\">See what you should know</a> before you decide."
+    "The front façade has open violations, and permitted repairs are not finished yet. <a href=\"#facade\">See what happened to the façade</a> before you decide."
   ],
   "numbers": [
     {
@@ -89,7 +89,7 @@
       "wide": true
     }
   ],
-  "gallery_note": "Interior photos come from the owner's marketing files. Check the current condition on a walkthrough.",
+  "gallery_note": "Interior photos come from old marketing files. Check the current condition on a walkthrough.",
   "gallery": [
     {
       "name": "living",
@@ -418,7 +418,7 @@
   ],
   "documents": [
     {
-      "name": "Offering memorandum",
+      "name": "Buyer broker's compensation",
       "state": "On request"
     },
     {
@@ -508,6 +508,10 @@
     [
       "When are offers due?",
       "Monday, December 21, 2026. Offers can come in before then. <a href=\"#next\">Submit an offer</a>."
+    ],
+    [
+      "What happened to the façade?",
+      "City inspectors cited the front façade for disrepair in 2022 and 2023: open joints between the stones. Repairs are permitted but not signed off yet. <a href=\"#facade\">See the full façade history</a>."
     ],
     [
       "Is the property available?",
@@ -849,5 +853,57 @@
       "Offer",
       "Send your offer by Monday, December 21."
     ]
-  ]
+  ],
+  "facade_intro": [
+    "Since 2022, city inspectors have cited the front of the house for being in disrepair. The records say they saw open joints in the stone front. That means gaps where the mortar between the stones has worn away.",
+    "When a façade is cited, the owner has to protect the sidewalk and fix the wall. That's why the sidewalk shed and scaffolding are up. A repair permit for the front and rear façades is active, but the work isn't signed off yet, so the violations stay open until it is."
+  ],
+  "facade_timeline": [
+    [
+      "January 2017",
+      "Sidewalk shed already up. The city fined it for not meeting code. Resolved.",
+      "Resolved"
+    ],
+    [
+      "February 2022",
+      "Building inspector cites the front façade for disrepair, with open joints. Violation FEU10906BS.",
+      "Open"
+    ],
+    [
+      "May 2023",
+      "Two more violations for the same front-façade condition. FEU10901BS and FEU10902BS.",
+      "Open"
+    ],
+    [
+      "July 2023",
+      "Penalty for not keeping the building up to code, citing multiple defects on the front façade. Paid and resolved.",
+      "Resolved"
+    ],
+    [
+      "March 2024",
+      "Penalties for an unsafe scaffold and an expired construction-fence permit. Paid and resolved.",
+      "Resolved"
+    ],
+    [
+      "June 2026",
+      "Façade repair permit renewed for the front and rear (job M00712461). Good until March 4, 2027.",
+      "Underway"
+    ],
+    [
+      "July 2026",
+      "Partial stop-work order after a shed complaint, and a $10,000 penalty for the shed not meeting code. Unpaid.",
+      "Open"
+    ],
+    [
+      "December 2026",
+      "Sidewalk shed permit renewed until March 1, 2027.",
+      "Underway"
+    ],
+    [
+      "January 2027",
+      "Replacement windows expected on site, as reported by the seller's side.",
+      "Reported"
+    ]
+  ],
+  "facade_note": "Source: NYC Department of Buildings and OATH/ECB records, checked December 13, 2026. The records don't say what caused the damage. Ask for the contractor's scope and schedule."
 }

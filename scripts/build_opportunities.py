@@ -277,6 +277,14 @@ def build_page(d, icons, header, tail):
         for c in d["conditions"])
     out.append('<div class="op-wide"><table class="op-cond"><thead><tr><th scope="col">Issue</th><th scope="col">Current status</th><th scope="col">What it means</th><th scope="col">Next step</th></tr></thead><tbody>' + crow + '</tbody></table></div>')
 
+    # façade history: what happened, in plain words, with dated records
+    if d.get("facade_timeline"):
+        out.append('<h2 id="facade">What happened to the façade.</h2>')
+        out += [f"<p>{e(p_)}</p>" for p_ in d["facade_intro"]]
+        rows = "".join(f'<li class="op-tl-{st.lower()}"><span class="op-tl-d">{e(dt)}</span><span class="op-tl-t">{e(tx)}</span><span class="op-state op-state-{st.lower()}">{e(st)}</span></li>' for dt, tx, st in d["facade_timeline"])
+        out.append(f'<ol class="op-wide op-tl">{rows}</ol>')
+        out.append(f'<p class="op-small">{e(d["facade_note"])}</p>')
+
     # 08 documents
     out.append('<h2 id="documents">The document room.</h2>')
     drows = []
@@ -324,7 +332,7 @@ def build_page(d, icons, header, tail):
 
     # closing
     # Editorial order: what it is, the facts, see it, the price case, the risks, the paths, the logistics.
-    ORDER = ["opportunity", "numbers", "property", "plans", "comps", "conditions", "ways", "location", "terms", "documents", "next", "faq"]
+    ORDER = ["opportunity", "numbers", "property", "plans", "comps", "facade", "conditions", "ways", "location", "terms", "documents", "next", "faq"]
     first = next(i for i, x in enumerate(out) if x.startswith('<h2 id="opportunity"'))
     segs, cur = {}, None
     for x in out[first:]:
