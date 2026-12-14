@@ -11,6 +11,23 @@
     });
   }
 
+
+  // ---- Keep the address clean: in-page links (side guide, "see below" links) scroll
+  // to their section without adding #section to the URL, so a copied link is always the page itself.
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest('a[href^="#"]');
+    if (!a || ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
+    var t = document.getElementById(a.getAttribute('href').slice(1));
+    if (!t) return;
+    ev.preventDefault();
+    t.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  });
+  if (location.hash && history.replaceState) {
+    var h = document.getElementById(location.hash.slice(1));
+    history.replaceState(null, '', location.pathname + location.search);
+    if (h) h.scrollIntoView();
+  }
+
   // ---- Click counts (optional). Counts a click on a link, not a sent email or an offer.
   // If a privacy-friendly counter such as Plausible is added to the site later, it picks these up.
   function track(name) {

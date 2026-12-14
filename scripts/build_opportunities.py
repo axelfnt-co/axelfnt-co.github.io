@@ -245,7 +245,7 @@ def build_page(d, icons, header, tail):
     out.append(f'''<div class="op-wide op-plans" data-base="{prefix}assets/opportunities/{d["id"]}/plan-">
 <div class="op-tabs" role="tablist" aria-label="Layout">{sets}</div>
 <div class="op-floors" aria-label="Floor">{floors}</div>
-<figure class="op-plan"><button class="op-zoom" type="button" data-plan aria-label="Open the plan full screen"><img src="{prefix}assets/opportunities/{d["id"]}/plan-{first}-all.png" alt="{e(P["sets"][0]["label"])}, all floors" width="2270" height="1742" loading="lazy"></button></figure>
+<figure class="op-plan"><button class="op-zoom" type="button" data-plan aria-label="Open the plan full screen"><img src="{prefix}assets/opportunities/{d["id"]}/plan-{first}-all.png" alt="{e(P["sets"][0]["label"])}, all floors" width="2270" height="1742" decoding="async"></button></figure>
 {notes}
 </div>''')
     out.append(f'<p class="op-small">{e(P["disclaimer"])} Tap a plan to open it full screen and zoom.</p>')
