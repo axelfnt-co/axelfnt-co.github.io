@@ -172,21 +172,22 @@ def build_page(d, icons, header, tail):
     out.append('<h2 id="opportunity">The opportunity.</h2>')
     out += [f"<p>{p}</p>" for p in d["opportunity"]]
 
-    # 02 numbers
-    rows = []
+    # 02 numbers: one calm grid, sources in one line underneath
+    cells = []
     for r in d["numbers"]:
-        v = f'<span class="op-n{" op-n-big" if r.get("big") else ""}">{e(r["value"])}</span>'
-        src = f'<span class="op-src">{"<b>Verified</b> · " if r.get("verified") else ""}{e(r["source"])}</span>' if r.get("source") else ""
-        rows.append(f'<tr><th scope="row">{e(r["label"])}</th><td>{v}{src}</td></tr>')
+        cls = "op-fact" + (" op-fact-big" if r.get("big") else "") + (" op-fact-wide" if r.get("wide") else "")
+        cells.append(f'<div class="{cls}"><dt>{e(r["label"])}</dt><dd>{e(r["value"])}</dd></div>')
     out.append('<h2 id="numbers">The numbers.</h2>')
-    out.append('<table class="op-spec">' + "".join(rows) + '</table>')
+    out.append('<dl class="op-wide op-grid">' + "".join(cells) + '</dl>')
+    if d.get("numbers_note"):
+        out.append(f'<p class="op-small">{e(d["numbers_note"])}</p>')
 
     # comps: how the price compares
     C = d.get("comps")
     if C:
         import statistics
         sold = C["sold"]; psfs = [c["psf"] for c in sold]
-        ask_psf = round(int(d["price"].replace("$", "").replace(",", "")) / int(next(r for r in d["numbers"] if r["label"] == "Building area")["value"].split()[0].replace(",", "")))
+        ask_psf = round(int(d["price"].replace("$", "").replace(",", "")) / d["building_sf"])
         med = int(statistics.median(psfs) + 0.5); near = [c["psf"] for c in sold if c["mi"] <= 0.25]
         near_med = int(statistics.median(near) + 0.5) if near else None
         above = sum(p > ask_psf for p in psfs)
@@ -277,6 +278,10 @@ def build_page(d, icons, header, tail):
     out.append('<h2 id="documents">The document room.</h2>')
     drows = []
     for doc in d["documents"]:
+        if doc.get("links"):
+            links = " ".join(f'<a href="{h}" target="_blank" rel="noopener" data-track="doc">{e(t)}</a>' for t, h in doc["links"])
+            drows.append(f'<tr><th scope="row">{e(doc["name"])}<span class="op-src op-links-inline">{links}</span></th><td>{e(doc["state"])}</td></tr>')
+            continue
         href = doc.get("href")
         if blind and href and href.startswith("http"):
             href = None
@@ -315,6 +320,15 @@ def build_page(d, icons, header, tail):
     out.append('<table class="faq op-faq">' + "".join(f'<tr><td>{e(q)}</td><td>{a}</td></tr>' for q, a in d["faq"]) + '</table>')
 
     # closing
+    # Editorial order: what it is, the facts, see it, the price case, the risks, the paths, the logistics.
+    ORDER = ["opportunity", "numbers", "property", "plans", "comps", "conditions", "ways", "location", "terms", "documents", "next", "faq"]
+    first = next(i for i, x in enumerate(out) if x.startswith('<h2 id="opportunity"'))
+    segs, cur = {}, None
+    for x in out[first:]:
+        if x.startswith('<h2 id="'):
+            cur = x[8:x.index('"', 8)]; segs[cur] = []
+        segs[cur].append(x)
+    out = out[:first] + [x for k in ORDER if k in segs for x in segs[k]]
     out.append('<h2 id="interested">Interested in the property?</h2>')
     out.append(f'<p>{e(d["closing_line"])}</p>')
     if open_:

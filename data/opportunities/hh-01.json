@@ -36,127 +36,57 @@
     "identifying": true
   },
   "opportunity": [
-    "This is a two-family brick townhouse in the Hamilton Heights / Sugar Hill Historic District. The asking price is $2,250,000. That's about $521 per square foot, based on the 4,320 square feet in city records.",
-    "It's one of a row of seven Romanesque Revival houses built around 1889–90. The 145th Street subway station, with the A, B, C and D trains, is nearby.",
-    "The house needs work. The front façade has open violations. Façade repairs are permitted but not finished, and scaffolding and a sidewalk shed are up. <a href=\"#conditions\">Read what you should know</a> before you decide.",
-    "Who it could fit: a cash buyer or investor who is comfortable with open permits and violations, an owner who wants to live in one unit and rent the other, or a buyer who wants to explore a single-family house, with the right approvals."
+    "A two-family brick townhouse in the Hamilton Heights / Sugar Hill Historic District, asking $2,250,000. That's about $521 a square foot, under the $591 median of 18 nearby townhouse sales.",
+    "It's one of a row of seven Romanesque Revival houses built around 1890, near the 145th Street A, B, C and D trains.",
+    "The front façade has open violations, and permitted repairs are not finished yet. <a href=\"#conditions\">See what you should know</a> before you decide."
   ],
   "numbers": [
     {
       "label": "Asking price",
       "value": "$2,250,000",
-      "big": true,
-      "source": ""
+      "big": true
     },
     {
-      "label": "Price per square foot",
+      "label": "Per square foot",
       "value": "≈ $521",
-      "big": true,
-      "source": "Asking price ÷ 4,320 SF, the building area in Department of Finance records"
+      "big": true
     },
     {
-      "label": "Building area",
-      "value": "4,320 SF",
-      "source": "Department of Finance, ZoLa",
-      "verified": true
-    },
-    {
-      "label": "Residential area",
-      "value": "4,320 SF",
-      "source": "Department of Finance",
-      "verified": true
+      "label": "Building",
+      "value": "4,320 SF · 4 stories"
     },
     {
       "label": "Lot",
-      "value": "18.5 ft wide · 100 ft deep · 1,850 SF",
-      "source": "Department of Finance, ZoLa",
-      "verified": true
+      "value": "18.5 × 100 ft · 1,850 SF"
     },
     {
-      "label": "Building footprint",
-      "value": "18 ft wide · 48 ft deep",
-      "source": "Department of Finance, ZoLa. Brick, attached on two sides. The rest of the 100 ft lot is open behind the house.",
-      "verified": true
+      "label": "Layout",
+      "value": "Two-family · 5 bd · 3.5 ba"
     },
     {
-      "label": "Residential units",
-      "value": "2 · no commercial units",
-      "source": "Department of Finance, ZoLa",
-      "verified": true
-    },
-    {
-      "label": "Bedrooms · baths",
-      "value": "5 · 3.5",
-      "source": "Offering materials, historical layout. Verify on site."
-    },
-    {
-      "label": "Stories",
-      "value": "4",
-      "source": "Department of Finance, ZoLa. The historical plans show a cellar and five levels, the fifth a rooftop room. Verify.",
-      "verified": true
-    },
-    {
-      "label": "Built",
-      "value": "c. 1889–90",
-      "source": "Landmarks Preservation Commission report for the row. ZoLa lists 1890, altered 1986. Finance lists 1920.",
-      "verified": true
-    },
-    {
-      "label": "Property taxes",
-      "value": "$8,006.77 a year",
-      "source": "Offering materials. In line with the FY2027 taxable value of $40,090 from Finance. Confirm on the current bill."
-    },
-    {
-      "label": "Tax class",
-      "value": "1",
-      "source": "Department of Finance",
-      "verified": true
-    },
-    {
-      "label": "Building class",
-      "value": "B1 · two-family, brick",
-      "source": "Department of Finance, ZoLa",
-      "verified": true
-    },
-    {
-      "label": "Exterior rating",
-      "value": "Average",
-      "source": "Department of Finance assessor's rating. Not an inspection. See the façade violations below.",
-      "verified": true
+      "label": "Taxes",
+      "value": "$8,006.77 a year · Class 1"
     },
     {
       "label": "Zoning",
-      "value": "R7A · C1-4 overlay",
-      "source": "ZoLa, zoning map 6a. Finance lists R7A.",
-      "verified": true
+      "value": "R7A · C1-4 overlay"
     },
     {
       "label": "Floor area ratio",
-      "value": "2.34 built · 4.0 allowed",
-      "source": "ZoLa, residential. Any added floor area needs zoning, Landmarks and architect review.",
-      "verified": true
+      "value": "2.34 built · 4.0 allowed"
     },
     {
-      "label": "Community district",
-      "value": "Manhattan 9",
-      "source": "ZoLa",
-      "verified": true
-    },
-    {
-      "label": "Historic district",
-      "value": "Hamilton Heights / Sugar Hill",
-      "source": "Landmarks Preservation Commission, designated June 27, 2000. Shown on ZoLa.",
-      "verified": true
-    },
-    {
-      "label": "Occupancy",
-      "value": "Reported vacant",
-      "source": "Offering materials. Confirm before contract."
+      "label": "Built",
+      "value": "c. 1890"
     },
     {
       "label": "Delivery",
-      "value": "Vacant delivery intended",
-      "source": "To be set in the contract"
+      "value": "Vacant, per the seller"
+    },
+    {
+      "label": "Landmark",
+      "value": "Hamilton Heights / Sugar Hill Historic District",
+      "wide": true
     }
   ],
   "gallery_note": "Interior photos come from the owner's marketing files. Check the current condition on a walkthrough.",
@@ -399,10 +329,9 @@
     }
   ],
   "location": [
-    "Hamilton Heights / Sugar Hill sits in Upper Manhattan, on the hill above Harlem. The house is in the Hamilton Heights / Sugar Hill Historic District, which the Landmarks Preservation Commission designated on June 27, 2000.",
-    "According to the Commission's designation report, the row at 718–730 Saint Nicholas Avenue was built in 1889–90 by developer George Daiker to designs by architect A. B. Jennings. The seven houses are Romanesque Revival, with rock-faced limestone fronts and towered houses at each end.",
-    "Because the house is in a historic district, most changes to the outside need the Commission's approval first. That includes windows, the stoop and the façade.",
-    "Getting around: the 145th Street station (A, B, C, D) is nearby. St. Nicholas Park and Jackie Robinson Park are both close by. Check walking times yourself."
+    "Hamilton Heights / Sugar Hill sits on the hill above Harlem in Upper Manhattan. The Landmarks Preservation Commission made it a historic district on June 27, 2000.",
+    "Its report says the row at 718–730 Saint Nicholas Avenue was built in 1889–90 by George Daiker, designed by A. B. Jennings: seven Romanesque Revival houses with rock-faced limestone fronts and towers at each end. Changes to the outside, like windows, the stoop or the façade, need the Commission's approval.",
+    "The 145th Street station (A, B, C, D) is close by, and so are St. Nicholas Park and Jackie Robinson Park."
   ],
   "location_links": [
     [
@@ -414,7 +343,7 @@
       "https://s-media.nyc.gov/agencies/lpc/lp/2064.pdf"
     ]
   ],
-  "conditions_intro": "This is what city records showed when I checked on December 13, 2026, plus what the seller's side reported. Permits being issued doesn't mean violations or stop-work orders are cleared. This is not legal or engineering advice.",
+  "conditions_intro": "What city records showed on December 13, 2026, plus what the seller's side reported. A permit being issued doesn't mean a violation is cleared. Not legal or engineering advice.",
   "conditions": [
     {
       "issue": "DOB violations",
@@ -493,49 +422,23 @@
       "state": "On request"
     },
     {
-      "name": "Floor plans",
-      "state": "On this page",
-      "href": "#plans",
-      "note": "Historical and conceptual. Illustrative."
-    },
-    {
       "name": "Property tax bill",
       "state": "On request"
     },
     {
-      "name": "DOB records (BIS)",
-      "state": "Public",
-      "href": "https://a810-bisweb.nyc.gov/bisweb/PropertyProfileOverviewServlet?bin=1061143",
-      "note": "Violations, complaints, permits."
+      "name": "Remediation updates",
+      "state": "On request",
+      "note": "Façade, windows and permits."
     },
     {
-      "name": "DOB NOW",
-      "state": "Public",
-      "href": "https://www.nyc.gov/dobnow",
-      "note": "Search by address for current filings."
+      "name": "Transaction requirements",
+      "state": "On request",
+      "note": "As confirmed by ownership."
     },
     {
-      "name": "Department of Finance",
-      "state": "Public",
-      "href": "https://propertyinformationportal.nyc.gov/",
-      "note": "Assessment and tax records."
-    },
-    {
-      "name": "ACRIS",
-      "state": "Public",
-      "href": "https://a836-acris.nyc.gov/",
-      "note": "Deeds and recorded documents. Block 2053, Lot 70."
-    },
-    {
-      "name": "Zoning (ZoLa)",
-      "state": "Public",
-      "href": "https://zola.planning.nyc.gov/l/lot/1/2053/70"
-    },
-    {
-      "name": "Landmarks",
-      "state": "Public",
-      "href": "https://www.nyc.gov/site/lpc/index.page",
-      "note": "Permits and the district report."
+      "name": "Floor plans",
+      "state": "On this page",
+      "href": "#plans"
     },
     {
       "name": "Violation summary",
@@ -543,13 +446,30 @@
       "href": "#conditions"
     },
     {
-      "name": "Remediation updates",
-      "state": "On request"
-    },
-    {
-      "name": "Transaction requirements",
-      "state": "On request",
-      "note": "As confirmed by ownership."
+      "name": "City records",
+      "state": "Public",
+      "links": [
+        [
+          "DOB",
+          "https://a810-bisweb.nyc.gov/bisweb/PropertyProfileOverviewServlet?bin=1061143"
+        ],
+        [
+          "Finance",
+          "https://propertyinformationportal.nyc.gov/parcels/parcel/1020530070"
+        ],
+        [
+          "ACRIS",
+          "https://a836-acris.nyc.gov/"
+        ],
+        [
+          "ZoLa",
+          "https://zola.planning.nyc.gov/l/lot/1/2053/70"
+        ],
+        [
+          "Landmarks",
+          "https://www.nyc.gov/site/lpc/index.page"
+        ]
+      ]
     }
   ],
   "ids": "Block 2053 · Lot 70 · BIN 1061143",
@@ -586,10 +506,6 @@
       "Ownership reported it available as of December 2026. Email me to confirm before you spend time on it."
     ],
     [
-      "What's the asking price?",
-      "$2,250,000. See <a href=\"#numbers\">the numbers</a>."
-    ],
-    [
       "Will it be delivered vacant?",
       "That's the intention, per the offering materials. It needs to be confirmed in the contract."
     ],
@@ -598,24 +514,8 @@
       "City records list it as a two-family house, class B1. Confirm the certificate of occupancy or legal use with your attorney."
     ],
     [
-      "Can it become a single-family house?",
-      "Maybe. It needs an architect, a DOB filing and Landmarks approval. See <a href=\"#ways\">three ways to look at it</a>."
-    ],
-    [
-      "What condition is it in?",
-      "The front façade has open violations, and repairs are underway. Interior photos come on request. See <a href=\"#conditions\">what you should know</a>."
-    ],
-    [
-      "Are there open violations?",
-      "Yes. DOB, ECB and HPD items are listed in <a href=\"#conditions\">what you should know</a>."
-    ],
-    [
       "Can I get a regular mortgage?",
       "That's up to your lender. Open violations and permits often make it hard. Ask your lender early."
-    ],
-    [
-      "What work is done, and what's left?",
-      "Façade repairs are permitted and underway, not signed off. Window replacement is reported for January 2027. Ask me for the latest update."
     ],
     [
       "Who clears the existing violations?",
@@ -626,20 +526,8 @@
       "Yes, with registration and a written arrangement. <a href=\"#next\">Register your buyer</a>."
     ],
     [
-      "Is proof of funds required?",
-      "Yes, before a showing is confirmed, through a secure channel."
-    ],
-    [
       "Can I offer before seeing it?",
       "Yes. Ownership decides how to respond. <a href=\"#next\">Submit an offer</a>."
-    ],
-    [
-      "What documents are there?",
-      "See <a href=\"#documents\">the document room</a>."
-    ],
-    [
-      "How do I book a walkthrough?",
-      "<a href=\"#next\">Request a walkthrough</a> and I'll reply with times and next steps."
     ]
   ],
   "closing_line": "If the numbers and the opportunity make sense for you or your client, send me your information and we'll set up the next step.",
@@ -928,5 +816,7 @@
       "caption": "Façade, 2026. Scaffolding and netting up.",
       "identifying": true
     }
-  ]
+  ],
+  "building_sf": 4320,
+  "numbers_note": "Building, lot, zoning and class come from the Department of Finance and ZoLa. The year built comes from the Landmarks Preservation Commission. Bedrooms, taxes and vacancy come from the seller's side, so confirm them before contract."
 }
