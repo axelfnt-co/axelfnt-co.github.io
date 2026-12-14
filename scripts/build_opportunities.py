@@ -130,6 +130,15 @@ def picture(d, img, sizes, cls="", eager=False, prefix="/"):
             f'data-full="{base}-{big}.jpg"{f" class=\"{cls}\"" if cls else ""}></picture>')
 
 
+RAIL_IDLE = """    // Names show only while scrolling; once scrolling stops, back to numbers.
+    var idle;
+    window.addEventListener('scroll', function(){
+      rail.classList.add('is-scrolling');
+      clearTimeout(idle);
+      idle = setTimeout(function(){ rail.classList.remove('is-scrolling'); }, 700);
+    }, { passive: true });
+"""
+
 def build_page(d, icons, header, tail):
     prefix = "../"
     blind = not d.get("disclose_address", False)
@@ -407,7 +416,12 @@ def main():
     ds = [json.loads(p.read_text()) for p in sorted(DATA.glob("*.json"))]
     (ROOT / "opportunities").mkdir(exist_ok=True)
     for d in ds:
-        (ROOT / "opportunities" / f'{d["id"]}.html').write_text(build_page(d, icons, header, tail))
+        page = build_page(d, icons, header, tail)
+        # Side guide on property pages: section names only while scrolling, numbers at rest.
+        anchor = "    hs.forEach(function(h){ io.observe(h); });\n"
+        assert anchor in page
+        page = page.replace(anchor, anchor + RAIL_IDLE, 1)
+        (ROOT / "opportunities" / f'{d["id"]}.html').write_text(page)
         print("built opportunities/%s.html" % d["id"])
     (ROOT / "opportunities.html").write_text(build_index(ds, icons, header, tail))
     print("built opportunities.html", "(preview: private listed)" if PREVIEW else "")

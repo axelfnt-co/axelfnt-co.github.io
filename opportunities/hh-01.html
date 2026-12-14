@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../site.css?v=5cca5636">
-<link rel="stylesheet" href="../opportunity.css?v=02e6876e">
+<link rel="stylesheet" href="../opportunity.css?v=92a92826">
 </head>
 <body>
 
@@ -154,6 +154,13 @@
       es.forEach(function(e){ if (e.isIntersecting) { var i = hs.indexOf(e.target); for (var j = 0; j < lis.length; j++) lis[j].classList.toggle('on', j === i); } });
     }, { rootMargin: '-30% 0px -60% 0px' });
     hs.forEach(function(h){ io.observe(h); });
+    // Names show only while scrolling; once scrolling stops, back to numbers.
+    var idle;
+    window.addEventListener('scroll', function(){
+      rail.classList.add('is-scrolling');
+      clearTimeout(idle);
+      idle = setTimeout(function(){ rail.classList.remove('is-scrolling'); }, 700);
+    }, { passive: true });
   }
   // Labels type themselves in once, unless motion is reduced.
   if (reduce) return;

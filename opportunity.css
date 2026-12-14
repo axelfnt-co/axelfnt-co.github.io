@@ -188,6 +188,11 @@
 .op-lb-x { position: absolute; top: 12px; right: 16px; }
 .op-lb.is-plan .op-lb-p, .op-lb.is-plan .op-lb-n, .op-lb.is-single .op-lb-p, .op-lb.is-single .op-lb-n { visibility: hidden; }
 
+/* Side guide: section names only while scrolling, numbers at rest */
+#rail a, #rail:hover a, #rail li.on a, #rail a:hover { color: transparent; transition: color .35s; }
+#rail.is-scrolling a { color: var(--mute); transition: color .15s; }
+#rail.is-scrolling li.on a { color: var(--ink); }
+
 /* Sticky action bar: phones only */
 .op-bar { display: none; }
 
