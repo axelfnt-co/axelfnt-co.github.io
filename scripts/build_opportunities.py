@@ -188,7 +188,7 @@ def build_page(d, icons, header, tail):
     cells = []
     for r in d["numbers"]:
         cls = "op-fact" + (" op-fact-big" if r.get("big") else "") + (" op-fact-wide" if r.get("wide") else "")
-        cells.append(f'<div class="{cls}"><dt>{e(r["label"])}</dt><dd>{e(r["value"])}</dd></div>')
+        cells.append(f'<div class="{cls}"><dt>{e(r["label"])}</dt><dd>{" · ".join(f'<span class="op-nw">{e(x)}</span>' for x in r["value"].split(" · "))}</dd></div>')
     out.append('<h2 id="numbers">The numbers.</h2>')
     out.append('<dl class="op-wide op-grid">' + "".join(cells) + '</dl>')
     if d.get("numbers_note"):

@@ -60,16 +60,12 @@
       "value": "18.5 × 100 ft · 1,850 SF"
     },
     {
+      "label": "Footprint",
+      "value": "18 × 48 ft"
+    },
+    {
       "label": "Layout",
       "value": "Two-family · 5 bd · 3.5 ba"
-    },
-    {
-      "label": "Taxes",
-      "value": "$8,006.77 a year · Class 1"
-    },
-    {
-      "label": "Zoning",
-      "value": "R7A · C1-4 overlay"
     },
     {
       "label": "Built",
@@ -80,14 +76,20 @@
       "value": "Vacant · free market"
     },
     {
-      "label": "Landmark",
-      "value": "Hamilton Heights / Sugar Hill Historic District",
-      "wide": true
+      "label": "Zoning",
+      "value": "R7A · C1-4 overlay"
     },
     {
-      "label": "Footprint",
-      "value": "18 × 48 ft",
-      "wide": true
+      "label": "Landmark",
+      "value": "Hamilton Heights / Sugar Hill Historic District"
+    },
+    {
+      "label": "Flood zone",
+      "value": "Not in a mapped flood zone"
+    },
+    {
+      "label": "Taxes",
+      "value": "$8,006.77 a year · Class 1"
     },
     {
       "label": "Mortgages",
@@ -96,11 +98,6 @@
     {
       "label": "Last transfer",
       "value": "April 20, 2015"
-    },
-    {
-      "label": "Flood zone",
-      "value": "Not in a mapped flood zone",
-      "wide": true
     }
   ],
   "gallery_note": "Interior photos come from old marketing files. Check the current condition on a walkthrough.",

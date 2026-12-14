@@ -58,14 +58,15 @@
 #content table.op-terms { margin-bottom: 24px; }
 
 /* The numbers: an editorial grid */
-.op-grid { display: grid; grid-template-columns: repeat(3, 1fr); margin: 0; border-top: 2px solid var(--line); }
-.op-fact { margin: 0; padding: 18px 20px 20px 0; border-bottom: 1px solid var(--line); min-width: 0; }
+.op-grid { display: grid; grid-template-columns: repeat(6, 1fr); margin: 0; border-top: 2px solid var(--line); }
+.op-fact { grid-column: span 2; margin: 0; padding: 18px 20px 20px 0; border-bottom: 1px solid var(--line); min-width: 0; }
 .op-fact dt { margin: 0 0 10px; font: 700 11px/16px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
 .op-fact dd { margin: 0; font: 400 24px/1.15 var(--display); color: var(--ink); letter-spacing: .01em; text-transform: uppercase; }
 .op-fact-big dd { font-size: 40px; color: var(--ink); }
 .op-fact-big + .op-fact-big dd { color: var(--accent); }
-.op-fact-big { grid-column: span 1; }
-.op-fact-wide { grid-column: span 2; }
+.op-fact-big { grid-column: span 3; }
+.op-fact-wide { grid-column: span 4; }
+.op-nw { white-space: nowrap; }
 .op-links-inline a { margin-right: 14px; font-weight: 700; }
 
 /* Comps */
@@ -223,7 +224,7 @@
   .op-deadline-t { display: block; margin: 4px 0 0; }
   .op-deadline.is-past .op-deadline-n { grid-column: 1 / -1; grid-row: 3; text-align: left; }
   .op-grid { grid-template-columns: 1fr 1fr; }
-  .op-fact { padding-right: 12px; }
+  .op-fact, .op-fact-big { grid-column: span 1; padding-right: 12px; }
   .op-fact dd { font-size: 19px; }
   .op-fact-big dd { font-size: 28px; }
   .op-fact-wide { grid-column: 1 / -1; }
