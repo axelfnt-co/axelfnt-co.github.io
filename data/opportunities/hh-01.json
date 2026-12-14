@@ -46,7 +46,7 @@
       "label": "Asking price",
       "value": "$2,250,000",
       "big": true,
-      "source": "Offering materials"
+      "source": ""
     },
     {
       "label": "Price per square foot",
@@ -57,31 +57,31 @@
     {
       "label": "Building area",
       "value": "4,320 SF",
-      "source": "NYC Department of Finance",
+      "source": "Department of Finance, ZoLa",
       "verified": true
     },
     {
       "label": "Residential area",
       "value": "4,320 SF",
-      "source": "Department of Finance. The city's PLUTO dataset lists 3,456 SF.",
+      "source": "Department of Finance",
       "verified": true
     },
     {
       "label": "Lot",
       "value": "1,850 SF · 18.5 × 100 ft",
-      "source": "Department of Finance",
+      "source": "Department of Finance, ZoLa",
       "verified": true
     },
     {
       "label": "Building size",
       "value": "18 × 48 ft",
-      "source": "Department of Finance. Brick, attached on two sides.",
+      "source": "Department of Finance, ZoLa. Brick, attached on two sides.",
       "verified": true
     },
     {
       "label": "Residential units",
       "value": "2 · no commercial units",
-      "source": "Department of Finance",
+      "source": "Department of Finance, ZoLa",
       "verified": true
     },
     {
@@ -92,13 +92,13 @@
     {
       "label": "Stories",
       "value": "4",
-      "source": "Department of Finance. The historical plans show a cellar and five levels, the fifth a rooftop room. Verify.",
+      "source": "Department of Finance, ZoLa. The historical plans show a cellar and five levels, the fifth a rooftop room. Verify.",
       "verified": true
     },
     {
       "label": "Built",
       "value": "c. 1889–90",
-      "source": "Landmarks Preservation Commission report for the row. PLUTO lists 1890; Finance lists 1920.",
+      "source": "Landmarks Preservation Commission report for the row. ZoLa lists 1890, altered 1986. Finance lists 1920.",
       "verified": true
     },
     {
@@ -115,7 +115,7 @@
     {
       "label": "Building class",
       "value": "B1 · two-family, brick",
-      "source": "Department of Finance, PLUTO",
+      "source": "Department of Finance, ZoLa",
       "verified": true
     },
     {
@@ -127,13 +127,25 @@
     {
       "label": "Zoning",
       "value": "R7A · C1-4 overlay",
-      "source": "Department of Finance lists R7A. PLUTO shows a C1-4 commercial overlay. Confirm on ZoLa.",
+      "source": "ZoLa, zoning map 6a. Finance lists R7A.",
+      "verified": true
+    },
+    {
+      "label": "Floor area ratio",
+      "value": "2.34 built · 4.0 allowed",
+      "source": "ZoLa, residential. Any added floor area needs zoning, Landmarks and architect review.",
+      "verified": true
+    },
+    {
+      "label": "Community district",
+      "value": "Manhattan 9",
+      "source": "ZoLa",
       "verified": true
     },
     {
       "label": "Historic district",
       "value": "Hamilton Heights / Sugar Hill",
-      "source": "Landmarks Preservation Commission, designated June 27, 2000",
+      "source": "Landmarks Preservation Commission, designated June 27, 2000. Shown on ZoLa.",
       "verified": true
     },
     {

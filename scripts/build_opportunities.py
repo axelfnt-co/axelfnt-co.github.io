@@ -176,7 +176,7 @@ def build_page(d, icons, header, tail):
     rows = []
     for r in d["numbers"]:
         v = f'<span class="op-n{" op-n-big" if r.get("big") else ""}">{e(r["value"])}</span>'
-        src = f'<span class="op-src">{"<b>Verified</b> · " if r.get("verified") else ""}{e(r["source"])}</span>'
+        src = f'<span class="op-src">{"<b>Verified</b> · " if r.get("verified") else ""}{e(r["source"])}</span>' if r.get("source") else ""
         rows.append(f'<tr><th scope="row">{e(r["label"])}</th><td>{v}{src}</td></tr>')
     out.append('<h2 id="numbers">The numbers.</h2>')
     out.append('<table class="op-spec">' + "".join(rows) + '</table>')
