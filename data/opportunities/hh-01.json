@@ -271,14 +271,14 @@
   "conditions_intro": "What city records showed on December 13, 2026, plus what the seller's side reported. A permit being issued doesn't mean a violation is cleared. Not legal or engineering advice.",
   "conditions": [
     {
-      "issue": "DOB violations",
+      "issue": "DOB Violations",
       "status": "3 active. Issued February 2022 and May 2023. All describe the front façade in disrepair.",
       "state": "Open",
       "impact": "Lenders and attorneys will ask how and when these get cleared.",
       "next": "Ask who clears them and when."
     },
     {
-      "issue": "Stop-work order",
+      "issue": "Stop-Work Order",
       "status": "DOB complaint records show a partial stop-work order on July 1, 2026, tied to a sidewalk shed or scaffold complaint. Whether it has been lifted is not confirmed.",
       "state": "Unconfirmed",
       "impact": "Can limit work and financing until it's lifted.",
@@ -292,28 +292,28 @@
       "next": "Agree in writing who pays, and get a payoff before closing."
     },
     {
-      "issue": "Façade repairs",
+      "issue": "Façade Repairs",
       "status": "DOB job M00712461, front and rear façade repairs. Permit renewed June 18, 2026, good until March 4, 2027. Not signed off.",
       "state": "Underway",
       "impact": "Work is permitted, not finished.",
       "next": "Ask for the contractor's schedule and the plan for sign-off."
     },
     {
-      "issue": "Shed, scaffold, fence",
+      "issue": "Shed, Scaffold, Fence",
       "status": "DOB job M00879952. Sidewalk shed permit renewed December 1, 2026, good until March 1, 2027. Scaffold and fence permits good until March 4, 2027.",
       "state": "Underway",
       "impact": "Rental costs and permits continue until the work is done.",
       "next": "Confirm who pays for them until then."
     },
     {
-      "issue": "Landmarks and windows",
+      "issue": "Landmarks and Windows",
       "status": "Exterior work needs Landmarks approval. The seller's side reports replacement windows ordered, expected January 2027, under an open Landmarks permit. I haven't confirmed this independently.",
       "state": "Reported",
       "impact": "Timing and who installs them affect cost and closing.",
       "next": "Ask for the permit number and the window order."
     },
     {
-      "issue": "HPD records",
+      "issue": "HPD Records",
       "status": "3 open: a registration notice (November 24, 2026) and two mold violations from 2019 in unit 1, one Class B and one Class C.",
       "state": "Open",
       "impact": "Smaller items, but they still need clearing.",
@@ -327,14 +327,14 @@
       "next": "Plan on cash or private capital unless your lender confirms otherwise."
     },
     {
-      "issue": "Vacant delivery",
+      "issue": "Vacant Delivery",
       "status": "Offering materials say the house is fully vacant.",
       "state": "Reported",
       "impact": "Occupancy changes the deal.",
       "next": "Confirm on the walkthrough and in the contract."
     },
     {
-      "issue": "Other records",
+      "issue": "Other Records",
       "status": "A December 2, 2026 third-party report counted 11 open city records and $32,200 in penalties. My check of DOB, ECB and HPD records found 7 open items and $10,000 in open penalties. I haven't resolved the difference.",
       "state": "Unconfirmed",
       "impact": "Penalties are not automatically the buyer's.",
@@ -354,7 +354,7 @@
     {
       "name": "Transaction Requirements",
       "state": "On request",
-      "note": "As confirmed by ownership."
+      "note": "As confirmed by the seller."
     },
     {
       "name": "Floor Plans",
@@ -362,7 +362,7 @@
       "href": "#plans"
     },
     {
-      "name": "Violation Summary",
+      "name": "Violation(s) Summary",
       "state": "On this page",
       "href": "#conditions"
     },
@@ -394,7 +394,7 @@
     }
   ],
   "ids": "Block 2053 · Lot 70 · BIN 1061143",
-  "terms_intro": "Terms set by ownership. They can change, so confirm them with me.",
+  "terms_intro": "Terms set by the seller. They can change, so confirm them with me.",
   "terms": [
     [
       "Offer deadline",
@@ -406,7 +406,7 @@
     ],
     [
       "Offers",
-      "Non-contingent offers preferred. Ownership decides."
+      "Non-contingent offers preferred. The seller decides."
     ],
     [
       "Registration",
@@ -422,8 +422,8 @@
     ]
   ],
   "terms_after": [
-    "The asking price is where ownership starts. Your offer sets out your price and terms. Nothing is binding until a contract is signed by both sides.",
-    "I can't promise that ownership will accept an offer or a closing date. Broker compensation is discussed and put in writing directly, not on this page."
+    "The asking price is where the seller starts. Your offer sets out your price and terms. Nothing is binding until a contract is signed by both sides.",
+    "I can't promise that the seller will accept an offer or a closing date. Broker compensation is discussed and put in writing directly, not on this page."
   ],
   "faq": [
     [
@@ -452,15 +452,15 @@
     ],
     [
       "Who clears the existing violations?",
-      "Not decided here. That's between ownership and the buyer, in the contract."
+      "Not decided here. That's between the seller and the buyer, in the contract."
     ],
     [
-      "Are cooperating brokers welcome?",
-      "Yes, with registration and a written arrangement. <a href=\"#next\">Register your buyer</a>."
+      "Are you offering buyer's broker compensation?",
+      "Yes. The seller is offering 2% to the buyer's broker."
     ],
     [
       "Can I offer before seeing it?",
-      "Yes. Ownership decides how to respond. <a href=\"#next\">Submit an offer</a>."
+      "Yes. The seller decides how to respond. <a href=\"#next\">Submit an offer</a>."
     ]
   ],
   "closing_line": "Offers are due Monday, December 21. If the numbers work for you or your client, send me your information and we'll set up the next step.",

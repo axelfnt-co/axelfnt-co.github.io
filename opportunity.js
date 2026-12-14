@@ -113,7 +113,7 @@
       var setLabel = box.querySelector('[data-set="' + set + '"]').textContent;
       var floorLabel = box.querySelector('[data-floor="' + floor + '"]').textContent;
       pimg.removeAttribute('width'); pimg.removeAttribute('height');
-      pimg.src = base + set + '-' + floor + '.png';
+      pimg.src = base + set + '-' + floor + '.png' + (box.getAttribute('data-v') ? '?v=' + box.getAttribute('data-v') : '');
       pimg.alt = setLabel + ', ' + (floor === 'all' ? 'all floors' : floorLabel.toLowerCase() + ' floor');
       box.querySelectorAll('[data-note]').forEach(function (n) { n.hidden = n.getAttribute('data-note') !== set; });
     }

@@ -246,10 +246,10 @@ def build_page(d, icons, header, tail):
     notes = "".join(f'<p class="op-plan-note" data-note="{s["key"]}"{"" if i == 0 else " hidden"}>{e(s["note"])}</p>' for i, s in enumerate(P["sets"]))
     first = P["sets"][0]["key"]
     out.append('<h2 id="plans">Floor plans.</h2>')
-    out.append(f'''<div class="op-wide op-plans" data-base="{prefix}assets/opportunities/{d["id"]}/plan-">
+    out.append(f'''<div class="op-wide op-plans" data-base="{prefix}assets/opportunities/{d["id"]}/plan-" data-v="{ver("assets/opportunities/" + d["id"] + "/plan-historical-fourth.png")}">
 <div class="op-tabs" role="tablist" aria-label="Layout">{sets}</div>
 <div class="op-floors" aria-label="Floor">{floors}</div>
-<figure class="op-plan"><button class="op-zoom" type="button" data-plan aria-label="Open the plan full screen"><img src="{prefix}assets/opportunities/{d["id"]}/plan-{first}-all.png" alt="{e(P["sets"][0]["label"])}, all floors" width="2270" height="1742" decoding="async"></button></figure>
+<figure class="op-plan"><button class="op-zoom" type="button" data-plan aria-label="Open the plan full screen"><img src="{prefix}assets/opportunities/{d["id"]}/plan-{first}-all.png?v={ver("assets/opportunities/" + d["id"] + "/plan-" + first + "-all.png")}" alt="{e(P["sets"][0]["label"])}, all floors" width="2270" height="1742" decoding="async"></button></figure>
 {notes}
 </div>''')
     out.append(f'<p class="op-small">{e(P["disclaimer"])} Tap a plan to open it full screen and zoom.</p>')
@@ -318,7 +318,7 @@ def build_page(d, icons, header, tail):
 <section class="op-path"><h3>I am a buyer.</h3><p>For buyers, investors, operators and people who plan to live there.</p>
 <ul class="op-acts"><li>{a_mail(d, "walk", "Request a walkthrough")}</li><li>{a_mail(d, "offer", "Submit an offer")}</li><li>{a_mail(d, "info", "Ask for more information")}</li></ul></section>
 <section class="op-path"><h3>I represent a buyer.</h3><p>For licensed agents, brokers and other authorized representatives.</p>
-<ul class="op-acts"><li>{a_mail(d, "register", "Register my buyer")}</li><li>{a_mail(d, "rep_walk", "Request a walkthrough")}</li><li>{a_mail(d, "rep_offer", "Submit my client's offer")}</li><li>{a_mail(d, "coop", "Ask about broker&#x27;s compensation")}</li></ul>
+<ul class="op-acts"><li>{a_mail(d, "rep_walk", "Request a walkthrough")}</li><li>{a_mail(d, "rep_offer", "Submit my client's offer")}</li><li>{a_mail(d, "coop", "Ask about broker&#x27;s compensation")}</li></ul>
 <p class="op-small">Your representation of your buyer is respected and documented through the proper brokerage steps.</p></section>
 </div>''')
     else:
