@@ -155,7 +155,7 @@ def build_page(d, icons, header, tail):
     else:
         ctas = f'<p class="op-quiet">This property is {label.lower()}. It is no longer taking walkthroughs or offers.</p>'
     out.append(f'''<section class="hero op-hero">
-  <p class="label"><span class="acc">00</span> <span class="sep" aria-hidden="true"></span> <span data-t="Opportunity {d["number"]}">Opportunity {d["number"]}</span> <span class="sep" aria-hidden="true"></span> <span data-t="{d["market"]}">{d["market"]}</span></p>
+  <p class="label"><span class="acc">00</span> <span class="sep" aria-hidden="true"></span> <span data-t="{d["market"]}">{d["market"]}</span></p>
   <div class="op-hero-body">
     <h1>{e(d["title"])}<span class="two">{e(d["title_two"])}</span></h1>
     <p class="op-where">{e(where)}</p>
