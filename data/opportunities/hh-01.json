@@ -92,36 +92,6 @@
   "gallery_note": "Interior photos come from old marketing files. Check the current condition on a walkthrough.",
   "gallery": [
     {
-      "name": "living",
-      "w": 2674,
-      "h": 1504,
-      "widths": [
-        1000,
-        1600,
-        2200
-      ],
-      "span": "H",
-      "label": "Ground floor",
-      "caption": "Living room",
-      "alt": "Ground-floor living room with tall windows, high ceilings and hardwood floors.",
-      "identifying": false
-    },
-    {
-      "name": "kitchen-dining",
-      "w": 2496,
-      "h": 1664,
-      "widths": [
-        1000,
-        1600,
-        2200
-      ],
-      "span": "H",
-      "label": "Ground floor",
-      "caption": "Kitchen and dining",
-      "alt": "Ground-floor kitchen and dining area.",
-      "identifying": false
-    },
-    {
       "name": "bedroom-fireplace",
       "w": 2336,
       "h": 1752,
@@ -134,36 +104,6 @@
       "label": "Bedroom",
       "caption": "Fireplace",
       "alt": "Bedroom with a decorative fireplace mantel.",
-      "identifying": false
-    },
-    {
-      "name": "bedroom-closet-doors",
-      "w": 2336,
-      "h": 1752,
-      "widths": [
-        1000,
-        1600,
-        2200
-      ],
-      "span": "H",
-      "label": "Bedroom",
-      "caption": "Fireplace and closet doors",
-      "alt": "Bedroom with a carved mantel, hardwood floors and double doors to a walk-in closet.",
-      "identifying": false
-    },
-    {
-      "name": "bedroom-walkin",
-      "w": 2336,
-      "h": 1752,
-      "widths": [
-        1000,
-        1600,
-        2200
-      ],
-      "span": "H",
-      "label": "Bedroom",
-      "caption": "Walk-in closet doors",
-      "alt": "Bedroom with sliding doors open to a fitted walk-in closet.",
       "identifying": false
     },
     {
@@ -182,9 +122,9 @@
       "identifying": false
     },
     {
-      "name": "bedroom-windows",
-      "w": 2336,
-      "h": 1752,
+      "name": "room-two-windows",
+      "w": 2000,
+      "h": 1500,
       "widths": [
         1000,
         1600,
@@ -193,7 +133,7 @@
       "span": "H",
       "label": "Bedroom",
       "caption": "Two windows",
-      "alt": "Long bedroom with two tall windows and original baseboards.",
+      "alt": "Bedroom with two tall windows, crown molding, a ceiling medallion light and polished hardwood floors.",
       "identifying": false
     },
     {
@@ -239,21 +179,6 @@
       "label": "Upper unit",
       "caption": "Kitchen",
       "alt": "Upper-unit kitchen with an island, white cabinets and a skylight above.",
-      "identifying": false
-    },
-    {
-      "name": "roof-deck-staged",
-      "w": 2336,
-      "h": 1752,
-      "widths": [
-        1000,
-        1600,
-        2200
-      ],
-      "span": "H",
-      "label": "Roof deck",
-      "caption": "Staged photo",
-      "alt": "Roof deck with wood tiles and lattice screens, in a staged photo.",
       "identifying": false
     }
   ],
@@ -417,10 +342,6 @@
     }
   ],
   "documents": [
-    {
-      "name": "Buyer Broker's Compensation",
-      "state": "On request"
-    },
     {
       "name": "Property Tax Bill",
       "state": "On request"

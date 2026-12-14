@@ -109,8 +109,8 @@ def mailto(d, key, src_note=True):
                  f"Hi Axel,\n\nI would like to submit my client's offer for {n}.\n\nMy name and brokerage:\nBuyer or purchasing entity:\nPurchase price:\nFunding method:\nProposed contract deposit:\nProposed closing timeline:\nContingencies, if any:\nAdditional terms or conditions:\nBuyer's attorney, if available:\nPhone number:\n\nPlease confirm receipt and provide instructions for submitting supporting documentation securely.\n\nThank you."),
         "info": (f"{tag} Additional Information Request",
                  "Hi Axel,\n\nI've reviewed the property information and would like to clarify the following before moving forward:\n\nQuestion or document requested:\n\nMy name:\nBuyer / Broker / Representative:\nPhone number:\n\nThank you."),
-        "coop": (f"{tag} Brokerage Cooperation",
-                 f"Hi Axel,\n\nI'm interested in discussing cooperation on {n}.\n\nName:\nBrokerage:\nLicense type:\nBuyer profile:\nPhone number:\n\nPlease share the registration process and applicable brokerage terms.\n\nThank you."),
+        "coop": (f"{tag} Broker's Compensation Request",
+                 f"Hi Axel,\n\nI represent a buyer for {n} and would like to confirm the buyer broker's compensation.\n\nName:\nBrokerage:\nLicense type:\nBuyer profile:\nPhone number:\n\nPlease share the compensation terms and the registration process.\n\nThank you."),
     }[key]
     return f'mailto:{d["inbox"]}?subject={quote(t[0])}&body={quote(t[1])}'
 
@@ -318,7 +318,7 @@ def build_page(d, icons, header, tail):
 <section class="op-path"><h3>I am a buyer.</h3><p>For buyers, investors, operators and people who plan to live there.</p>
 <ul class="op-acts"><li>{a_mail(d, "walk", "Request a walkthrough")}</li><li>{a_mail(d, "offer", "Submit an offer")}</li><li>{a_mail(d, "info", "Ask for more information")}</li></ul></section>
 <section class="op-path"><h3>I represent a buyer.</h3><p>For licensed agents, brokers and other authorized representatives.</p>
-<ul class="op-acts"><li>{a_mail(d, "register", "Register my buyer")}</li><li>{a_mail(d, "rep_walk", "Request a walkthrough")}</li><li>{a_mail(d, "rep_offer", "Submit my client's offer")}</li><li>{a_mail(d, "coop", "Discuss brokerage cooperation")}</li></ul>
+<ul class="op-acts"><li>{a_mail(d, "register", "Register my buyer")}</li><li>{a_mail(d, "rep_walk", "Request a walkthrough")}</li><li>{a_mail(d, "rep_offer", "Submit my client's offer")}</li><li>{a_mail(d, "coop", "Ask about broker&#x27;s compensation")}</li></ul>
 <p class="op-small">Your representation of your buyer is respected and documented through the proper brokerage steps.</p></section>
 </div>''')
     else:
