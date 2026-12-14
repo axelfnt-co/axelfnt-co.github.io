@@ -387,7 +387,7 @@
       "href": "#plans"
     },
     {
-      "name": "Violation(s) Summary",
+      "name": "Violation(s) and Permits Summary",
       "state": "On this page",
       "href": "#conditions"
     },
@@ -856,5 +856,58 @@
       "Reported"
     ]
   ],
-  "facade_note": "Source: NYC Department of Buildings and OATH/ECB records, checked December 13, 2026. The records don't say what caused the damage. Ask for the contractor's scope and schedule."
+  "facade_note": "Source: NYC Department of Buildings and OATH/ECB records, checked December 13, 2026. The records don't say what caused the damage. Ask for the contractor's scope and schedule.",
+  "permits_head": "DOB permits on record",
+  "permits": [
+    {
+      "work": "Façade repairs",
+      "job": "M00712461 · Structural",
+      "state": "Underway",
+      "covers": "Repairs to the front and rear façades, as per filed plans. Estimated cost $200,000.",
+      "dates": "Filed May 13, 2022. First issued June 2, 2023. Last renewed June 18, 2026. Good until March 4, 2027. Not signed off.",
+      "next": "Ask for the contractor's scope, schedule and sign-off plan."
+    },
+    {
+      "work": "Sidewalk shed",
+      "job": "M00879952 · I1",
+      "state": "Underway",
+      "covers": "Heavy-duty sidewalk shed. Estimated cost $2,500.",
+      "dates": "Filed June 10, 2023. Last renewed December 1, 2026. Good until March 1, 2027.",
+      "next": "This shed was cited in July 2026 as not to code. Confirm it was fixed."
+    },
+    {
+      "work": "Scaffold",
+      "job": "M00879952 · S1",
+      "state": "Underway",
+      "covers": "Medium-duty pipe scaffold over the shed. Estimated cost $5,000.",
+      "dates": "Filed June 9, 2023. Last renewed June 18, 2026. Good until March 4, 2027.",
+      "next": "Confirm who pays the rental until it comes down."
+    },
+    {
+      "work": "Construction fence",
+      "job": "M00879952 · S2",
+      "state": "Underway",
+      "covers": "Temporary plywood fence. Estimated cost $3,500.",
+      "dates": "Filed August 16, 2023. Last renewed June 18, 2026. Good until March 4, 2027.",
+      "next": "Comes down with the shed and scaffold."
+    },
+    {
+      "work": "Earlier sidewalk shed",
+      "job": "M00726226 · I1",
+      "state": "Unconfirmed",
+      "covers": "Heavy-duty sidewalk shed. Estimated cost $9,000.",
+      "dates": "Filed April 27, 2022. Last renewed June 13, 2023. No sign-off shown.",
+      "next": "Confirm it was closed when the 2023 shed job started."
+    },
+    {
+      "work": "Older filings",
+      "job": "DOB BIS",
+      "state": "Unconfirmed",
+      "covers": "Alteration jobs from 1999 and 2000 (102219500), plumbing and equipment work from 2013 (121562068), and equipment filings from 2016 and 2017 (140582885, 140590698).",
+      "dates": "Shown as issued. No sign-off shown in the records I checked.",
+      "next": "Check sign-off in DOB BIS. Old open jobs can hold up a closing."
+    }
+  ],
+  "permits_note": "Source: NYC Department of Buildings permit records (DOB NOW and BIS), checked on Hercules on December 14, 2026. Costs are the estimates filed with each permit, not quotes. A permit being issued doesn't mean the work is done.",
+  "permits_tag": "DOB NOW and BIS"
 }

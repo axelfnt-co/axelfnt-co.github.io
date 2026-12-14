@@ -286,6 +286,17 @@ def build_page(d, icons, header, tail):
         for c in d["conditions"])
     out.append('<div class="op-wide"><table class="op-cond"><thead><tr><th scope="col">Issue</th><th scope="col">Current status</th><th scope="col">What it means</th><th scope="col">Next step</th></tr></thead><tbody>' + crow + '</tbody></table></div>')
 
+    # open DOB permits: one row per job, same table style as the conditions
+    if d.get("permits"):
+        prow = "".join(
+            f'<tr><th scope="row">{e(r["work"])}<span class="op-src">{e(r["job"])}</span><span class="op-state op-state-{r["state"].lower()}">{e(r["state"])}</span></th>'
+            f'<td data-k="What it covers">{e(r["covers"])}</td><td data-k="Dates">{e(r["dates"])}</td><td data-k="Next step">{e(r["next"])}</td></tr>'
+            for r in d["permits"])
+        out.append(f'<p class="op-wide op-strip-head"><span>{e(d.get("permits_head", "DOB permits"))}</span><span>{e(d.get("permits_tag", ""))}</span></p>')
+        out.append('<div class="op-wide"><table class="op-cond"><thead><tr><th scope="col">Permit</th><th scope="col">What it covers</th><th scope="col">Dates</th><th scope="col">Next step</th></tr></thead><tbody>' + prow + '</tbody></table></div>')
+        if d.get("permits_note"):
+            out.append(f'<p class="op-small">{e(d["permits_note"])}</p>')
+
     # façade history: what happened, in plain words, with dated records
     if d.get("facade_timeline"):
         out.append('<h2 id="facade">What happened to the façade.</h2>')
