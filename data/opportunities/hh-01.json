@@ -72,10 +72,6 @@
       "value": "R7A · C1-4 overlay"
     },
     {
-      "label": "Floor area ratio",
-      "value": "2.34 built · 4.0 allowed"
-    },
-    {
       "label": "Built",
       "value": "c. 1890 · altered 1986"
     },
@@ -90,7 +86,7 @@
     },
     {
       "label": "Footprint",
-      "value": "18 × 48 ft · 3,456 SF residential",
+      "value": "18 × 48 ft",
       "wide": true
     },
     {
