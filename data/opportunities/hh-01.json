@@ -90,23 +90,20 @@
     },
     {
       "label": "Footprint",
-      "value": "18 × 48 ft · 3,456 SF residential"
-    },
-    {
-      "label": "Assessed value",
-      "value": "$175,320 · FY 2027"
+      "value": "18 × 48 ft · 3,456 SF residential",
+      "wide": true
     },
     {
       "label": "Mortgages",
       "value": "None open on record"
     },
     {
-      "label": "Flood zone",
-      "value": "Not in a mapped flood zone"
+      "label": "Last transfer",
+      "value": "April 20, 2015"
     },
     {
-      "label": "Last transfer",
-      "value": "April 20, 2015 · $0 · no priced sale since",
+      "label": "Flood zone",
+      "value": "Not in a mapped flood zone",
       "wide": true
     }
   ],
@@ -342,7 +339,7 @@
     },
     {
       "issue": "Title and Debt",
-      "status": "No open mortgage on record. The last recorded transfer was April 20, 2015, for $0, from one company to another. No priced sale on record since. Not on the city's tax lien sale list.",
+      "status": "No open mortgage on record. The last recorded transfer was April 20, 2015, from one company to another. No priced sale on record since. Not on the city's tax lien sale list.",
       "state": "Checked",
       "impact": "No recorded loan to pay off makes a cash closing simpler.",
       "next": "Order a title report before contract."
@@ -783,7 +780,7 @@
     }
   ],
   "building_sf": 4320,
-  "numbers_note": "Building, lot, zoning, class, assessment, flood zone and recorded mortgages come from NYC Finance, City Planning and ACRIS records, checked on Hercules on December 14, 2026. The year built comes from the Landmarks Preservation Commission. Bedrooms, taxes, vacancy and free-market status come from the seller, so confirm them before contract. City data estimates the 2027 tax at about $8,382 before abatements.",
+  "numbers_note": "Building, lot, zoning, class, flood zone and recorded mortgages come from NYC Finance, City Planning and ACRIS records, checked on Hercules on December 14, 2026. The year built comes from the Landmarks Preservation Commission. Bedrooms, taxes, vacancy and free-market status come from the seller, so confirm them before contract. City data estimates the 2027 tax at about $8,382 before abatements.",
   "deadline": "2026-12-31",
   "deadline_label": "Thursday, December 31, 2026",
   "deadline_short": "Thursday, December 31",
