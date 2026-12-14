@@ -418,35 +418,35 @@
   ],
   "documents": [
     {
-      "name": "Buyer broker's compensation",
+      "name": "Buyer Broker's Compensation",
       "state": "On request"
     },
     {
-      "name": "Property tax bill",
+      "name": "Property Tax Bill",
       "state": "On request"
     },
     {
-      "name": "Remediation updates",
+      "name": "Remediation Updates",
       "state": "On request",
       "note": "Façade, windows and permits."
     },
     {
-      "name": "Transaction requirements",
+      "name": "Transaction Requirements",
       "state": "On request",
       "note": "As confirmed by ownership."
     },
     {
-      "name": "Floor plans",
+      "name": "Floor Plans",
       "state": "On this page",
       "href": "#plans"
     },
     {
-      "name": "Violation summary",
+      "name": "Violation Summary",
       "state": "On this page",
       "href": "#conditions"
     },
     {
-      "name": "City records",
+      "name": "City Records",
       "state": "Public",
       "links": [
         [
