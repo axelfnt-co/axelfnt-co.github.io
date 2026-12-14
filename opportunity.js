@@ -38,7 +38,7 @@
     var days = Math.round((due - today) / 864e5), n = dl.querySelector('.op-deadline-n');
     if (days > 1) n.textContent = days + ' days left';
     else if (days === 1) n.textContent = 'Tomorrow';
-    else if (days === 0) n.textContent = 'Today';
+    else if (days === 0 && nyNow.getHours() < 12) n.textContent = 'Today, by noon';
     else { dl.classList.add('is-past'); dl.querySelector('.op-deadline-k').textContent = 'Offer deadline passed'; n.textContent = 'Email me for the current status'; }
   }
 

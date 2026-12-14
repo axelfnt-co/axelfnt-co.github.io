@@ -398,7 +398,7 @@
   "terms": [
     [
       "Offer deadline",
-      "Monday, December 21, 2026."
+      "Thursday, December 31, 2026, at 12:00 PM ET."
     ],
     [
       "Buyers",
@@ -428,7 +428,7 @@
   "faq": [
     [
       "When are offers due?",
-      "Monday, December 21, 2026. Offers can come in before then. <a href=\"#next\">Submit an offer</a>."
+      "Thursday, December 31, 2026, at 12:00 PM ET. Offers can come in before then. <a href=\"#next\">Submit an offer</a>."
     ],
     [
       "What happened to the façade?",
@@ -463,7 +463,7 @@
       "Yes. The seller decides how to respond. <a href=\"#next\">Submit an offer</a>."
     ]
   ],
-  "closing_line": "Offers are due Monday, December 21. If the numbers work for you or your client, send me your information and we'll set up the next step.",
+  "closing_line": "Offers are due Thursday, December 31 at 12:00 PM ET. If the numbers work for you or your client, send me your information and we'll set up the next step.",
   "legal": "Information comes from the sources shown and is believed reliable, but it is not guaranteed. Measurements, legal use, conditions and timelines must be verified independently. Offered subject to errors, omissions, change of price or terms, prior sale or withdrawal without notice. Equal Housing Opportunity.",
   "comps": {
     "source": "MarketProof sales data, December 2026. Prices as reported, rounded. I haven't inspected these houses.",
@@ -752,9 +752,10 @@
   ],
   "building_sf": 4320,
   "numbers_note": "Building, lot, zoning and class come from the Department of Finance and ZoLa. The year built comes from the Landmarks Preservation Commission. Bedrooms, taxes, vacancy and free-market status come from the seller, so confirm them before contract.",
-  "deadline": "2026-12-21",
-  "deadline_label": "Monday, December 21, 2026",
-  "deadline_short": "Monday, December 21",
+  "deadline": "2026-12-31",
+  "deadline_label": "Thursday, December 31, 2026",
+  "deadline_short": "Thursday, December 31",
+  "deadline_time": "12:00 PM ET",
   "brokerage": {
     "name": "HomeX Realty",
     "address": "90-02 Rockaway Blvd, Ozone Park, NY 11416",
@@ -772,7 +773,7 @@
     ],
     [
       "Offer",
-      "Send your offer by Monday, December 21."
+      "Send your offer by 12:00 PM ET on Thursday, December 31."
     ]
   ],
   "facade_intro": [

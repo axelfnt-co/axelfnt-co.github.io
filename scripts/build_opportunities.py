@@ -147,7 +147,7 @@ def build_page(d, icons, header, tail):
     ctas = ""
     if open_:
         dl = (f'<p class="op-deadline" data-deadline="{d["deadline"]}"><span class="op-deadline-k">Offers due</span> '
-              f'<span class="op-deadline-v">{e(d["deadline_short"])}</span> <span class="op-deadline-n" aria-live="polite"></span></p>') if d.get("deadline") else ""
+              f'<span class="op-deadline-v">{e(d["deadline_short"])}{(' <span class="op-deadline-t">' + e(d["deadline_time"]) + '</span>') if d.get("deadline_time") else ""}</span> <span class="op-deadline-n" aria-live="polite"></span></p>') if d.get("deadline") else ""
         steps = ('<ol class="op-steps">' + "".join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in d["steps"]) + '</ol>') if d.get("steps") else ""
         ctas = dl + (f'<p class="op-actions">{a_mail(d, "walk", "Request a walkthrough", "btn", "hero-walk")}'
                 f'{a_mail(d, "offer", "Submit an offer", "cta", "hero-offer")}</p>'
