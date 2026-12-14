@@ -17,6 +17,18 @@
 .op-status { vertical-align: middle; }
 .op-status-in_contract, .op-status-sold, .op-status-withdrawn { background: var(--mute) !important; }
 
+.op-deadline { margin: 22px 0 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; padding: 12px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); max-width: 520px; }
+.op-deadline-k { font: 700 11px/16px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
+.op-deadline-v { font: 400 24px/1 var(--display); text-transform: uppercase; color: var(--ink); letter-spacing: .01em; }
+.op-deadline-n { font: 700 11px/16px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.op-deadline.is-past .op-deadline-v { color: var(--mute); text-decoration: line-through; }
+.op-steps { list-style: none; counter-reset: s; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 20px; max-width: 760px; }
+.op-steps li { counter-increment: s; padding-top: 12px; border-top: 2px solid var(--line); }
+.op-steps b { display: block; font: 700 11px/16px var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink); }
+.op-steps b::before { content: "0" counter(s) "  "; color: var(--accent); white-space: pre; }
+.op-steps span { display: block; margin-top: 6px; color: var(--mute); font-size: 13px; line-height: 19px; }
+.op-legal a { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); }
+
 /* Wide blocks: photos, plans, the conditions table */
 #content.op .op-wide { width: min(calc(100% + 164px), calc(100vw - var(--label-col) - 2 * var(--pad) - 16px)); max-width: none; }
 #content.op figure { margin: 0; }
@@ -178,6 +190,8 @@
 }
 @media (max-width: 640px) {
   .op-hero h1 { font-size: 52px; }
+  .op-steps { grid-template-columns: 1fr; gap: 14px; }
+  .op-deadline-v { font-size: 20px; }
   .op-grid { grid-template-columns: 1fr 1fr; }
   .op-fact { padding-right: 12px; }
   .op-fact dd { font-size: 19px; }

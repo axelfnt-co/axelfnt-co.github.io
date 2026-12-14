@@ -20,7 +20,7 @@
     "Two-family",
     "1,850 SF lot"
   ],
-  "hero_note": "Private showings by appointment. Proof of funds before a showing is confirmed, following the seller's showing rules.",
+  "hero_note": "Private showings by appointment. Proof of funds is needed before a showing is confirmed.",
   "index_blurb": "A two-family brick townhouse in the Hamilton Heights / Sugar Hill Historic District. Façade work underway.",
   "hero_image": {
     "name": "exterior",
@@ -81,7 +81,7 @@
     },
     {
       "label": "Delivery",
-      "value": "Vacant, per the seller"
+      "value": "Vacant · free market"
     },
     {
       "label": "Landmark",
@@ -473,8 +473,12 @@
     }
   ],
   "ids": "Block 2053 · Lot 70 · BIN 1061143",
-  "terms_intro": "These were the terms in the earlier campaign. I'm confirming them with ownership, and they can change.",
+  "terms_intro": "Terms set by ownership. They can change, so confirm them with me.",
   "terms": [
+    [
+      "Offer deadline",
+      "Monday, December 21, 2026."
+    ],
     [
       "Buyers",
       "Cash or qualified private capital."
@@ -502,8 +506,12 @@
   ],
   "faq": [
     [
+      "When are offers due?",
+      "Monday, December 21, 2026. Offers can come in before then. <a href=\"#next\">Submit an offer</a>."
+    ],
+    [
       "Is the property available?",
-      "Ownership reported it available as of December 2026. Email me to confirm before you spend time on it."
+      "Yes, as of December 2026. Email me to confirm before you spend time on it."
     ],
     [
       "Will it be delivered vacant?",
@@ -530,7 +538,7 @@
       "Yes. Ownership decides how to respond. <a href=\"#next\">Submit an offer</a>."
     ]
   ],
-  "closing_line": "If the numbers and the opportunity make sense for you or your client, send me your information and we'll set up the next step.",
+  "closing_line": "Offers are due Monday, December 21. If the numbers work for you or your client, send me your information and we'll set up the next step.",
   "legal": "Information comes from the sources shown and is believed reliable, but it is not guaranteed. Measurements, legal use, conditions and timelines must be verified independently. Offered subject to errors, omissions, change of price or terms, prior sale or withdrawal without notice. Equal Housing Opportunity.",
   "comps": {
     "source": "MarketProof sales data, December 2026. Prices as reported, rounded. I haven't inspected these houses.",
@@ -818,5 +826,28 @@
     }
   ],
   "building_sf": 4320,
-  "numbers_note": "Building, lot, zoning and class come from the Department of Finance and ZoLa. The year built comes from the Landmarks Preservation Commission. Bedrooms, taxes and vacancy come from the seller's side, so confirm them before contract."
+  "numbers_note": "Building, lot, zoning and class come from the Department of Finance and ZoLa. The year built comes from the Landmarks Preservation Commission. Bedrooms, taxes, vacancy and free-market status come from the seller, so confirm them before contract.",
+  "deadline": "2026-12-21",
+  "deadline_label": "Monday, December 21, 2026",
+  "deadline_short": "Monday, December 21",
+  "brokerage": {
+    "name": "HomeX Realty",
+    "address": "90-02 Rockaway Blvd, Ozone Park, NY 11416",
+    "phone": "718-845-6400",
+    "tel": "+17188456400"
+  },
+  "steps": [
+    [
+      "Register",
+      "Send your name or your buyer's, and how you'll fund it. I'll send a secure link for proof of funds."
+    ],
+    [
+      "See it",
+      "Private walkthrough by appointment, once proof of funds is in."
+    ],
+    [
+      "Offer",
+      "Send your offer by Monday, December 21."
+    ]
+  ]
 }

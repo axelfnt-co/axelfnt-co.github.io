@@ -146,9 +146,12 @@ def build_page(d, icons, header, tail):
     facts = " · ".join(d["facts_line"])
     ctas = ""
     if open_:
-        ctas = (f'<p class="op-actions">{a_mail(d, "walk", "Request a walkthrough", "btn", "hero-walk")}'
+        dl = (f'<p class="op-deadline" data-deadline="{d["deadline"]}"><span class="op-deadline-k">Offers due</span> '
+              f'<span class="op-deadline-v">{e(d["deadline_short"])}</span> <span class="op-deadline-n" aria-live="polite"></span></p>') if d.get("deadline") else ""
+        steps = ('<ol class="op-steps">' + "".join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in d["steps"]) + '</ol>') if d.get("steps") else ""
+        ctas = dl + (f'<p class="op-actions">{a_mail(d, "walk", "Request a walkthrough", "btn", "hero-walk")}'
                 f'{a_mail(d, "offer", "Submit an offer", "cta", "hero-offer")}</p>'
-                f'<p class="op-quiet">{e(d["hero_note"])}</p>')
+                f'<p class="op-quiet">{e(d["hero_note"])}</p>') + steps
     else:
         ctas = f'<p class="op-quiet">This property is {label.lower()}. It is no longer taking walkthroughs or offers.</p>'
     out.append(f'''<section class="hero op-hero">
@@ -334,7 +337,10 @@ def build_page(d, icons, header, tail):
     if open_:
         out.append(f'<p class="op-actions">{a_mail(d, "walk", "Request a walkthrough", "btn", "close-walk")}{a_mail(d, "offer", "Submit an offer", "cta", "close-offer")}</p>'
                    f'<p>{a_mail(d, "info", "Have another question?", "cta", "close-info")}</p>')
-    out.append(f'<p class="op-legal menu-fine">{e(d["legal"])} Updated {e(d["updated"])}.</p>')
+    B = d.get("brokerage")
+    broker = (f'Axel Fuente Morel, Licensed Real Estate Salesperson. Direct: +1 (929) 543-9554. '
+              f'Brokerage: {e(B["name"])}, {e(B["address"])}. Office: <a href="tel:{B["tel"]}">{e(B["phone"])}</a>. ') if B else ""
+    out.append(f'<p class="op-legal menu-fine">{broker}{e(d["legal"])} <a href="https://www.dos.ny.gov/licensing/fairhousing.html" target="_blank" rel="noopener">NYS Fair Housing Notice</a>. Updated {e(d["updated"])}.</p>')
     out.append(f'''<div class="thanks">
 <a class="sig-strong" href="{prefix}">With gratitude,</a><br>
 <a href="{prefix}">Axel Fuente Morel | Real Estate</a><br>

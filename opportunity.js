@@ -28,6 +28,20 @@
     if (h) h.scrollIntoView();
   }
 
+  // ---- Offer deadline: days left, in New York time. After the date, say so plainly.
+  var dl = document.querySelector('.op-deadline');
+  if (dl) {
+    var parts = dl.getAttribute('data-deadline').split('-');
+    var nyNow = new Date(new Date().toLocaleString('en-US', { timeZone: 'America/New_York' }));
+    var today = new Date(nyNow.getFullYear(), nyNow.getMonth(), nyNow.getDate());
+    var due = new Date(+parts[0], +parts[1] - 1, +parts[2]);
+    var days = Math.round((due - today) / 864e5), n = dl.querySelector('.op-deadline-n');
+    if (days > 1) n.textContent = days + ' days left';
+    else if (days === 1) n.textContent = 'Tomorrow';
+    else if (days === 0) n.textContent = 'Today';
+    else { dl.classList.add('is-past'); dl.querySelector('.op-deadline-k').textContent = 'Offer deadline passed'; n.textContent = 'Email me for the current status'; }
+  }
+
   // ---- Click counts (optional). Counts a click on a link, not a sent email or an offer.
   // If a privacy-friendly counter such as Plausible is added to the site later, it picks these up.
   function track(name) {
