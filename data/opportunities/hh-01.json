@@ -52,30 +52,36 @@
       "label": "Price per square foot",
       "value": "≈ $521",
       "big": true,
-      "source": "Asking price ÷ 4,320 SF in city records"
+      "source": "Asking price ÷ 4,320 SF, the building area in Department of Finance records"
     },
     {
       "label": "Building area",
       "value": "4,320 SF",
-      "source": "NYC Department of Finance, PLUTO",
+      "source": "NYC Department of Finance",
       "verified": true
     },
     {
       "label": "Residential area",
-      "value": "3,456 SF",
-      "source": "PLUTO. The difference from the building area is not explained in the record.",
+      "value": "4,320 SF",
+      "source": "Department of Finance. The city's PLUTO dataset lists 3,456 SF.",
       "verified": true
     },
     {
       "label": "Lot",
       "value": "1,850 SF · 18.5 × 100 ft",
-      "source": "PLUTO",
+      "source": "Department of Finance",
+      "verified": true
+    },
+    {
+      "label": "Building size",
+      "value": "18 × 48 ft",
+      "source": "Department of Finance. Brick, attached on two sides.",
       "verified": true
     },
     {
       "label": "Residential units",
-      "value": "2",
-      "source": "Department of Finance, PLUTO",
+      "value": "2 · no commercial units",
+      "source": "Department of Finance",
       "verified": true
     },
     {
@@ -85,8 +91,9 @@
     },
     {
       "label": "Stories",
-      "value": "4 in city records",
-      "source": "Department of Finance. The historical plans show a cellar and five levels, the fifth a rooftop room. Verify."
+      "value": "4",
+      "source": "Department of Finance. The historical plans show a cellar and five levels, the fifth a rooftop room. Verify.",
+      "verified": true
     },
     {
       "label": "Built",
@@ -112,9 +119,15 @@
       "verified": true
     },
     {
+      "label": "Exterior rating",
+      "value": "Average",
+      "source": "Department of Finance assessor's rating. Not an inspection. See the façade violations below.",
+      "verified": true
+    },
+    {
       "label": "Zoning",
       "value": "R7A · C1-4 overlay",
-      "source": "PLUTO. Confirm on ZoLa.",
+      "source": "Department of Finance lists R7A. PLUTO shows a C1-4 commercial overlay. Confirm on ZoLa.",
       "verified": true
     },
     {

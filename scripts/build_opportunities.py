@@ -186,7 +186,7 @@ def build_page(d, icons, header, tail):
     if C:
         import statistics
         sold = C["sold"]; psfs = [c["psf"] for c in sold]
-        ask_psf = round(int(d["price"].replace("$", "").replace(",", "")) / int(d["numbers"][2]["value"].split()[0].replace(",", "")))
+        ask_psf = round(int(d["price"].replace("$", "").replace(",", "")) / int(next(r for r in d["numbers"] if r["label"] == "Building area")["value"].split()[0].replace(",", "")))
         med = int(statistics.median(psfs) + 0.5); near = [c["psf"] for c in sold if c["mi"] <= 0.25]
         near_med = int(statistics.median(near) + 0.5) if near else None
         above = sum(p > ask_psf for p in psfs)
