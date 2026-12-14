@@ -68,14 +68,14 @@
     },
     {
       "label": "Lot",
-      "value": "1,850 SF · 18.5 × 100 ft",
+      "value": "18.5 ft wide · 100 ft deep · 1,850 SF",
       "source": "Department of Finance, ZoLa",
       "verified": true
     },
     {
-      "label": "Building size",
-      "value": "18 × 48 ft",
-      "source": "Department of Finance, ZoLa. Brick, attached on two sides.",
+      "label": "Building footprint",
+      "value": "18 ft wide · 48 ft deep",
+      "source": "Department of Finance, ZoLa. Brick, attached on two sides. The rest of the 100 ft lot is open behind the house.",
       "verified": true
     },
     {
