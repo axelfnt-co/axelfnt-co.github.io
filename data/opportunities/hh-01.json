@@ -84,6 +84,11 @@
       "value": "Vacant · free market"
     },
     {
+      "label": "Landmark",
+      "value": "Hamilton Heights / Sugar Hill Historic District",
+      "wide": true
+    },
+    {
       "label": "Footprint",
       "value": "18 × 48 ft · 3,456 SF residential"
     },
@@ -92,24 +97,16 @@
       "value": "$175,320 · FY 2027"
     },
     {
-      "label": "Unused floor area",
-      "value": "≈ 3,080 SF on paper"
-    },
-    {
       "label": "Mortgages",
       "value": "None open on record"
-    },
-    {
-      "label": "Last transfer",
-      "value": "April 2015 · $0"
     },
     {
       "label": "Flood zone",
       "value": "Not in a mapped flood zone"
     },
     {
-      "label": "Landmark",
-      "value": "Hamilton Heights / Sugar Hill Historic District",
+      "label": "Last transfer",
+      "value": "April 20, 2015 · $0 · no priced sale since",
       "wide": true
     }
   ],
@@ -786,7 +783,7 @@
     }
   ],
   "building_sf": 4320,
-  "numbers_note": "Building, lot, zoning, class, assessment, flood zone and recorded mortgages come from NYC Finance, City Planning and ACRIS records, checked on Hercules on December 14, 2026. The year built comes from the Landmarks Preservation Commission. Bedrooms, taxes, vacancy and free-market status come from the seller, so confirm them before contract. City data estimates the 2027 tax at about $8,382 before abatements. Unused floor area is a zoning number only: building up in a historic district needs Landmarks approval.",
+  "numbers_note": "Building, lot, zoning, class, assessment, flood zone and recorded mortgages come from NYC Finance, City Planning and ACRIS records, checked on Hercules on December 14, 2026. The year built comes from the Landmarks Preservation Commission. Bedrooms, taxes, vacancy and free-market status come from the seller, so confirm them before contract. City data estimates the 2027 tax at about $8,382 before abatements.",
   "deadline": "2026-12-31",
   "deadline_label": "Thursday, December 31, 2026",
   "deadline_short": "Thursday, December 31",
