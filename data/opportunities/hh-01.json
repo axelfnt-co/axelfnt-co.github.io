@@ -102,7 +102,7 @@
       ],
       "span": "H",
       "label": "Bedroom",
-      "caption": "Fireplace",
+      "caption": "",
       "alt": "Bedroom with a decorative fireplace mantel.",
       "identifying": false
     },
@@ -117,7 +117,7 @@
       ],
       "span": "H",
       "label": "Walk-in closet",
-      "caption": "Fitted shelving",
+      "caption": "",
       "alt": "Walk-in closet with built-in shelves, drawers and hanging rods.",
       "identifying": false
     },
@@ -132,7 +132,7 @@
       ],
       "span": "H",
       "label": "Bedroom",
-      "caption": "Two windows",
+      "caption": "",
       "alt": "Bedroom with two tall windows, crown molding, a ceiling medallion light and polished hardwood floors.",
       "identifying": false
     },
@@ -147,7 +147,7 @@
       ],
       "span": "H",
       "label": "Bathroom",
-      "caption": "Clawfoot tub",
+      "caption": "",
       "alt": "Bathroom with a clawfoot tub, vanity and window.",
       "identifying": false
     },
@@ -162,7 +162,7 @@
       ],
       "span": "H",
       "label": "Stair hall",
-      "caption": "Skylight",
+      "caption": "",
       "alt": "Stair hall with a skylight and a wood handrail.",
       "identifying": false
     },
@@ -176,8 +176,8 @@
         2200
       ],
       "span": "H",
-      "label": "Upper unit",
-      "caption": "Kitchen",
+      "label": "Kitchen",
+      "caption": "",
       "alt": "Upper-unit kitchen with an island, white cabinets and a skylight above.",
       "identifying": false
     }

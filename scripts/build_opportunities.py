@@ -230,7 +230,7 @@ def build_page(d, icons, header, tail):
             full = g.get("span") == "F"
             sizes = "(max-width: 1000px) 100vw, 1060px" if full else "(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 520px"
             items.append(f'<figure class="op-photo op-g {"op-g-full" if full else "op-g-half"}">{picture(d, g, sizes, prefix=prefix)}'
-                         f'<figcaption><b>{e(g["label"])}</b> {e(g["caption"])}</figcaption></figure>')
+                         f'<figcaption><b>{e(g["label"])}</b>{(" " + e(g["caption"])) if g.get("caption") else ""}</figcaption></figure>')
         out.append('<div class="op-wide op-gallery">' + "".join(items) + '</div>')
     fac = [g for g in d.get("facades", []) if not (blind and g.get("identifying"))]
     if fac:
